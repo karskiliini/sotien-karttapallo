@@ -1,0 +1,321 @@
+// Napoleonin aika 1792–1815. Kaikki päivämäärät gregoriaanisia.
+// Valitsimet: NUTS-3/ISO-aluekoodin alkuosa, "-koodi" poistaa. Myöhempi rivi voittaa.
+// S(pvm, omistaja, alueet)                    suvereniteetti vaihtuu (rauha, liitos)
+// O(alku, loppu, miehittäjä, alueet, [lon,lat], ehdot)  miehitys leviää pisteestä päivä kerrallaan
+// R(alku, loppu, alueet, [lon,lat], ehdot)     miehitys purkautuu samalla tavalla
+// T(tekijä|null, reitti, km, alueet, ehdot)    alue vaihtuu, kun reitillä kulkeva armeija on km:n päässä
+const VALLAT = {
+ FRA:['Ranska','#3f6fc0'], GBR:['Britannia','#cf4b4f'], AUS:['Itävalta','#ecdca0'], PRU:['Preussi','#6d7f94'], RUS:['Venäjä','#6fa36b'],
+ SPA:['Espanja','#e8a93c'], POR:['Portugali','#9a6fb8'], OTT:['Osmanien valtakunta','#b8704a'], SWE:['Ruotsi','#58b3b0'], DEN:['Tanska-Norja','#dd8fa4'],
+ NED:['Alankomaat','#e98a4b'], HRE:['Pienet saksalaisvaltiot','#cfc4ac'], POL:['Puola-Liettua','#d77fb0'], SWI:['Sveitsi','#c96f5a'],
+ SAR:['Sardinia','#b9b65a'], GNO:['Genova','#d9a37a'], VEN:['Venetsia','#5fa58e'], PAR:['Parma','#c7a0c9'], MOD:['Modena','#a9c48a'], LUC:['Lucca','#e2b9a0'],
+ TUS:['Toscana','#d8c36a'], PAP:['Kirkkovaltio','#efe6c8'], NAP:['Napoli','#c78fd0'], SIC:['Sisilia','#c78fd0'], RAG:['Ragusa','#8fc7b0'], MLT:['Malta','#e6e0d0'],
+ SAX:['Saksi','#a7c36e'], BAV:['Baijeri','#85b7e2'], WUR:['Württemberg','#b7a4dd'], BAD:['Baden','#e3c777'], HAN:['Hannover','#dd8078'], BRW:['Braunschweig','#c7b06b'],
+ HEK:['Hessen-Kassel','#b98d9f'], HED:['Hessen-Darmstadt','#8fb39c'], NAS:['Nassau','#d8a35c'], OLD:['Oldenburg','#9fc0a8'], MEC:['Mecklenburg','#c9b98a'], THU:['Thüringenin herttuakunnat','#bccf9b'],
+ ANH:['Anhalt','#c7a98f'], LIP:['Lippe','#b3a5a0'], HFS:['Hansakaupungit','#e0675f'], SLZ:['Salzburg','#e5c1b0'], WZB:['Würzburg','#c4d08a'],
+ DNP:['Moldova ja Valakia','#cf9a70'], SER:['Serbian kapina','#8f7fd0'], GEO:['Georgia','#b9a0d0'], PER:['Persia','#8aa6a0'],
+ BAT:['Batavian tasavalta','#5a9ad6'], HOL:['Hollannin kuningaskunta','#5a9ad6'], HEL:['Helvetian tasavalta','#6fa6c9'], CIS:['Cisalpiininen tasavalta','#4fa7c4'], ITR:['Italian tasavalta','#4fa7c4'], KIT:['Italian kuningaskunta','#4fa7c4'],
+ LIG:['Ligurian tasavalta','#7ab0d8'], ROM:['Rooman tasavalta','#7d9fe0'], PTH:['Parthenopen tasavalta','#7f8fe0'], NPL:['Napolin kuningaskunta','#7f8fe0'], ETR:['Etruria','#93c0d8'],
+ BER:['Bergin suurherttuakunta','#6f8fd0'], WES:['Westfalen','#7aa3e6'], WAR:['Varsovan herttuakunta','#a08be0'], GDA:['Danzig','#9fb6e6'], SEP:['Seitsemän saaren tasavalta','#9cc79a'], FNK:['Frankfurt','#a9bfe6'],
+ VDE:['Vendéen kuningasmieliset','#f4f0e4'], TIR:['Tirolin kapina','#e05a4e'], UNL:['Alankomaiden kuningaskunta','#e98a4b'], KRA:['Krakovan vapaakaupunki','#e7b7d3'], CRS:['Anglo-Korsika','#cf4b4f']
+};
+const POHJA = [
+ ['FRA','FR MC AD DEB33 DEC04'],['SAR','FRK27 FRK28 FRL03 ITC1 ITC2 ITG2'],['GBR','UK IE'],['SPA','ES'],['POR','PT'],['NED','NL'],['AUS','BE LU -BE331 -BE332 -BE334 -BE335 -BE22'],['HRE','BE331 BE332 BE334 BE335 BE22 LI CH025'],
+ ['SWI','CH0 ITC44 -CH025 -CH024'],['PRU','CH024'],
+ ['AUS','ITC4 ITH1 ITH43 ITH44 AT SI HR CZ SK HU RO11 RO12 RO42 RO215 UA-77 UA-46 UA-26 UA-61 UA-21 RS12 PL812 PL82 PL225 PL217 PL218 PL219 PL21A -ITC44 -ITC46 -ITC47'],
+ ['GNO','ITC3'],['VEN','ITC46 ITC47 ITH3 ITH41 ITH42 SI044 HR036 HR033 HR034 HR035 EL62'],['HRE','ITH2'],['PAR','ITH51 ITH52'],['MOD','ITH53 ITH54 ITI11'],['PAP','ITH55 ITH56 ITH57 ITH58 ITH59 ITI2 ITI3 ITI4 SM'],
+ ['LUC','ITI12'],['TUS','ITI13 ITI14 ITI15 ITI16 ITI17 ITI18 ITI19 ITI1A'],['NAP','ITF ITG1'],['RAG','HR037'],['MLT','MT'],['SLZ','AT32 DE215'],
+ ['OTT','EL -EL62 ME AL MK BG TR BA XK RS1 RS2 -RS12 RO22 SY IL PS LB JO EG CY'],['DNP','RO21 RO31 RO32 RO41 RO222 RO224 RO226 MD -RO215'],['GEO','GE'],['PER','AM AZ'],
+ ['RUS','RU UA-51 UA-74 UA-59 UA-53 UA-30 UA-35 UA-48 UA-63 UA-09 UA-14 UA-12 UA-23 UA-65 BY-VI BY-MA EE LV FI1C4 FI1C5 FX -RU-KGD'],
+ ['POL','PL213 PL214 PL22B PL224 PL41 PL613 PL619 PL633 PL71 PL72 PL81 PL84 PL9 LT LV009 LV003 BY-MI BY-HM BY-HR BY-BR BY-HO UA-07 UA-56 UA-68 UA-05 UA-18 UA-32 UA-71 -PL812 -PL411 -LT023'],
+ ['PRU','RU-KGD LT023 PL411 PL616 PL617 PL618 PL634 PL636 PL637 PL638 PL62 PL42 PL43 PL51 PL52 PL227 PL228 PL229 PL22A PL22C DE30 DE40 DE80N'],
+ ['SWE','SE FI DE80L -FI1C4 -FI1C5'],['DEN','NO DK DEF -DEF03 -DEF06'],['HFS','DEF03 DE501 DE60'],['HAN','DEF06 DE9 DE502'],['MEC','DE80 -DE80L -DE80N'],
+ ['SAX','DED DE407 DE40B DE40G DE406 DEE08 DEE0A DEE0B DEE0E'],['ANH','DEE01 DEE05 DEE0C'],['PRU','DEE02 DEE03 DEE04 DEE06 DEE07 DEE09 DEE0D'],['THU','DEG DE243 DE247'],['HRE','DEG01 DEG06 DEG07'],['SAX','DEG09 DEG0D'],
+ ['HRE','DEA DEB1 DEB2 DEB3 DEC -DEC04 -DEB33'],['BAV','DEA11 DEA16 DEA17 DEA18 DEA19 DEA1A DEA1C DEA15 DEA1D DEA26 DEA27 DEA28 DEA29 DEA24 DEA2A DEA2B DEA2C DEB31 DEB32 DEB34 DEB36 DEB3C DEB3F DEB3I DEB3H'],
+ ['PRU','DEA12 DEA14 DEA1B DEA1E DEA1F DEA51 DEA52 DEA53 DEA54 DEA55 DEA56 DEA58 DEA5C DEA41 DEA43 DEA46'],['LIP','DEA45'],['NAS','DEA5A'],
+ ['HRE','DE7'],['HED','DE711 DE716 DE717 DE71E DE721 DE722 DE725'],['NAS','DE714 DE71D DE723'],['HEK','DE719 DE724 DE73 -DE732 -DE736'],
+ ['BRW','DE911 DE912 DE917 DE91B DE926'],['HRE','DE925 DE928 DE94F DE948 DE944 DE94E DE949'],['OLD','DE941 DE943 DE945 DE946 DE94A DE94D DE94G'],['PRU','DE942 DE947 DE94C DE94H'],
+ ['HRE','DE1'],['WUR','DE111 DE112 DE113 DE114 DE115 DE116 DE118 DE11C DE12A DE12C DE137 DE141 DE142 DE145'],['BAD','DE121 DE122 DE123 DE124 DE129 DE12B DE139'],['BAV','DE125 DE126 DE127 DE128'],['AUS','DE131 DE132 DE133 DE13A DE138 DE278'],
+ ['HRE','DE2'],['BAV','DE21 DE22 DE23 DE275 -DE215 -DE219 -DE222 -DE232'],['PRU','DE242 DE246 DE24B DE24D DE244 DE249 DE25 -DE254 -DE259'],['AUS','DE278'],['THU','DE243 DE247']
+];
+const TAPAHTUMAT = [];
+const S=(d,o,sel,opt)=>TAPAHTUMAT.push({k:'S',d,o,sel,opt}), O=(d,e,o,sel,p,opt)=>TAPAHTUMAT.push({k:'O',d,e,o,sel,p,opt}),
+ R=(d,e,sel,p,opt)=>TAPAHTUMAT.push({k:'O',d,e,o:null,sel,p,opt}), T=(o,pts,km,sel,opt)=>TAPAHTUMAT.push({k:'T',d:pts[0][0],o,pts,km,sel,opt});
+const VASEN='BE33 BE22 DEA14 DEA15 DEA1B DEA1D DEA1E DEA22 DEA23 DEA26 DEA27 DEA28 DEA29 DEA2D DEB11 DEB12 DEB14 DEB15 DEB17 DEB1C DEB1D DEB2 DEB3 DEC';
+// --- 1792–1797 ensimmäinen liittokunta
+O('1792-08-19','1792-09-20','PRU','FRF31 FRF32 FRF21 FRF23',[6,49.5],{r:[5.5,49.3,75]});
+R('1792-09-30','1792-10-22','FR',[4.7,49],{occ:'PRU'});
+O('1792-09-22','1792-10-01','FRA','FRK27 FRK28',[6,45.4]); O('1792-09-28','1792-10-02','FRA','FRL03',[6.9,43.6]);
+O('1792-09-30','1792-10-22','FRA','DEB3 DEB14 DE712',[8.4,49.3]); R('1792-12-02','1792-12-02','DE712',[8.6,50]);
+O('1792-11-06','1792-12-02','FRA','BE',[3.9,50.4]); O('1792-12-08','1792-12-16','FRA','DEA2D DEA28',[5.6,50.6]);
+S('1792-11-27','FRA','FRK27 FRK28'); S('1793-01-31','FRA','FRL03'); S('1793-03-23','FRA','CH025');
+S('1793-01-23','PRU','PL41 PL613 PL619 PL633 PL71 PL224 PL923 PL922'); S('1793-01-23','RUS','BY-MI BY-HM BY-HO UA-05 UA-18 UA-32 UA-71 UA-68 UA-56');
+O('1793-03-11','1793-06-18','VDE','FRG05 FRG02 FRG01 FRI34',[-1.1,46.95],{r:[-1,47,75]}); R('1793-10-17','1793-12-23','FR',[-.4,47.2],{occ:'VDE'});
+R('1793-03-01','1793-04-01','BE DEA2',[5.6,51],{occ:'FRA'}); R('1793-03-27','1793-04-14','DEB3 DEB14',[7.8,49.95],{occ:'FRA',not:'DEB35 DEB3J'}); R('1793-07-23','1793-07-23','DEB35 DEB3J',[8.2,50]);
+O('1793-04-17','1793-06-24','SPA','FRJ15',[2.7,42.4]); O('1793-05-20','1793-09-11','AUS','FRE11',[3.7,50.4],{r:[3.6,50.3,45]});
+O('1793-08-29','1793-08-29','GBR','FRL05',[5.9,43.1],{r:[5.95,43.15,30]}); R('1793-12-19','1793-12-19','FRL05',[5.9,43.1]);
+O('1793-10-13','1793-11-14','AUS','FRF11',[8,49],{r:[8,48.9,40]}); R('1793-12-22','1793-12-28','FRF11',[7.7,48.7]);
+R('1794-05-01','1794-09-17','FRJ15',[2.9,42.7]); S('1794-06-17','CRS','FRM'); S('1796-10-20','FRA','FRM');
+R('1794-06-26','1794-08-29','FRE11',[4.4,50.4]); O('1794-06-26','1794-07-27','FRA','BE',[4.45,50.45]); O('1794-09-18','1794-10-23','FRA',VASEN+' BE33',[5.7,50.6],{sovnot:'FRA'}); R('1794-10-23','1794-10-23','DEB35',[8.2,50]);
+O('1794-08-01','1794-08-04','FRA','ES212',[-1.7,43.3]); O('1794-11-20','1795-02-03','FRA','ES512',[2.9,42.4]); O('1795-06-28','1795-07-19','FRA','ES211 ES213',[-2.2,43.2]); R('1795-07-22','1795-08-15','ES',[-3,42.5]);
+O('1794-10-10','1795-01-31','FRA','NL',[5.3,51.6]); S('1795-01-31','BAT','NL'); O('1795-06-07','1795-06-07','FRA','LU',[6.1,49.6]); S('1795-10-01','FRA','BE LU NL342 NL341 NL422 NL423');
+S('1795-10-24','PRU','PL91 PL84 PL924 LT024 PL22B PL922'); S('1795-10-24','AUS','PL213 PL214 PL72 PL814 PL815 PL811 PL921 PL925'); S('1795-10-24','RUS','LT LV BY UA-07 UA-56 -LT023 -LT024');
+O('1796-04-12','1796-04-28','FRA','ITC16 ITC17 ITC18 ITC32',[8.3,44.4],{sov:'SAR'}); O('1796-05-07','1796-06-01','FRA','ITC4 ITC46 ITC47',[9.7,45.05],{not:'ITC44 ITC4B'}); O('1796-05-30','1796-06-03','FRA','ITH31',[10.7,45.4]);
+O('1796-06-18','1796-06-23','FRA','ITH55 ITH56 ITH57',[11.3,44.5]); O('1796-06-27','1796-06-27','FRA','ITI16',[10.3,43.5]); O('1796-10-04','1796-10-08','FRA','ITH53 ITH54 ITI11',[10.9,44.6]);
+O('1796-06-24','1796-08-22','FRA','DE1 DE27',[7.8,48.57]); O('1796-06-30','1796-08-23','FRA','DE7 DE24 DE25 DE26 DE23 DEB1',[7.6,50.4],{r:[9.6,50,190],not:'DE73'});
+R('1796-08-24','1796-09-21','DE7 DE24 DE25 DE26 DE23 DEB13 DEB18 DEB1A DEB1B',[12,49.4],{occ:'FRA'}); R('1796-09-11','1796-10-26','DE1 DE27',[11.3,48.4],{occ:'FRA'});
+S('1796-10-16','CIS','ITH53 ITH54 ITI11 ITH55 ITH56 ITH57');
+O('1797-02-02','1797-02-02','FRA','ITC4B',[10.8,45.15]); O('1797-02-02','1797-02-19','FRA','ITH58 ITH59 ITI31 ITI32 ITI33 ITI34 ITI35',[11.9,44.3]);
+O('1797-03-10','1797-04-07','FRA','ITH3 ITH4 SI03 SI04 AT21 AT22 ITH2 ITH1',[11.6,45.6],{not:'SI031 AT225'}); O('1797-04-25','1797-05-16','FRA','ITH3',[11,45.4]);
+S('1797-06-14','LIG','ITC3'); S('1797-07-09','CIS','ITC4 ITC46 ITC47 ITH58 ITH59 -ITC44'); R('1797-04-18','1797-10-25','AT SI ITH1 ITH2 ITH43 ITH44',[14.5,47.2],{occ:'FRA'}); R('1797-02-20','1797-04-10','ITI3',[13.5,43.6],{occ:'FRA'});
+S('1797-10-10','CIS','ITC44'); S('1797-10-17','FRA','EL62'); R('1797-05-01','1797-07-01','ITC1 ITI16',[7.7,45],{occ:'FRA'});
+O('1797-06-10','1797-07-20','AUS','HR036 HR033 HR034 HR035',[13.8,45.4]); S('1798-01-18','AUS','ITH3 ITH41 ITH42 SI044 HR036 HR033 HR034 HR035'); O('1797-12-30','1797-12-30','FRA','DEB35',[8.2,50]);
+// --- 1798–1802
+O('1798-01-28','1798-03-14','FRA','CH01 CH02 CH03 CH04 CH06 -CH024 -CH025',[6.6,46.5]); S('1798-04-12','HEL','CH0 -CH013 -CH025 -CH024'); S('1798-04-26','FRA','CH013');
+O('1798-02-01','1798-02-10','FRA','ITI2 ITI3 ITI4',[13,43.9]); S('1798-02-15','ROM','ITI2 ITI3 ITI4');
+S('1798-06-12','FRA','MT'); O('1800-09-05','1800-09-05','GBR','MT',[14.5,35.9]);
+T('FRA',[['1798-07-02',29.9,31.2],['1798-07-10',30.6,31.0],['1798-07-21',31.1,30.1],['1798-07-24',31.25,30.05],['1798-08-11',31.8,30.6],['1798-08-25',31.0,29.2],['1798-10-07',30.8,29.2],['1798-12-16',31.1,29.1],['1798-12-30',31.7,26.6],['1799-01-22',32.7,25.9],['1799-02-01',32.9,24.1]],120,'EG',{not:'EG-WAD EG-MT EG-SIN EG-JS EG-BA'});
+T('FRA',[['1799-02-09',32.3,31],['1799-02-20',33.8,31.1],['1799-02-25',34.45,31.5],['1799-03-07',34.75,32.05],['1799-03-18',35.07,32.9],['1799-04-16',35.4,32.6]],55,'EG-SIN PS IL');
+T(null,[['1799-05-21',35.1,32.9],['1799-05-28',34.75,32],['1799-06-02',34,31.2]],70,'PS IL',{occ:'FRA'}); R('1801-03-08','1801-09-02','EG',[32.5,24.5],{occ:'FRA'});
+O('1798-11-10','1798-11-10','GBR','ES533',[4,40]); R('1802-06-16','1802-06-16','ES533',[4,40]);
+O('1798-11-23','1798-11-29','NAP','ITI4',[13.4,41.4]); R('1798-12-10','1798-12-15','ITI4',[12.4,42.4],{occ:'NAP'}); O('1798-12-06','1798-12-10','FRA','ITC1 ITC2',[8.6,45.3]); O('1798-12-28','1799-01-23','FRA','ITF1 ITF2 ITF3 ITF4 ITF5',[13.4,41.6]);
+S('1799-01-23','PTH','ITF1 ITF2 ITF3 ITF4 ITF5'); O('1799-02-13','1799-06-13','SIC','ITF',[15.9,38.2]); S('1799-06-22','NAP','ITF');
+O('1799-03-24','1799-03-30','FRA','ITI1',[11.2,44.1]); O('1798-10-10','1799-03-03','RUS','EL62',[20.8,37.8]); S('1800-03-21','SEP','EL62');
+T('AUS',[['1799-04-05',10.95,45.3],['1799-04-21',10.2,45.5],['1799-04-27',9.5,45.5],['1799-04-29',9.2,45.46],['1799-05-10',8.9,44.9],['1799-05-26',7.7,45.07],['1799-06-19',9.6,45.0],['1799-07-28',10.8,45.15],['1799-08-15',8.8,44.7]],75,'ITC1 ITC2 ITC4 ITH5',{not:'ITC31'});
+O('1799-07-01','1799-07-10','AUS','ITI1',[11.2,43.8]); O('1799-08-01','1799-11-13','AUS','ITI2 ITI3',[13.5,43.6]); O('1799-09-25','1799-09-30','NAP','ITI4',[13.4,41.4]);
+O('1799-05-14','1799-06-07','AUS','CH056 CH055 CH057 CH052 CH051 CH053 CH054 CH040 CH063',[9.5,47]); R('1799-09-25','1799-10-08','CH0',[8.5,47.4],{occ:'AUS'});
+O('1799-08-27','1799-09-19','GBR','NL321 NL328',[4.7,52.95]); R('1799-10-18','1799-11-18','NL32',[4.7,52.5]);
+S('1800-06-19','PAP','ITI2 ITI3 ITI4'); 
+O('1800-05-01','1800-07-15','FRA','DE1 DE27 DE21',[8.6,47.7]); O('1800-12-03','1800-12-25','FRA','AT32 AT31 AT33 DE22',[12,48.15]); R('1801-02-09','1801-04-25','DE1 DE2 AT',[14.3,48.2],{occ:'FRA'});
+T('FRA',[['1800-05-20',7.3,45.75],['1800-05-26',7.9,45.45],['1800-06-02',9.2,45.46],['1800-06-07',9.7,45.05],['1800-06-14',8.7,44.9],['1800-06-22',10.0,45.2],['1800-07-01',11.0,44.6]],85,'ITC1 ITC2 ITC3 ITC4 ITH5',{occ:'AUS'});
+R('1800-06-16','1800-06-24','ITC3',[8.9,44.4]); O('1800-10-15','1800-10-20','FRA','ITI1',[11.2,43.8]); O('1800-12-25','1801-01-16','FRA','ITH3',[10.7,45.3]); R('1801-02-09','1801-04-10','ITH3',[12,45.7]);
+S('1801-02-09','FRA',VASEN); S('1801-02-09','CIS','ITC4 ITH53 ITH54 ITH55 ITH56 ITH57 ITH58 ITH59 ITI11'); S('1801-03-21','ETR','ITI13 ITI14 ITI15 ITI16 ITI17 ITI18 ITI19 ITI1A'); S('1801-09-12','RUS','GE',{r:[44.8,41.9,130]});
+S('1802-01-26','ITR','ITC4 ITH53 ITH54 ITH55 ITH56 ITH57 ITH58 ITH59 ITI11'); S('1802-09-11','FRA','ITC1 ITC2'); O('1802-10-09','1802-10-23','FRA','ITH51 ITH52',[9.7,45]); O('1801-04-01','1801-04-05','FRA','ITF43 ITF44 ITF45',[17.2,40.5]); R('1802-04-10','1802-05-01','ITF4',[17,40.5]);
+// --- 1803–1807
+S('1803-02-19','SWI','CH0 -CH013 -CH025 -CH024 -CH012'); S('1803-02-25','BAV','DE24 DE26 DE271 DE272 DE273 DE274 DE276 DE277 DE279 DE27A DE27B DE27C DE27E DE222 DE144 -DE242 -DE246 -DE24B -DE24D -DE244 -DE249 -DE243 -DE247 -DE261 -DE264');
+S('1803-02-25','WUR','DE11A DE11D DE117 DE135 DE119'); S('1803-02-25','BAD','DE125 DE126 DE127 DE128 DE138 DE134'); S('1803-02-25','PRU','DEA33 DEA35 DEA38 DEA37 DEA44 DEA47 DE925 DEG01 DEG06 DEG07 DEA13'); S('1803-02-25','HAN','DE944 DE94E');
+S('1803-02-25','HED','DE715 DEA57 DEA59 DEA5B'); S('1803-02-25','OLD','DE94F DE948'); S('1803-02-25','AUS','ITH2'); S('1803-02-25','SLZ','DE219');
+O('1803-05-26','1803-06-05','FRA','DE9 DEF06 DE502',[8.3,52.4],{sov:'HAN'}); O('1804-02-14','1806-12-12','SER','RS11 RS21 RS221 RS222 RS225 RS227',[20.6,44.2],{r:[20.7,44.2,95]}); O('1813-07-15','1813-10-07','OTT','RS',[21.8,43.4],{occ:'SER'});
+S('1805-05-26','KIT','ITC4 ITH53 ITH54 ITH55 ITH56 ITH57 ITH58 ITH59 ITI11'); S('1805-06-06','FRA','ITC3'); S('1805-06-23','LUC','ITI12');
+O('1805-09-08','1805-09-20','AUS','DE21 DE22 DE27',[13,48.2],{sov:'BAV'}); R('1805-10-06','1805-10-26','DE2',[10.7,48.7],{occ:'AUS'});
+R('1805-09-15','1805-10-25','DE9 DEF06 DE502',[9.8,51.9],{occ:'FRA'});
+T('FRA',[['1805-10-26',12.6,48.0],['1805-10-30',13.0,47.9],['1805-11-04',14.3,48.3],['1805-11-10',15.3,48.2],['1805-11-13',16.4,48.2],['1805-11-16',16.1,48.6],['1805-11-19',16.6,49.2],['1805-12-02',16.8,49.15]],75,'AT32 AT31 AT12 AT13 CZ064 CZ063 AT11 SK010',{sovnot:'BAV'});
+O('1805-11-05','1805-11-14','FRA','AT33 ITH1 ITH2 AT22 AT21',[11.4,47.3]); O('1805-11-05','1805-11-28','FRA','ITH3 ITH4 SI042 SI041 SI043',[11.2,45.4]);
+S('1805-12-26','KIT','ITH3 ITH41 ITH42 SI044 HR036 HR033 HR034 HR035'); S('1805-12-26','BAV','AT33 AT34 ITH1 ITH2 DE219 DE278 -AT333'); S('1805-12-26','AUS','AT32 DE215'); S('1805-12-26','WZB','DE263 DE26C DE26B DE268 DE262'); S('1805-12-26','BAD','DE131 DE132 DE133 DE13A'); R('1806-01-05','1806-02-28','AT CZ SI SK HU ITH43 ITH44',[16.5,49],{occ:'FRA'});
+O('1806-02-08','1806-03-20','FRA','ITF',[13.6,41.4]); S('1806-03-30','NPL','ITF'); S('1806-03-30','SIC','ITG1'); S('1806-03-15','BER','DEA11 DEA16 DEA17 DEA18 DEA19 DEA1A DEA1C DEA1F DEA12 DEA13 DEA24 DEA2A DEA2B DEA2C'); S('1806-04-01','PRU','DE91 DE92 DE93 DE944 DE94E DE949 DEF06 DE502',{sov:'HAN'}); S('1806-03-15','FRA','CH024');
+S('1806-02-15','BAV','DE251 DE252 DE253 DE255 DE256 DE257 DE258 DE25A DE25B DE25C'); S('1806-06-05','HOL','NL -NL341 -NL422 -NL423'); O('1806-05-27','1806-05-27','FRA','HR037',[18.1,42.6]); S('1808-01-31','KIT','HR037');
+S('1806-07-12','BAV','DE254 DE259 DE27D'); S('1806-07-12','FNK','DE712 DE713 DE261 DE264 DE269 DE232'); S('1806-07-12','WUR','DE11B DE143 DE146 DE147 DE148'); S('1806-07-12','BAD','DE136'); S('1806-07-12','HED','DE718 DE71B DE71C DE71A'); S('1806-07-12','NAS','DEB1A DEB1B DEB18 DEB13'); S('1806-07-12','BER','DEA5A DEA34');
+T('FRA',[['1806-10-09',11.8,50.6],['1806-10-14',11.55,50.95],['1806-10-17',11.95,51.5],['1806-10-20',12.2,51.85],['1806-10-25',13.4,52.5],['1806-10-29',14.55,53.4],['1806-11-06',10.7,53.87],['1806-11-08',11.6,52.1],['1806-11-19',10.0,53.55]],95,'DED DEE DEG DE30 DE4 DE8 DE91 DE93 DE60 DEF03 DEF06',{not:'DE80L',sovnot:'DEN'});
+O('1806-10-29','1806-11-10','FRA','DE7 DE92 DE94 DE91 DEA DE50',[9.5,51.3],{sovis:'PRU HEK BRW HFS HAN OLD'}); O('1806-10-25','1806-10-26','FRA','DE24',[11.6,50.1],{sov:'PRU'});
+T('FRA',[['1806-10-31',14.6,52.6],['1806-11-09',16.9,52.4],['1806-11-18',19,52.4],['1806-11-28',21,52.25],['1806-12-26',21.1,52.7],['1807-01-31',21.1,53.4],['1807-02-08',20.65,54.38]],105,'PL41 PL43 PL42 PL71 PL91 PL92 PL61 PL62 PL224',{sovis:'PRU'});
+O('1806-11-07','1807-02-08','FRA','PL51 PL52 PL43 PL22',[15.5,51.8],{sovis:'PRU'}); O('1807-01-20','1807-05-26','FRA','PL42 PL63 PL61',[15,53.3],{sovis:'PRU'}); T('FRA',[['1807-06-10',20.6,54.1],['1807-06-14',21,54.45],['1807-06-16',20.5,54.7],['1807-06-19',21.9,55.05]],110,'RU-KGD PL62 LT023',{sovis:'PRU'}); R('1807-02-17','1807-02-22','PL62',[20.7,54.4],{occ:'FRA',r:[20.6,54.4,40]});
+O('1807-01-29','1807-08-24','FRA','DE80L',[13.6,53.9]); O('1806-11-23','1806-12-29','RUS','RO21 RO31 RO32 RO41 RO222 RO224 RO226 MD RO22',[28.4,47.6],{not:'RO223 RO225 RO215'});
+S('1807-07-22','WAR','PL41 PL613 PL619 PL617 PL71 PL91 PL92 LT024 PL842 PL843 PL224 PL22B -PL411 -PL921 -PL925'); S('1807-07-09','RUS','PL841'); S('1807-07-09','GDA','PL633'); S('1807-07-09','SAX','DE402'); S('1807-07-09','FRA','EL62');
+S('1807-08-18','WES','DE73 DE724 DE911 DE912 DE914 DE913 DE916 DE917 DE918 DE91A DE91B DE91C DE925 DE926 DE923 DE944 DE94E DEA41 DEA42 DEA43 DEA44 DEA46 DEA47 DEE03 DEE04 DEE02 DEE07 DEE09 DEE0D DEE0A DEE0B DEG07 -DE736'); S('1810-02-16','FNK','DE719 DE732'); O('1807-08-18','1807-08-18','FRA','DE929 DE931 DE932 DE933 DE934 DE935 DE936 DE937 DE938 DE939 DE93A DE93B DE922 DE927 DE949 DE502 DEF06 DEG01 DE24',[9.7,52.4],{sov:'PRU'});
+S('1808-03-01','BER','DEA33 DEA35 DEA37 DEA38 DEA5 -DEA57 -DEA59 -DEA5B'); S('1807-11-11','HOL','DE942 DE947 DE94C DE94H'); R('1807-08-01','1807-12-15','DE8 DE94 DED DEG DEE',[12,53.8],{occ:'FRA',not:'DE80L DE80N DEG01',sovnot:'PRU'}); R('1807-07-20','1807-08-20','RU-KGD LT023 PL62',[22,55],{occ:'FRA'}); R('1808-10-20','1808-12-05','PL DE30 DE40 DE80N DEE06',[20,54],{occ:'FRA',not:'PL424 PL431'}); S('1810-01-14','WES','DE929 DE931 DE933 DE935 DE93A DE938 DE934 DE922 DE927');
+O('1807-08-16','1807-09-07','GBR','DK01 DK021',[12.55,55.85],{not:'DK014'}); R('1807-10-21','1807-10-21','DK0',[12.5,55.7]); R('1810-01-06','1810-01-20','DE80L',[13.1,54.3]);
+// --- Suomen sota (Venäjä miehittää, Ruotsi vastahyökkää)
+T('RUS',[['1808-02-21',26.6,60.6],['1808-03-02',24.95,60.2],['1808-03-06',24.5,61.0],['1808-03-14',23.8,61.5],['1808-03-22',22.3,60.45],['1808-03-25',21.6,63.0],['1808-04-10',24.2,64.5]],115,'FI1B FI1C FI19 FI1D5',{sov:'SWE'}); O('1808-03-10','1808-04-15','RUS','FI1D1 FI1D2 FI1D3',[28,61.7],{sov:'SWE'});
+R('1808-04-27','1808-07-20','FI1D2 FI1D5 FI194 FI195 FI193 FI1D8',[26,64.2],{occ:'RUS'}); O('1808-08-20','1808-10-05','RUS','FI193 FI194 FI195 FI1D5 FI1D2',[23,62.3],{sov:'SWE'}); O('1808-10-27','1808-12-13','RUS','FI1D9 FI1D8',[26,63.9],{sov:'SWE'}); O('1809-03-13','1809-03-17','RUS','FI200',[20.8,60.2]); O('1809-03-18','1809-03-25','RUS','FI1D7',[25,65.7]); O('1809-05-15','1809-06-01','RUS','SE332 SE331',[24.1,65.8],{r:[21.8,64.8,190]}); S('1809-09-17','RUS','FI -FI1C4 -FI1C5'); R('1809-09-17','1809-10-05','SE33',[20,63.8]);
+// --- Iberia
+T('FRA',[['1807-11-19',-6.9,39.7],['1807-11-24',-8.2,39.5],['1807-11-30',-9.14,38.72],['1807-12-13',-8.6,41.1],['1808-01-10',-7.9,38.5],['1808-02-01',-8,37.1]],140,'PT');
+O('1808-02-09','1808-03-05','FRA','ES511 ES512 ES220 ES212 ES211',[-1.5,43.2]); O('1808-02-20','1808-03-23','FRA','ES412 ES418 ES416 ES30 ES413 ES414 ES425',[-3.7,42.4],{not:'ES413'});
+S('1808-04-02','KIT','ITI3'); O('1808-02-02','1808-02-02','FRA','ITI4 ITI2',[12.5,41.9]); S('1808-05-24','FRA','ITI13 ITI14 ITI15 ITI16 ITI17 ITI18 ITI19 ITI1A ITH51 ITH52');
+O('1808-06-01','1808-06-16','FRA','ES613 ES616',[-4.8,38]); R('1808-07-19','1808-07-21','ES61',[-3.8,38]); R('1808-08-01','1808-08-25','ES3 ES41 ES42',[-4,39.8],{occ:'FRA'}); R('1808-06-18','1808-09-15','PT',[-8.3,41.7]);
+T('FRA',[['1808-11-06',-2.7,42.8],['1808-11-10',-3.7,42.35],['1808-11-14',-3.8,43.4],['1808-11-23',-1.6,42.05],['1808-11-30',-3.6,41.15],['1808-12-04',-3.7,40.4],['1808-12-20',-4.0,39.9],['1808-12-24',-4.7,41.6],['1809-01-01',-6.05,42.45],['1809-01-08',-7.55,43.0],['1809-01-19',-8.4,43.35],['1809-01-27',-8.5,42.4]],95,'ES1 ES2 ES3 ES4',{not:'ES120 ES243 ES241 ES242 ES243'});
+O('1808-12-20','1809-02-21','FRA','ES243 ES241',[-1.5,42]); T('FRA',[['1809-03-12',-7.5,41.75],['1809-03-29',-8.6,41.15]],70,'PT11'); T(null,[['1809-05-12',-8.6,41.15],['1809-05-18',-7.8,41.8]],100,'PT'); R('1809-06-07','1809-07-03','ES111 ES112 ES113 ES114',[-8.6,42.3]); O('1809-03-27','1809-03-29','FRA','ES422 ES431',[-3.9,39],{not:'ES431'});
+O('1808-12-17','1809-12-11','FRA','ES512 ES511',[2.2,41.4]); T('FRA',[['1810-01-20',-3.5,38.35],['1810-01-23',-4.8,37.9],['1810-01-28',-3.6,37.2],['1810-02-01',-5.98,37.4],['1810-02-05',-4.4,36.7],['1810-02-06',-6.1,36.6]],115,'ES61',{not:'ES615',r:[-4.6,37.4,260]}); O('1810-01-28','1810-01-31','FRA','ES120',[-5,43.3]);
+O('1810-04-10','1811-08-19','FRA','ES513 ES514 ES242',[0.5,41.6]); O('1810-07-10','1810-07-10','FRA','ES415',[-6.5,40.6]); T('FRA',[['1810-08-27',-6.9,40.7],['1810-09-19',-7.9,40.65],['1810-10-01',-8.4,40.2],['1810-10-11',-9.0,39.1]],55,'PT1');
+T(null,[['1811-03-05',-8.9,39.1],['1811-03-12',-8.6,39.9],['1811-03-16',-8,40.3],['1811-04-03',-7.1,40.4]],110,'PT'); O('1811-01-26','1811-03-11','FRA','ES431',[-6,38.3]); O('1811-09-15','1812-01-20','FRA','ES522 ES523',[0.2,40.5]);
+T(null,[['1812-01-19',-6.55,40.6]],35,'ES'); T(null,[['1812-04-06',-6.97,38.88],['1812-05-19',-5.7,39.7]],90,'ES43'); T(null,[['1812-06-17',-5.66,40.96],['1812-07-22',-5.6,40.9],['1812-07-30',-4.7,41.65],['1812-08-12',-3.7,40.4],['1812-09-18',-3.7,42.3]],80,'ES3 ES41 ES42'); R('1812-08-24','1812-09-23','ES61 ES422',[-6.2,36.6],{occ:'FRA'});
+T('FRA',[['1812-10-22',-3.6,42.4],['1812-11-02',-3.7,40.4],['1812-11-15',-5.6,40.97]],85,'ES30 ES41 ES425 ES424',{not:'ES431 ES432'}); T(null,[['1813-05-26',-5.66,40.96],['1813-06-04',-4.7,41.7],['1813-06-13',-3.7,42.35],['1813-06-21',-2.7,42.85],['1813-06-30',-1.8,43.0]],120,'ES1 ES2 ES3 ES4'); R('1813-05-27','1813-07-10','ES3 ES4 ES24 ES52 ES120 ES130',[-3.7,40.4],{occ:'FRA'}); R('1813-07-05','1813-08-19','ES514 ES242 ES523 ES522',[-.4,39.5]); O('1813-06-30','1813-06-30','FRA','ES220 ES212',[-1.9,43.3],{r:[-1.8,43.05,38]}); R('1813-08-31','1813-10-31','ES2',[-2,43.3]); R('1814-02-15','1814-05-28','ES51',[0.6,41.6]);
+T('GBR',[['1813-10-07',-1.75,43.35],['1813-11-10',-1.5,43.35],['1813-12-13',-1.4,43.45],['1814-02-27',-.77,43.5],['1814-03-12',-.58,44.84],['1814-03-20',.07,43.23],['1814-04-10',1.44,43.6]],60,'FRI1 FRJ2');
+// --- 1809 viides liittokunta
+O('1809-04-10','1809-04-19','AUS','DE21 DE22',[13,48.2],{r:[12.3,48.3,100]}); R('1809-04-20','1809-04-29','DE2',[11.9,48.6],{occ:'AUS'}); O('1809-04-12','1809-04-30','TIR','AT33 ITH1 ITH2',[11.4,47.2],{sov:'BAV'}); R('1809-05-13','1809-05-19','AT335 AT332 AT331',[12.2,47.5],{occ:'TIR'}); O('1809-05-25','1809-05-30','TIR','AT33',[11.4,47.2],{sov:'BAV'}); R('1809-10-17','1809-11-01','AT33 ITH1 ITH2',[12.1,47.5],{occ:'TIR'});
+O('1809-04-20','1809-05-15','AUS','PL91 PL92 PL71',[20.9,51.9],{sov:'WAR',r:[20.9,52.2,95]}); R('1809-06-01','1809-06-03','PL',[21,52.2],{occ:'AUS'}); O('1809-05-10','1809-07-15','WAR','PL81 PL72 PL921 PL925 PL213 PL214 PL823 PL824',[22,51.5],{sov:'AUS'}); O('1809-04-16','1809-04-30','AUS','ITH4 ITH34 ITH33 ITH32 ITH35',[13.5,46.1],{sov:'KIT'}); R('1809-05-08','1809-05-15','ITH',[12.2,45.8],{occ:'AUS'});
+T('FRA',[['1809-04-28',12.85,48.1],['1809-05-03',14.3,48.25],['1809-05-08',15.6,48.2],['1809-05-13',16.4,48.2],['1809-07-06',16.6,48.3],['1809-07-11',16.05,48.85]],85,'AT32 AT31 AT12 AT13 CZ064 CZ063'); T('FRA',[['1809-05-17',13.7,46.5],['1809-05-20',14.3,46.6],['1809-05-26',15.4,47.1],['1809-06-14',17.6,47.7]],85,'AT21 AT22 AT11 HU22 SI SK010'); O('1809-05-17','1809-05-25','FRA','ITH43 ITH44 SI04 HR031 HR032',[13.6,45.9]);
+S('1809-05-17','FRA','ITI2 ITI4'); S('1809-10-14','FRA','SI04 SI037 SI038 SI035 ITH43 ITH44 HR031 HR032 HR027 HR028 HR036 HR033 HR034 HR035 HR037 AT211 AT212 AT333 SI044'); S('1809-10-14','WAR','PL213 PL214 PL72 PL81 PL921 PL925'); S('1809-10-14','RUS','UA-61'); S('1809-10-14','BAV','AT32 AT311 DE215'); R('1809-10-20','1810-01-05','AT CZ HU SI SK',[16.5,48.8],{occ:'FRA',sov:'AUS'}); O('1809-10-02','1809-10-12','GBR','EL621 EL623',[20.9,37.8]); O('1810-04-16','1810-04-16','GBR','EL624',[20.7,38.7]);
+S('1810-02-28','KIT','ITH2'); S('1810-02-28','BAV','DE242 DE246 DE24B DE24D DE244 DE249'); S('1810-02-28','WUR','DE144 DE147'); S('1810-03-16','FRA','NL34 NL41'); S('1810-07-09','FRA','NL DE942 DE947 DE94C DE94H'); S('1810-12-13','FRA','DE94 DE50 DE60 DE93 DE922 DEF03 DEF06 DEA33 DEA34 DEA37 DEA46 CH012 -DE93A'); S('1812-05-28','RUS','MD UA-51'); R('1812-05-28','1812-07-15','RO',[26,45],{occ:'RUS'}); S('1813-10-24','RUS','AZ GE'); O('1810-07-10','1812-04-01','RUS','BG32 BG33 BG31',[26,43.95],{r:[26,43.8,75]}); R('1812-05-28','1812-07-15','BG',[26,43]); 
+O('1812-01-26','1812-02-10','FRA','DE80L',[13.4,54]);
+// --- 1812
+T('FRA',[['1812-06-24',23.9,54.9],['1812-06-28',25.3,54.7],['1812-07-08',27.5,53.9],['1812-07-18',28,55.2],['1812-07-28',30.2,55.2]],105,'LT BY LV005',{sov:'RUS'}); T('FRA',[['1812-06-30',23.8,53.7],['1812-07-08',27.5,53.9],['1812-07-20',30.35,53.9],['1812-07-23',30.3,53.7]],85,'BY',{sov:'RUS'});
+T('FRA',[['1812-07-20',23.7,56.65],['1812-08-01',24.2,56.75],['1812-08-15',26.5,55.9]],95,'LV009 LV003 LT',{sov:'RUS'}); O('1812-07-15','1812-08-12','FRA','BY-BR UA-07 PL841',[24,52.8],{r:[24.2,52.5,120],sov:'RUS'});
+T('FRA',[['1812-08-14',31.2,54.6],['1812-08-18',32.05,54.78],['1812-08-25',33.3,54.9],['1812-08-29',34.3,55.2],['1812-09-01',35,55.55],['1812-09-07',35.8,55.5],['1812-09-14',37.6,55.75]],78,'RU',{sov:'RUS'});
+T(null,[['1812-10-19',37.6,55.75],['1812-10-26',36.4,55.2],['1812-10-31',35.2,55.5],['1812-11-03',34.3,55.2],['1812-11-10',33.3,54.9],['1812-11-14',32.05,54.78],['1812-11-20',30.9,54.6],['1812-11-29',28.4,54.3],['1812-12-10',25.3,54.7],['1812-12-14',23.9,54.9]],115,'RU BY LT LV',{occ:'FRA'}); R('1812-10-20','1812-11-20','BY-VI LV005',[28.8,55.5],{occ:'FRA'}); R('1812-12-14','1812-12-30','LT LV BY UA PL841',[24,56.8],{occ:'FRA'});
+// --- 1813
+T('RUS',[['1812-12-25',21.9,55.1],['1813-01-05',20.5,54.7],['1813-01-15',19.4,54.1],['1813-02-08',21,52.25],['1813-02-12',16.9,52.4],['1813-03-04',13.4,52.5]],125,'PL62 PL61 PL63 PL84 PL91 PL92 PL71 PL41 LT024 PL42 DE30 DE40',{sovis:'WAR FRA'}); O('1813-02-10','1813-05-13','RUS','PL72 PL81 PL213 PL214',[21,51.8],{sov:'WAR'});
+O('1813-03-18','1813-03-24','RUS','DE60 DEF06 DEF03 DE933 DE935',[10.2,53.5]); O('1813-05-28','1813-06-03','FRA','DE60 DEF06 DEF03 DE933 DE935',[9.8,53.4]); T('RUS',[['1813-03-26',13.75,51.05],['1813-04-03',12.4,51.3],['1813-04-24',12.2,50.9]],75,'DED DEE08 DEG0M DE4',{sov:'SAX'});
+T(null,[['1813-05-02',12.15,51.25],['1813-05-08',13.75,51.05],['1813-05-21',14.5,51.15]],85,'DED DEE DE4 DEG',{occ:'RUS'}); T('FRA',[['1813-05-23',15,51.15],['1813-05-27',16.2,51.2],['1813-06-01',17,51.1]],55,'PL51 DED',{sov:'PRU'}); R('1813-06-04','1813-07-01','PL518 PL514',[17.2,51.1]);
+T(null,[['1813-08-26',16.1,51.15],['1813-09-05',15,51.1]],85,'PL51'); O('1813-08-17','1813-10-29','AUS','SI AT21 AT333 ITH43 ITH44 HR',[15.3,46],{sov:'FRA'}); O('1813-09-20','1813-10-25','RUS','DE91 DE73 DE92 DE93 DEE04 DEE09 DE50 DE94',[11.6,52.4],{sovis:'WES FRA'});
+T('RUS',[['1813-10-03',12.8,51.8],['1813-10-19',12.4,51.34],['1813-10-23',11,51],['1813-11-02',9,50.3],['1813-11-11',13.75,51.05]],100,'DED DEE DEG DE4',{sovis:'SAX WES FRA THU ANH'}); O('1813-11-01','1813-11-15','PRU','DEA DE7',[8.8,51.3],{sovis:'BER WES FNK FRA',not:'DEA14 DEA15 DEA1B DEA1D DEA1E DEA22 DEA23 DEA26 DEA27 DEA28 DEA29 DEA2D'});
+S('1813-11-15','HEK','DE73 DE719 DE724 -DE732 -DE736'); S('1813-11-15','HAN','DE92 DE93 DE913 DE914 DE916 DE918 DE91A DE91C DE944 DE94E DE949 DE94B DE94F DE502 DE925'); S('1813-11-15','BRW','DE911 DE912 DE917 DE91B DE926'); S('1813-11-27','OLD','DE941 DE943 DE945 DE946 DE94A DE94D DE94G DE948'); S('1813-11-17','PRU','DEA3 DEA4 DEA5 DEE02 DEE04 DEE07 DEE09 DEE0D DE942 DE947 DE94C DE94H DEE06 -DEA45 -DEA57 -DEA59 -DEA5B'); S('1813-11-06','HFS','DE501'); S('1813-12-05','HFS','DEF03'); 
+O('1813-11-09','1813-12-31','UNL','NL',[6.5,52.7],{sov:'FRA'}); S('1814-01-06','HFS','DE60'); O('1814-01-06','1814-01-06','FRA','DE60',[10,53.5]); R('1814-05-27','1814-05-30','DE60',[10,53.5]); O('1814-01-02','1814-01-02','RUS','PL633',[18.6,54.35]);
+// --- 1814
+O('1813-12-21','1813-12-31','AUS','CH013 CH025 CH024 FRF12 FRC22 FRC21',[7.6,47.55]); T('AUS',[['1814-01-04',6.2,47.6],['1814-01-17',5.35,47.85],['1814-01-24',5.1,48.1],['1814-02-07',4.1,48.3],['1814-02-17',3.4,48.4]],70,'FRC FRF2 FRF3 FR102 FR10');
+T('PRU',[['1814-01-01',7.75,50.05],['1814-01-10',7,49.2],['1814-01-17',6.2,48.7],['1814-01-25',4.95,48.64],['1814-02-01',4.5,48.4],['1814-02-05',4.35,48.95],['1814-02-10',3.4,49.05]],75,'DEB DEC FRF1 FRF3 FRF2 FRE2 DEA',{sov:'FRA',not:'DEB35'}); O('1814-01-10','1814-02-10','PRU','BE DEA2 DEA1 DEB1 DEB2 LU NL42',[6.3,51.8],{sov:'FRA',not:'BE211 LU'});
+T(null,[['1814-02-10',3.6,48.9],['1814-02-14',3.5,48.85],['1814-02-18',2.95,48.4],['1814-02-24',4.08,48.3],['1814-02-27',4.5,48.2]],45,'FR'); T('PRU',[['1814-02-27',3,49],['1814-03-04',3.3,49.4],['1814-03-09',3.6,49.56],['1814-03-20',4,49.25]],60,'FRE2 FRF2 FR10'); T('AUS',[['1814-03-04',4.08,48.3],['1814-03-20',4.1,48.5],['1814-03-25',3.9,48.85],['1814-03-29',2.6,48.9],['1814-03-31',2.35,48.86]],55,'FR1 FRF2 FRC1 FRE2'); O('1814-03-11','1814-04-05','AUS','FRC1 FRK26 FRK25 FRK21 FRK28 FRK27 FRK24',[4.9,46.8]);
+O('1814-02-08','1814-04-20','AUS','ITH3 ITH5 ITC4 ITH4 ITC1 ITI1',[12,45.6],{sovis:'KIT FRA'}); O('1814-01-19','1814-02-20','NPL','ITI2 ITI3 ITI4 ITH58',[12.9,41.7]); O('1814-04-18','1814-04-18','GBR','ITC3',[8.9,44.4]); S('1814-01-14','SWE','NO',{}); 
+S('1814-05-30','UNL','NL BE33 BE22 BE LU'); S('1814-05-30','SWI','CH0'); S('1814-05-30','SAR','ITC1 ITC2 ITC3 FRL03 FRK27'); S('1814-05-30','GBR','MT'); S('1814-05-30','AUS','ITC4 ITH3 ITH4 ITH1 ITH2 SI HR AT21 AT333 AT33 AT34'); S('1814-05-30','PAP','ITI2 ITI3 ITI4 ITH55 ITH56 ITH57 ITH58 ITH59'); S('1814-05-30','MOD','ITH53 ITH54 ITI11'); S('1814-05-30','PAR','ITH51 ITH52'); S('1814-05-30','TUS','ITI13 ITI14 ITI15 ITI16 ITI17 ITI18 ITI19 ITI1A');
+O('1814-05-30','1814-05-30','PRU',VASEN+' -BE33 -BE22 -DEB3 -DEC -DEB33',[7,50.5]); O('1814-05-30','1814-05-30','BAV','DEB3 DEC -DEB33 -DEC04 -DEB35 -DEB39 -DEB3J -DEB3B',[8,49.4]); O('1814-05-30','1814-05-30','PRU','DEB35 DEB39 DEB3J DEB3B',[8,50]); S('1814-06-26','BAV','DE263 DE26 DE261 DE264'); S('1814-05-30','FRA','DEB33 DEC04 FRM'); R('1814-05-30','1814-06-15','FR',[4,48.5]);
+// --- 1815
+O('1815-03-30','1815-04-04','NPL','ITH5 ITI1',[13,43.8],{r:[12.2,44.2,95]}); R('1815-04-14','1815-05-03','ITH5 ITI',[11,44.6],{occ:'NPL'}); O('1815-05-04','1815-05-23','AUS','ITF',[13.5,42.8]); S('1815-06-09','NAP','ITF ITG1');
+T('FRA',[['1815-06-15',4.45,50.4],['1815-06-16',4.5,50.55],['1815-06-17',4.4,50.68]],22,'BE'); R('1815-06-19','1815-06-20','BE',[4.4,50.7],{occ:'FRA'});
+S('1815-06-09','PRU','PL41 PL613 PL617 PL633 DEA DEB1 DEB2 DEC DE80L DEE DE407 DE40B DE40G DE406 DE402 DEG01 DEG06 DEG07 DEG09 DEG0D DED2D DED53 DE723 -DEA45 -DEE01 -DEE05 -DEE0C -DEB1A -DEB1B -PL414 -DEC04'); S('1815-06-09','RUS','PL414 PL71 PL91 PL92 PL72 PL81 PL84 LT024 PL619 PL224 PL22B'); S('1815-06-09','AUS','UA-61 PL812'); S('1815-06-09','KRA','PL213 PL214'); S('1815-06-09','SAX','DED -DED2D -DED53'); S('1815-06-09','AUS','AT32 AT311 DEB3 -DEB33'); S('1815-06-09','THU','DEG0'); S('1815-06-09','PRU','DEG01 DEG06 DEG07 DEG09 DEG0D'); S('1815-06-09','HAN','DE942 DE947 DE94C DE94H'); S('1815-06-09','BRW','DE911 DE912 DE917 DE91B DE926'); S('1815-06-09','DEN','DEF06'); S('1815-06-09','GBR','EL62'); S('1815-06-09','HFS','DE712'); S('1815-06-09','BAV','DE713');S('1815-06-09','HED','DE713');
+T('PRU',[['1815-06-21',3.9,50.1],['1815-06-27',2.8,49.4],['1815-07-07',2.35,48.86],['1815-07-25',1.1,49.4],['1815-08-15',.2,48],['1815-09-10',-1.7,48.1]],95,'FR1 FRD FRE FRB02 FRB06 FRG03 FRG04 FRH03'); O('1815-06-22','1815-07-20','RUS','FRF FRC21 FRC22 DEC04',[7.7,49]); O('1815-06-28','1815-08-10','AUS','FRC1 FRC24 FRC23 FRK FRL FRJ11 FRJ12',[6.2,46.6],{sov:'FRA'}); S('1815-11-20','PRU','DEC04'); S('1815-11-20','AUS','DEB33'); S('1815-11-20','SAR','FRK28');
+// siivous: miehitykset, jotka päättyivät ilman omaa taistelua
+R('1801-02-09','1801-03-01','ITC1 ITC2',[8,45],{occ:'AUS'}); R('1802-01-26','1802-01-26','ITI12',[10.5,43.9],{occ:'FRA'}); R('1809-10-14','1809-12-20','PL82',[22,50],{occ:'WAR'});
+R('1813-03-09','1813-03-09','DE80L',[13,54.3],{occ:'FRA'}); R('1813-12-05','1814-03-20','PL424 PL431',[14.5,53.4],{occ:'FRA'}); R('1813-11-20','1813-12-10','DEG DEE DE243 DE247',[11,51],{occ:'RUS',sovis:'THU ANH'}); S('1815-06-09','HEK','DE732'); R('1814-05-30','1814-06-05','DEG01',[11,51],{occ:'FRA'});
+// --- sodat aikajanalle
+const SODAT = [
+ ['1792-04-20','1797-10-17','Ensimmäisen liittokunnan sota'],['1798-07-01','1801-09-02','Egyptin retki'],['1798-11-29','1802-03-25','Toisen liittokunnan sota'],['1803-05-18','1805-08-08','Britannian ja Ranskan sota, Boulognen leiri'],
+ ['1805-08-09','1805-12-26','Kolmannen liittokunnan sota'],['1806-10-09','1807-07-09','Neljännen liittokunnan sota'],['1807-11-19','1814-04-17','Iberian sota'],['1808-02-21','1809-09-17','Suomen sota'],
+ ['1809-04-10','1809-10-14','Viidennen liittokunnan sota'],['1812-06-24','1812-12-14','Venäjän sotaretki'],['1813-02-28','1814-05-30','Kuudennen liittokunnan sota'],['1815-03-01','1815-07-08','Sata päivää']];
+// [pvm, laji (t=taistelu, p=politiikka/rauha), lon, lat, nimi, selite, merkitys 1–3, voittaja]
+const KRONIKKA = [
+['1792-04-20','p',2.35,48.86,'Ranska julistaa sodan Itävallalle','Vallankumoussodat alkavat.',3],
+['1792-08-10','p',2.34,48.86,'Tuileries’n valtaus','Kuningas Ludvig XVI menettää valtansa.',2],
+['1792-09-20','t',4.77,49.08,'Valmy','Preussilaisten eteneminen Pariisiin pysähtyy.',3,'FRA'],
+['1792-09-21','p',2.35,48.86,'Ranskasta tasavalta','Kansalliskonventti lakkauttaa monarkian.',2],
+['1792-11-06','t',3.89,50.43,'Jemappes','Itävallan Alankomaat avautuvat Ranskalle.',2,'FRA'],
+['1793-01-21','p',2.32,48.87,'Ludvig XVI teloitetaan','Britannia, Hollanti ja Espanja liittyvät sotaan keväällä.',3],
+['1793-01-23','p',21,52.2,'Puolan toinen jako','Preussi ja Venäjä jakavat maata.',2],
+['1793-03-11','p',-.9,47.05,'Vendéen kapina','Länsi-Ranskan kuningasmieliset nousevat aseisiin.',2],
+['1793-03-18','t',5.03,50.77,'Neerwinden','Ranska menettää Belgian.',2,'AUS'],
+['1793-10-16','t',4.05,50.18,'Wattignies','Maubeugen piiritys murtuu.',1,'FRA'],
+['1793-12-19','t',5.93,43.12,'Toulon','Tykistöupseeri Bonaparte nousee kuuluisuuteen.',3,'FRA'],
+['1794-06-26','t',4.45,50.48,'Fleurus','Belgia siirtyy pysyvästi Ranskan haltuun.',3,'FRA'],
+['1794-07-27','p',2.35,48.86,'Robespierre kukistuu','Terrorin kausi päättyy.',2],
+['1795-01-19','p',4.9,52.37,'Batavian tasavalta','Ranskalaiset Amsterdamissa, laivasto jäätyy Den Helderiin.',2],
+['1795-04-05','p',7.59,47.56,'Baselin rauha','Preussi irtautuu sodasta.',2],
+['1795-10-05','t',2.33,48.86,'Vendémiaire 13','Bonaparte lyö kuningasmieliset Pariisissa.',2,'FRA'],
+['1795-10-24','p',21,52.2,'Puolan kolmas jako','Puola-Liettua katoaa kartalta.',3],
+['1796-04-12','t',8.29,44.42,'Montenotte','Italian sotaretken ensimmäinen voitto.',2,'FRA'],
+['1796-04-28','p',7.86,44.65,'Cherascon aselepo','Sardinia vetäytyy sodasta.',2],
+['1796-05-10','t',9.5,45.31,'Lodi','Sillan valtaus avaa tien Milanoon.',2,'FRA'],
+['1796-08-05','t',10.48,45.4,'Castiglione','Mantovan ensimmäinen avustusyritys torjutaan.',2,'FRA'],
+['1796-09-03','t',9.95,49.8,'Würzburg','Arkkiherttua Kaarle pakottaa Jourdanin Reinille.',2,'AUS'],
+['1796-11-17','t',11.28,45.36,'Arcole','Kolmen päivän taistelu Adigella.',3,'FRA'],
+['1797-01-14','t',10.84,45.6,'Rivoli','Italian sodan ratkaisu.',3,'FRA'],
+['1797-02-02','p',10.79,45.16,'Mantova antautuu','Kahdeksan kuukauden piiritys päättyy.',2],
+['1797-04-18','p',15.09,47.38,'Leobenin esirauha','Bonaparte on sadan kilometrin päässä Wienistä.',2],
+['1797-05-12','p',12.34,45.44,'Venetsian tasavalta lakkaa','Yli tuhatvuotinen tasavalta päättyy.',3],
+['1797-10-17','p',13.18,45.96,'Campo Formion rauha','Itävalta luovuttaa Belgian ja saa Venetsian.',3],
+['1798-02-15','p',12.48,41.89,'Rooman tasavalta','Paavi Pius VI viedään vangiksi.',2],
+['1798-04-12','p',8.05,47.39,'Helvetian tasavalta','Valaliitto korvataan yhtenäisvaltiolla.',2],
+['1798-06-12','p',14.51,35.9,'Malta antautuu','Johanniittojen valta saarella päättyy.',2],
+['1798-07-21','t',31.13,30.08,'Pyramidien taistelu','Kairo avautuu ranskalaisille.',3,'FRA'],
+['1798-08-01','t',30.1,31.35,'Abukirin meritaistelu','Nelson tuhoaa laivaston, armeija jää saarroksiin.',3,'GBR'],
+['1799-05-20','t',35.07,32.92,'Akkon piiritys päättyy','Bonaparte kääntyy takaisin Egyptiin.',2,'OTT'],
+['1799-06-19','t',9.65,45.03,'Trebbia','Suvorov lyö Macdonaldin.',2,'RUS'],
+['1799-07-25','t',30.07,31.31,'Abukirin maataistelu','Ottomaanien maihinnousu tuhotaan.',2,'FRA'],
+['1799-08-15','t',8.79,44.76,'Novi','Ranska on menettänyt lähes koko Italian.',2,'RUS'],
+['1799-09-26','t',8.54,47.38,'Zürichin toinen taistelu','Masséna pelastaa Sveitsin rintaman.',2,'FRA'],
+['1799-11-09','p',2.2,48.85,'Brumairen vallankaappaus','Bonapartesta ensimmäinen konsuli.',3],
+['1800-05-20','p',7.17,45.87,'Suuren Sankt Bernhardin ylitys','Armeija laskeutuu Aostanlaaksoon.',2],
+['1800-06-14','t',8.68,44.88,'Marengo','Yhden päivän voitto palauttaa Pohjois-Italian.',3,'FRA'],
+['1800-12-03','t',12,48.16,'Hohenlinden','Moreau avaa tien Wieniin.',3,'FRA'],
+['1801-02-09','p',6.49,48.59,'Lunévillen rauha','Reinin vasen ranta liitetään Ranskaan.',3],
+['1801-04-02','t',12.6,55.7,'Kööpenhaminan meritaistelu','Nelson murtaa puolueettomuusliiton.',2,'GBR'],
+['1802-03-25','p',2.3,49.89,'Amiensin rauha','Ainoa yleinen rauhanjakso, kesto 14 kuukautta.',3],
+['1803-02-25','p',12.1,49.02,'Saksan alueiden uusjako','Yli sata pikkuvaltiota ja hiippakuntaa lakkaa.',3],
+['1803-05-18','p',-.12,51.5,'Britannia julistaa sodan','Napoleonin sodat varsinaisesti alkavat.',3],
+['1804-03-21','p',2.43,48.84,'Enghienin herttua teloitetaan','Hovit Euroopassa järkyttyvät.',2],
+['1804-12-02','p',2.35,48.85,'Napoleon kruunataan keisariksi','Seremonia Notre-Damessa.',3],
+['1805-05-26','p',9.19,45.46,'Napoleon Italian kuninkaaksi','Kruunaus Milanossa.',2],
+['1805-10-20','t',9.99,48.4,'Ulm','Mackin armeija antautuu.',3,'FRA'],
+['1805-10-21','t',-6.25,36.2,'Trafalgar','Nelson kaatuu, Britannia hallitsee meriä.',3,'GBR'],
+['1805-11-13','p',16.37,48.21,'Wien vallataan','Ranskalaiset marssivat kaupunkiin taistelutta.',2],
+['1805-12-02','t',16.76,49.13,'Austerlitz','Kolmen keisarin taistelu.',3,'FRA'],
+['1805-12-26','p',17.11,48.14,'Pressburgin rauha','Itävalta menettää Venetsian ja Tirolin.',3],
+['1806-03-30','p',14.25,40.84,'Joseph Bonaparte Napolin kuninkaaksi','Bourbonit pakenevat Sisiliaan.',2],
+['1806-07-04','t',16.2,38.95,'Maida','Britit maissa Calabriassa.',1,'GBR'],
+['1806-07-12','p',2.35,48.86,'Reinin liitto','Kuusitoista saksalaisvaltiota Napoleonin suojelukseen.',3],
+['1806-08-06','p',16.37,48.21,'Pyhä saksalais-roomalainen keisarikunta lakkaa','Frans II luopuu kruunusta.',3],
+['1806-10-14','t',11.58,50.93,'Jena ja Auerstedt','Preussin armeija romahtaa yhdessä päivässä.',3,'FRA'],
+['1806-10-27','p',13.4,52.52,'Napoleon Berliinissä','Voitonmarssi Brandenburgin portista.',2],
+['1806-11-21','p',13.4,52.52,'Mannermaansulkemus','Brittitavarat kielletään Berliinin dekreetillä.',2],
+['1807-02-08','t',20.65,54.39,'Eylau','Verinen talvitaistelu ilman ratkaisua.',3],
+['1807-05-24','p',18.65,54.35,'Danzig antautuu','Lefebvren piiritys päättyy.',2],
+['1807-06-14','t',21.01,54.45,'Friedland','Venäjä taipuu neuvotteluihin.',3,'FRA'],
+['1807-07-07','p',21.9,55.08,'Tilsitin rauha','Napoleon ja Aleksanteri jakavat vaikutuspiirit.',3],
+['1807-09-05','t',12.57,55.68,'Kööpenhaminan pommitus','Britit vievät Tanskan laivaston.',2,'GBR'],
+['1807-11-30','p',-9.14,38.71,'Lissabon vallataan','Hovi on juuri purjehtinut Brasiliaan.',2],
+['1808-02-21','p',26.4,60.6,'Suomen sota alkaa','Venäläiset ylittävät Kymijoen.',3],
+['1808-05-02','p',-3.7,40.42,'Madridin kansannousu','Iberian sota syttyy.',3],
+['1808-05-03','p',24.99,60.15,'Viapori antautuu','Pohjolan Gibraltar luovutetaan lähes taistelutta.',2],
+['1808-07-19','t',-3.77,38.1,'Bailén','Ranskalaisarmeijakunta antautuu avokentällä.',3,'SPA'],
+['1808-07-14','t',23.5,62.97,'Lapua','Adlercreutz voittaa Etelä-Pohjanmaalla.',2,'SWE'],
+['1808-08-21','t',-9.32,39.17,'Vimeiro','Wellesley pakottaa Junot’n luopumaan Portugalista.',2,'GBR'],
+['1808-09-14','t',22.35,63.3,'Oravainen','Suomen sodan ratkaisutaistelu.',2,'RUS'],
+['1808-09-27','p',11.03,50.98,'Erfurtin kongressi','Napoleon ja Aleksanteri tapaavat jälleen.',2],
+['1808-11-30','t',-3.58,41.15,'Somosierra','Puolalainen ratsuväki avaa tien Madridiin.',2,'FRA'],
+['1809-01-16','t',-8.4,43.36,'La Coruña','Moore kaatuu, britit evakuoituvat.',2,'GBR'],
+['1809-02-20','p',-.88,41.65,'Zaragoza kukistuu','Kahden kuukauden katutaistelut päättyvät.',2],
+['1809-03-29','p',25.66,60.4,'Porvoon valtiopäivät','Suomen säädyt vannovat uskollisuuden Aleksanterille.',3],
+['1809-04-22','t',12.18,48.84,'Eckmühl','Itävallan hyökkäys Baijeriin torjutaan.',2,'FRA'],
+['1809-05-22','t',16.5,48.21,'Aspern–Essling','Napoleonin ensimmäinen suuri tappio.',3,'AUS'],
+['1809-07-06','t',16.57,48.3,'Wagram','Yli 300 000 miestä kentällä.',3,'FRA'],
+['1809-07-28','t',-4.83,39.96,'Talavera','Wellesleystä tulee Wellington.',2,'GBR'],
+['1809-08-13','t',11.4,47.25,'Bergisel','Andreas Hoferin tirolilaiset lyövät Lefebvren.',2,'TIR'],
+['1809-09-17','p',27.2,60.57,'Haminan rauha','Ruotsi luovuttaa Suomen Venäjälle.',3],
+['1809-10-14','p',16.31,48.19,'Schönbrunnin rauha','Itävalta menettää merenrantansa.',3],
+['1810-04-02','p',2.33,48.86,'Napoleonin ja Marie-Louisen häät','Liitto Habsburgien kanssa.',2],
+['1810-07-09','p',4.9,52.37,'Hollanti liitetään Ranskaan','Ludvig Bonaparte on luopunut kruunusta.',2],
+['1810-09-27','t',-8.34,40.33,'Buçaco','Masséna kärsii tappion mutta jatkaa etelään.',2,'GBR'],
+['1810-10-11','p',-9.05,39,'Torres Vedrasin linjat','Ranskan eteneminen Lissaboniin pysähtyy.',2],
+['1810-12-13','p',10,53.55,'Hansakaupungit liitetään Ranskaan','Keisarikunta yltää Itämerelle.',2],
+['1811-03-20','p',2.33,48.86,'Rooman kuningas syntyy','Napoleon saa perillisen.',2],
+['1811-05-16','t',-6.82,38.7,'La Albuera','Iberian sodan verisin päivä.',2,'GBR'],
+['1812-04-06','t',-6.97,38.88,'Badajoz','Väkirynnäkkö kaupunkiin.',2,'GBR'],
+['1812-05-28','p',26.1,44.43,'Bukarestin rauha','Bessarabia Venäjälle, etelä vapautuu ajoissa.',2],
+['1812-06-24','p',23.9,54.88,'Suuri armeija ylittää Niemenin','Noin 450 000 miestä ensimmäisessä aallossa.',3],
+['1812-07-22','t',-5.6,40.9,'Salamanca','Wellington murskaa Marmontin.',3,'GBR'],
+['1812-08-17','t',32.05,54.78,'Smolensk','Kaupunki palaa, venäläiset vetäytyvät.',3,'FRA'],
+['1812-09-07','t',35.82,55.52,'Borodino','Noin 70 000 kaatunutta ja haavoittunutta.',3,'FRA'],
+['1812-09-14','p',37.62,55.75,'Moskova vallataan','Palo alkaa samana iltana.',3],
+['1812-10-19','p',37.62,55.75,'Perääntyminen alkaa','Armeija lähtee Moskovasta.',3],
+['1812-10-24','t',36.48,55.01,'Malojaroslavets','Tie lämpimään etelään sulkeutuu.',2,'FRA'],
+['1812-11-17','t',31.43,54.56,'Krasnyi','Kaarti murtautuu läpi.',2],
+['1812-11-28','t',28.35,54.32,'Berezina','Ylitys kahta tilapäissiltaa pitkin.',3],
+['1812-12-05','p',26.4,54.48,'Napoleon jättää armeijan','Kiire Pariisiin uutta armeijaa kokoamaan.',2],
+['1812-12-30','p',22.03,55.07,'Tauroggenin sopimus','Preussin joukot irtautuvat Napoleonista.',2],
+['1813-05-02','t',12.14,51.25,'Lützen','Uusi armeija voittaa mutta ratsuväkeä puuttuu.',2,'FRA'],
+['1813-05-21','t',14.45,51.18,'Bautzen','Liittoutuneet perääntyvät Sleesiaan.',2,'FRA'],
+['1813-06-21','t',-2.67,42.85,'Vitoria','Espanjan kuningaskunta romahtaa.',3,'GBR'],
+['1813-08-26','t',16.1,51.15,'Katzbach','Blücher lyö Macdonaldin.',2,'PRU'],
+['1813-08-27','t',13.75,51.04,'Dresden','Napoleonin viimeinen suuri voitto Saksassa.',2,'FRA'],
+['1813-09-06','t',12.99,51.9,'Dennewitz','Bernadotte ja Bülow pelastavat Berliinin.',2,'PRU'],
+['1813-10-19','t',12.4,51.31,'Leipzig','Kansojen taistelu, yli puoli miljoonaa miestä.',3,'RUS'],
+['1813-10-30','t',8.95,50.13,'Hanau','Perääntyvä armeija murtautuu Reinille.',2,'FRA'],
+['1814-01-14','p',10.13,54.32,'Kielin rauha','Tanska luovuttaa Norjan Ruotsille.',2],
+['1814-02-01','t',4.6,48.36,'La Rothière','Ensimmäinen tappio Ranskan maaperällä.',2,'PRU'],
+['1814-02-14','t',3.55,48.88,'Kuuden päivän sotaretki','Neljä voittoa Blücheristä.',2,'FRA'],
+['1814-03-09','t',3.62,49.56,'Laon','Aloite siirtyy liittoutuneille.',2,'PRU'],
+['1814-03-31','p',2.35,48.86,'Pariisi antautuu','Tsaari ja Preussin kuningas ratsastavat kaupunkiin.',3],
+['1814-04-06','p',2.7,48.4,'Napoleon luopuu vallasta','Fontainebleaun palatsissa.',3],
+['1814-05-30','p',2.35,48.86,'Pariisin rauha','Ranska palaa vuoden 1792 rajoihin.',3],
+['1814-11-01','p',16.37,48.21,'Wienin kongressi','Suurvallat piirtävät kartan uudelleen.',3],
+['1815-03-01','p',7.03,43.57,'Napoleon palaa Elbalta','Maihinnousu Golfe-Juaniin, sata päivää alkaa.',3],
+['1815-03-20','p',2.33,48.86,'Napoleon Tuileries’ssä','Ludvig XVIII on paennut Gentiin.',2],
+['1815-05-03','t',13.45,43.2,'Tolentino','Muratin Napoli kukistuu.',2,'AUS'],
+['1815-06-09','p',16.37,48.21,'Wienin päätösasiakirja','Euroopan uusi järjestys.',3],
+['1815-06-16','t',4.6,50.51,'Ligny ja Quatre Bras','Blücher lyödään muttei tuhota.',2,'FRA'],
+['1815-06-18','t',4.41,50.68,'Waterloo','Napoleonin viimeinen taistelu.',3,'GBR'],
+['1815-07-15','p',-1.17,46,'Napoleon antautuu briteille','Nousee HMS Bellerophonille.',3],
+['1815-10-15','p',-5.7,-15.95,'Saapuminen Saint Helenalle','Karkotus Atlantin keskelle.',3],
+['1815-11-20','p',2.35,48.86,'Pariisin toinen rauha','Ranska menettää Saarin ja Savoijin.',2]
+];
+// Muiden armeijoiden pääreitit (tunnetut pisteet, välit interpoloitu)
+const ARMEIJAT = [
+ ['Arkkiherttua Kaarle','AUS',[['1796-08-22',11.5,49.2],['1796-08-24',11.86,49.44],['1796-09-03',9.95,49.8],['1796-09-19',7.8,50.6],['1796-10-02',9.6,48.1],['1796-10-24',7.6,47.7]]],
+ ['Suvorov','RUS',[['1799-04-15',10.99,45.44],['1799-04-27',9.5,45.5],['1799-04-29',9.19,45.46],['1799-05-26',7.69,45.07],['1799-06-19',9.65,45.03],['1799-08-15',8.79,44.76],['1799-09-11',8.6,44.9],['1799-09-24',8.57,46.56],['1799-09-28',8.77,46.97],['1799-10-08',9.53,46.85]]],
+ ['Arkkiherttua Kaarle','AUS',[['1809-04-10',13.0,48.25],['1809-04-22',12.18,48.84],['1809-04-23',12.1,49.02],['1809-05-03',14.47,48.97],['1809-05-16',16.4,48.35],['1809-05-22',16.5,48.23],['1809-07-06',16.6,48.32],['1809-07-11',16.05,48.86]]],
+ ['Wellington','GBR',[['1808-08-01',-8.87,40.15],['1808-08-21',-9.32,39.17],['1808-09-20',-9.14,38.71]]],
+ ['Wellington','GBR',[['1809-04-22',-9.14,38.71],['1809-05-12',-8.61,41.15],['1809-07-10',-5.8,39.9],['1809-07-28',-4.83,39.96],['1809-09-03',-6.97,38.88],['1810-01-10',-7.9,40.66],['1810-07-25',-7.3,40.6],['1810-09-27',-8.34,40.33],['1810-10-10',-9.05,39.0],['1811-03-05',-9.0,39.0],['1811-04-03',-7.09,40.35],['1811-05-05',-6.8,40.6],['1811-06-15',-7.0,38.9],['1811-09-25',-6.7,40.45],['1812-01-19',-6.53,40.6],['1812-03-16',-6.97,38.88],['1812-04-06',-6.97,38.88],['1812-06-17',-5.66,40.96],['1812-07-22',-5.6,40.9],['1812-08-12',-3.7,40.42],['1812-09-19',-3.7,42.34],['1812-10-21',-3.7,42.34],['1812-11-18',-6.53,40.6],['1813-05-22',-6.53,40.6],['1813-06-21',-2.67,42.85],['1813-07-28',-1.6,42.9],['1813-08-31',-1.98,43.32],['1813-10-07',-1.78,43.35],['1813-11-10',-1.5,43.35],['1814-02-27',-.77,43.49],['1814-04-10',1.44,43.6]]],
+ ['Kutuzov','RUS',[['1812-08-29',34.6,55.4],['1812-09-07',35.85,55.53],['1812-09-13',37.5,55.74],['1812-09-20',37.55,55.4],['1812-10-03',37,55.27],['1812-10-18',37,55.27],['1812-10-24',36.5,55],['1812-11-03',34.4,55.1],['1812-11-17',31.45,54.5],['1812-11-28',29.6,54.1],['1812-12-12',25.28,54.68],['1813-01-13',23.5,54],['1813-02-24',18.1,51.76],['1813-04-18',15.57,51.27],['1813-04-28',15.57,51.27]]],
+ ['Blücher','PRU',[['1813-08-14',16.6,51],['1813-08-26',16.1,51.15],['1813-09-10',14.9,51.1],['1813-10-03',12.83,51.77],['1813-10-16',12.33,51.41],['1813-10-19',12.38,51.34],['1813-11-15',8.24,50.08],['1814-01-01',7.77,50.09],['1814-01-17',6.18,48.69],['1814-02-01',4.6,48.36],['1814-02-14',3.75,48.87],['1814-02-22',3.9,48.5],['1814-03-09',3.62,49.56],['1814-03-31',2.35,48.88]]],
+ ['Blücher','PRU',[['1815-06-14',4.87,50.47],['1815-06-16',4.6,50.51],['1815-06-17',4.6,50.72],['1815-06-18',4.45,50.67],['1815-06-24',3.3,49.9],['1815-07-07',2.35,48.86]]],
+ ['Wellington','GBR',[['1815-06-14',4.35,50.85],['1815-06-16',4.45,50.57],['1815-06-18',4.41,50.69],['1815-06-24',3.2,50.1],['1815-07-07',2.35,48.86]]],
+ ['Schwarzenberg','AUS',[['1813-08-20',13.4,50.6],['1813-08-27',13.72,51.0],['1813-08-30',13.9,50.7],['1813-10-05',12.9,50.8],['1813-10-16',12.42,51.27],['1813-10-19',12.38,51.33],['1813-11-06',8.68,50.11],['1813-12-21',7.6,47.55],['1814-01-18',5.33,47.86],['1814-02-01',4.6,48.33],['1814-02-07',4.08,48.3],['1814-02-24',4.4,48.15],['1814-03-20',4.14,48.53],['1814-03-31',2.35,48.86]]]
+];
+const PAIKAT=[['Pariisi',2.35,48.86,1],['Lontoo',-.12,51.5,1],['Wien',16.37,48.21,1],['Berliini',13.4,52.52,1],['Moskova',37.62,55.75,1],['Pietari',30.3,59.94,1],['Madrid',-3.7,40.42,1],['Rooma',12.48,41.89,1],['Konstantinopoli',28.97,41.01,1],['Kairo',31.24,30.05,1],['Lissabon',-9.14,38.71,1],['Varsova',21.01,52.23,1],['Tukholma',18.07,59.33,1],['Kööpenhamina',12.57,55.68,1],['Turku',22.27,60.45,2],['Helsinki',24.94,60.17,2],['Milano',9.19,45.46,2],['Napoli',14.25,40.84,2],['Venetsia',12.33,45.44,2],['Amsterdam',4.9,52.37,2],['Bryssel',4.35,50.85,2],['München',11.58,48.14,2],['Dresden',13.74,51.05,2],['Hampuri',9.99,53.55,2],['Praha',14.42,50.09,2],['Budapest',19.04,47.5,2],['Lyon',4.84,45.76,2],['Marseille',5.37,43.3,2],['Bordeaux',-.58,44.84,2],['Barcelona',2.17,41.39,2],['Sevilla',-5.98,37.39,2],['Vilna',25.28,54.69,2],['Minsk',27.56,53.9,2],['Smolensk',32.05,54.78,2],['Kiova',30.52,50.45,2],['Riika',24.11,56.95,2],['Königsberg',20.5,54.71,2],['Leipzig',12.37,51.34,3],['Frankfurt',8.68,50.11,3],['Köln',6.96,50.94,3],['Strasbourg',7.75,48.58,3],['Torino',7.69,45.07,3],['Genova',8.93,44.41,3],['Firenze',11.25,43.77,3],['Ateena',23.73,37.98,2],['Belgrad',20.46,44.8,2],['Bukarest',26.1,44.43,2],['Dublin',-6.26,53.35,2],['Oslo (Christiania)',10.75,59.91,2],['Aleksandria',29.92,31.2,2],['Jerusalem',35.21,31.77,2],['Alger',3.06,36.75,2],['Tunis',10.18,36.8,2]];
