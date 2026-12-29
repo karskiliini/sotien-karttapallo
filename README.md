@@ -27,6 +27,7 @@ Tämä on havainnollistus, ei tutkimusaineisto.
 - **Nykytapahtumat:** pääosin Wikipedian varassa, tilanne 28.12.2026.
 
 - **Kevät 1940:** kesäkuun linjat on piirretty käsin noin 60 kaupungin valtauspäivän mukaan. Noin kolmannes joukkojen paikoista löytyi lähteestä, loput ovat arvioita.
+- **Suomen sodat:** rintamalinjat on piirretty käsin noin 130 paikkakunnan ja sotatoimikuvausten mukaan. Talvisodan kaupunkien päivistä 24/41 ja jatkosodan 40/103 on lähteestä, joukkojen paikoista noin neljännes. Luovutettu Karjala on jaettu noin 10 kilometrin soluihin.
 - **Antiikki:** monesta tapahtumasta tunnetaan vain kuukausi tai vuodenaika. Aleksanterin aluekartta on karkea.
 - **Irakin sodat:** linjat, joukkojen reitit ja osa kaupunkien päivistä ovat arvioita.
 - **Ukrainan iskut:** luvut ovat Ukrainan ilmavoimien ilmoittamia. Paikat on luokiteltu uutisista koneellisesti.
@@ -41,7 +42,7 @@ Korjaukset lähteineen ovat tervetulleita.
 - `src/antiikki.js`, `src/historia.js`, `src/toinen.js`, `src/irak.js`, `src/nyky.js` – omistukset, rintamat, tapahtumat ja konfliktit jaksoittain
 - `src/maailma.js` – koko aikajanan konfliktit ja nimet
 - `data/` – alueet, reitit, laivat, iskut ja maailmankartat
-- `src/tarkista.js` – konsolissa ajettava vertailu 196 tunnettuun tilanteeseen (yksi poikkeama: Avdijivka, jonka alue on karkeampi kuin rintama)
+- `src/tarkista.js` – konsolissa ajettava vertailu 217 tunnettuun tilanteeseen (yksi poikkeama: Avdijivka, jonka alue on karkeampi kuin rintama)
 - `tyokalut/` – skriptit, joilla aluejaot ja maasto on tehty
 
 Kokoaminen (Node.js, ei riippuvuuksia):
