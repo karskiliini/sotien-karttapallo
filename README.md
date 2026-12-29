@@ -9,7 +9,10 @@ Animoitu karttapallo, jolla sotien rintamat, miehitykset, johtajat ja joukot lii
 | Jakso | Sisältö |
 |---|---|
 | 336–323 eaa. | Aleksanteri Suuren sodat: Aleksanterin ja Dareioksen reitit |
+| 322–58 eaa. | Rooma valloittaa Välimeren: samnilais-, puunilais-, Makedonian ja Mithridateen sodat. Pyrrhoksen, Hannibalin, Scipion, Mariuksen, Sullan, Spartacuksen ja Mithridateen reitit |
 | 58–30 eaa. | Gallian sota, Rooman sisällissodat ja triumvirit: kuusi henkilöä |
+| 30 eaa.–117 | Rooman keisarikunnan valloitukset: Kantabria, Germania, Britannia, Juudea, Daakia ja Mesopotamia. Kuusi henkilöä Augustuksesta Trajanukseen |
+| 1095–1291 | Ristiretket: kaikki numeroidut retket, Levantin linnat ja kaupungit omina alueinaan, Konstantinopoli 1204, Reconquista, albigenssit, mongolit sekä Baltian ja Suomen ristiretket. Kymmenen henkilöä, 68 joukkoa |
 | 1792–1815 | Vallankumous- ja Napoleonin sodat, Napoleonin sijainti päivittäin (1821 asti) |
 | 1914–1919 | Ensimmäinen maailmansota: länsi-, itä-, Italian, Balkanin ja Osmanien rintamat, siirtomaat, arabikapina, Venäjän vallankumous ja sisällissota sekä Suomen sisällissota. 16 henkilöä, 136 joukko-osastoa ja laivastoa, Saksan ilmahyökkäykset, pidemmät kuvaukset 60 tapahtumasta |
 | 1937–1945 | Toinen maailmansota Euroopassa, Pohjois-Afrikassa ja Aasiassa: 13 johtajaa, 20 konferenssia, yli 300 joukko-osastoa ja laivastoa, 40 suurta sotalaivaa, tukialusten iskut. Kevään 1940 rintama ja Dunkerquen motti päivittäin. Holokausti omana kerroksenaan. Pidemmät kuvaukset 97 tapahtumasta |
@@ -31,6 +34,8 @@ Tämä on havainnollistus, ei tutkimusaineisto.
 - **Kevät 1940:** kesäkuun linjat on piirretty käsin noin 60 kaupungin valtauspäivän mukaan. Noin kolmannes joukkojen paikoista löytyi lähteestä, loput ovat arvioita.
 - **Suomen sodat:** rintamalinjat on piirretty käsin noin 130 paikkakunnan ja sotatoimikuvausten mukaan. Talvisodan kaupunkien päivistä 24/41 ja jatkosodan 40/103 on lähteestä, joukkojen paikoista noin neljännes. Luovutettu Karjala on jaettu noin 10 kilometrin soluihin.
 - **Antiikki:** monesta tapahtumasta tunnetaan vain kuukausi tai vuodenaika. Aleksanterin aluekartta on karkea.
+- **Rooman valloitukset:** 308 kaupungin haltijoista noin viidenneksen (22 %) vuodet on tarkistettu lähteestä, samoin noin viidennes joukkojen ja johtajien sijainneista. Kuukausi ja päivä ovat yleensä arvioita, koska niitä ei tunneta. Kukin alue seuraa lähintä kaupunkia, joten sisämaa voi vaihtaa haltijaa liian aikaisin. Liittolaiset ja asiakasvaltiot on paikoin merkitty suoraan Roomalle.
+- **Ristiretket:** noin 300 paikkakunnan haltijat ovat lähteiden mukaisia pääpiirteissään, mutta vain kuuden paikan kaikki päivät on tarkistettu. Joukkojen paikoista 21 % ja johtajien 24 % on lähteestä. Levantissa kukin alue on lähimmän kaupungin tai linnan ympäristö, ei todellinen raja. Eerikin (n. 1155) ja Birgerin (1249) retket Suomeen ovat perimätietoa tai kiistanalaisesti ajoitettuja.
 - **Irakin sodat:** linjat, joukkojen reitit ja osa kaupunkien päivistä ovat arvioita.
 - **Ukrainan iskut:** luvut ovat Ukrainan ilmavoimien ilmoittamia. Paikat on luokiteltu uutisista koneellisesti.
 - **Holokausti:** kuljetuksista mukana on vain osa. Uhriluvut ovat tutkijoiden vaihteluvälejä.
@@ -41,10 +46,10 @@ Korjaukset lähteineen ovat tervetulleita.
 ## Rakenne
 
 - `src/app.js` – WebGL-pallo, aikajana, toisto ja käyttöliittymä
-- `src/antiikki.js`, `src/historia.js`, `src/ms1.js`, `src/toinen.js`, `src/irak.js`, `src/nyky.js` – omistukset, rintamat, tapahtumat ja konfliktit jaksoittain
+- `src/antiikki.js`, `src/rooma.js`, `src/ristiretket.js`, `src/historia.js`, `src/ms1.js`, `src/toinen.js`, `src/irak.js`, `src/nyky.js` – omistukset, rintamat, tapahtumat ja konfliktit jaksoittain
 - `src/maailma.js` – koko aikajanan konfliktit ja nimet
 - `data/` – alueet, reitit, laivat, iskut ja maailmankartat
-- `src/tarkista.js` – konsolissa ajettava vertailu 278 tunnettuun tilanteeseen (yksi poikkeama: Avdijivka, jonka alue on karkeampi kuin rintama)
+- `src/tarkista.js` – konsolissa ajettava vertailu 414 tunnettuun tilanteeseen (yksi poikkeama: Avdijivka, jonka alue on karkeampi kuin rintama)
 - `tyokalut/` – skriptit, joilla aluejaot ja maasto on tehty
 
 Kokoaminen (Node.js, ei riippuvuuksia):

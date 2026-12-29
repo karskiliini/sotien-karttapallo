@@ -1,8 +1,8 @@
 // Koko aikajanan konfliktit ja maailmankarttojen nimet/värit
 // [alkuvuosi, loppuvuosi, nimi, lon, lat, säde(kerroin), oma=käyttäjän listalla, tarkka=päivädata valmiina]
 const KONFLIKTIT=[
-[-499,-449,'Persialaissodat',26,38.5,2.2],[-431,-404,'Peloponnesolaissota',22.5,38,3],[-336,-323,'Aleksanteri Suuren sodat',48,34,1.6,1,1,'-334-05-01'],[-264,-146,'Puunilaissodat',9,39,1.8],[-58,-30,'Caesarin ja Rooman sodat',12,42,2,1,1,'-58-03-28'],
-[101,117,'Trajanuksen valloitukset',30,40,1.4],[375,568,'Kansainvaellukset ja hunnit',16,46,1.3],[632,750,'Islamilaiset valloitukset',35,31,.9],[772,814,'Kaarle Suuren sodat',8,47,2],[793,1066,'Viikinkiretket',5,57,1.2],
+[-499,-449,'Persialaissodat',26,38.5,2.2],[-431,-404,'Peloponnesolaissota',22.5,38,3],[-336,-323,'Aleksanteri Suuren sodat',48,34,1.6,1,1,'-334-05-01'],[-321,-59,'Rooma valloittaa Välimeren',14,39,1.8,1,1,'-264-08-01'],[-58,-30,'Caesarin ja Rooman sodat',12,42,2,1,1,'-58-03-28'],
+[-29,117,'Rooman keisarikunnan valloitukset',18,43,1.4,1,1,'-15-05-01'],[375,568,'Kansainvaellukset ja hunnit',16,46,1.3],[632,750,'Islamilaiset valloitukset',35,31,.9],[772,814,'Kaarle Suuren sodat',8,47,2],[793,1066,'Viikinkiretket',5,57,1.2],
 [1096,1291,'Ristiretket',30,37,1.4,1,1,'1096-08-15'],[1206,1294,'Mongolivalloitukset',75,42,.75],[1337,1453,'Satavuotinen sota',1,47.5,2.6],[1453,1683,'Osmanien laajeneminen',26,41,1.3],[1519,1572,'Amerikan valloitus',-85,5,.7],
 [1618,1648,'Kolmikymmenvuotinen sota',11,51,2.4],[1655,1721,'Ruotsin suurvaltasodat ja suuri Pohjan sota',24,57,1.6],[1701,1714,'Espanjan perimyssota',4,46,1.6],[1756,1763,'Seitsenvuotinen sota',12,50,1.6],[1775,1783,'Yhdysvaltain itsenäisyyssota',-76,39,1.8],
 [1792,1815,'Vallankumous- ja Napoleonin sodat',12,48.5,1.35,1,1,'1792-04-20'],[1853,1856,'Krimin sota',34,45,2],[1859,1871,'Italian ja Saksan yhdistyminen',11,48,2],[1861,1865,'Yhdysvaltain sisällissota',-84,36,1.7],[1912,1913,'Balkanin sodat',23,42,3],[1914,1918,'Ensimmäinen maailmansota',18,48,1.3,1,1,'1914-07-28'],[1917,1922,'Venäjän sisällissota',45,54,1],
