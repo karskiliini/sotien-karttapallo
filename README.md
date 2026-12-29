@@ -1,6 +1,8 @@
 # Sotien karttapallo
 
-Animoitu karttapallo, jolla sotien rintamat, miehitykset, johtajat ja joukot liikkuvat päivä kerrallaan. Kaikki on yhdessä HTML-tiedostossa: lataa [`sotien-karttapallo.html`](sotien-karttapallo.html) ja avaa se selaimessa (vaatii WebGL 2:n).
+Animoitu karttapallo, jolla sotien rintamat, miehitykset, johtajat ja joukot liikkuvat päivä kerrallaan.
+
+**Avaa kartta: <https://karskiliini.github.io/sotien-karttapallo/>** (vaatii WebGL 2:n). Kaikki on yhdessä HTML-tiedostossa, joten voit myös ladata [`sotien-karttapallo.html`](sotien-karttapallo.html)-tiedoston ja avata sen omalta koneelta.
 
 ## Päivätarkat jaksot
 
