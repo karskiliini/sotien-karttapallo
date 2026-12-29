@@ -82,6 +82,8 @@ for(const l of g('BEFR')){if(l.d>='1940-05-20'&&l.d<='1940-06-04'&&!l.p.some(q=>
  if(l.d>='1940-06-17')p=[[-6,p[0][1]+.3],...p];const z=p[p.length-1];if(l.d<'1940-06-17'){if(z[0]==6.18)p.pop();p.push(...MA)}R.push([l.d,p])}
 return{R:R.filter(r=>r[0]<'1940-06-25'),M:g('DUNKERQUE').map(l=>[l.d,l.p])}})();
 RINTAMA('NL BE LU FR',['GER','GER ITA'],['FRA','FRA VIC BEL NED LUX'],[...L40.R,['1940-06-25',[[-6,49.5],[-5,47.3],[-2,46.3],[-1.6,45.4],[-.3,45.2],[1,46],[2.9,45.5],[4.6,45.1],[5.7,45.6],[6.1,46.2]]]],{sulku:WE,alku:1,motti:[...L40.M,['1940-06-05',[[2.4,51.05],[2.41,51.05],[2.41,51.06]]]],keski:[2.38,51.03,5],ohita:[[3.05,50.6,13,'1940-05-28','1940-06-01','b']]});
+// kesäkuu 1940: päivätyt kaupungit tarkentavat laskettua linjaa
+TAPAHTUMAT.push({k:'P',d:'1940-06-05',w:'1940-06-24',km:24,jatka:1,sel:'FR',P:Object.values(D40.paikat.filter(p=>p.lat<51.2&&p.lon<8&&p.d>='1940-06-05').reduce((M,p)=>{(M[p.n]??=[p.lon,p.lat,[]])[2].push([p.d,'GER']);return M},{}))});
 const VI='FRK FRL FRJ FRI2 FRB03 FRI11 FRI14 FRM'; R('1940-06-26','1940-07-01',VI+' FRC1',[4,44],{occ:'GER',s:46.4}); O('1940-06-26','1940-06-30','GER','FRI12 FRI13 FRI15',[-.6,45]); S('1940-07-10','VIC',VI+' SY LB TN DZ MA DJ VN LA KH -MA-01 -MA-15 -MA-16'); O('1940-06-30','1940-06-30','GER','FRL03 FRK27',[7,44],{r:[7.4,43.8,8]});
 S('1940-06-28','SOV','MD UA-77'); S('1940-06-28','SOV','UA-51',{}); S('1940-08-30','HUN','RO111 RO112 RO113 RO114 RO115 RO116 RO124 RO123 RO125'); S('1940-09-07','BUL','BG325 BG332');
 O('1940-09-22','1940-09-26','JPN','VN',[106.7,21.8],{r:[106,21.2,130]}); O('1941-07-24','1941-07-29','JPN','VN LA KH',[106.7,10.8]); S('1941-05-09','THA','LA KH',{r:[103,13.3,95]});
