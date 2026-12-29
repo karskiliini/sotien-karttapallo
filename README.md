@@ -11,6 +11,7 @@ Animoitu karttapallo, jolla sotien rintamat, miehitykset, johtajat ja joukot lii
 | 336–323 eaa. | Aleksanteri Suuren sodat: Aleksanterin ja Dareioksen reitit |
 | 58–30 eaa. | Gallian sota, Rooman sisällissodat ja triumvirit: kuusi henkilöä |
 | 1792–1815 | Vallankumous- ja Napoleonin sodat, Napoleonin sijainti päivittäin (1821 asti) |
+| 1914–1919 | Ensimmäinen maailmansota: länsi-, itä-, Italian, Balkanin ja Osmanien rintamat, siirtomaat, arabikapina, Venäjän vallankumous ja sisällissota sekä Suomen sisällissota. 16 henkilöä, 136 joukko-osastoa ja laivastoa, Saksan ilmahyökkäykset, pidemmät kuvaukset 60 tapahtumasta |
 | 1937–1945 | Toinen maailmansota Euroopassa, Pohjois-Afrikassa ja Aasiassa: 13 johtajaa, 20 konferenssia, yli 300 joukko-osastoa ja laivastoa, 40 suurta sotalaivaa, tukialusten iskut. Kevään 1940 rintama ja Dunkerquen motti päivittäin. Holokausti omana kerroksenaan. Pidemmät kuvaukset 97 tapahtumasta |
 | 1980–2011 | Irakin ja Iranin sota, Kuwaitin miehitys, Persianlahden sota ja Irakin sota |
 | 2014–2026 | Ukrainan sota päivittäisine iskuineen, sota ISISiä vastaan sekä Lähi-idän, Venezuelan ja Kuuban tapahtumat lähdelinkkeineen |
@@ -26,6 +27,7 @@ Tämä on havainnollistus, ei tutkimusaineisto.
 - **Ukraina:** hallinta-alueiden monikulmiot ovat karkeita arvioita. Ne eivät korvaa esimerkiksi ISW:n karttoja.
 - **Nykytapahtumat:** pääosin Wikipedian varassa, tilanne 28.12.2026.
 
+- **Ensimmäinen maailmansota:** rintamalinjat on piirretty käsin. Noin 470 paikkakunnan päivistä vajaa kolmannes ja johtajien sijainneista vajaa puolet on lähteestä, joukkojen paikoista 9–29 % rintaman mukaan. Alueet ovat paikoin rintaman liikkeitä suurempia: 756 paikkakuntapäivästä noin 50 poikkeaa kartasta. Venäjän sisällissota ja vuoden 1919 tapahtumat ovat karkeita.
 - **Kevät 1940:** kesäkuun linjat on piirretty käsin noin 60 kaupungin valtauspäivän mukaan. Noin kolmannes joukkojen paikoista löytyi lähteestä, loput ovat arvioita.
 - **Suomen sodat:** rintamalinjat on piirretty käsin noin 130 paikkakunnan ja sotatoimikuvausten mukaan. Talvisodan kaupunkien päivistä 24/41 ja jatkosodan 40/103 on lähteestä, joukkojen paikoista noin neljännes. Luovutettu Karjala on jaettu noin 10 kilometrin soluihin.
 - **Antiikki:** monesta tapahtumasta tunnetaan vain kuukausi tai vuodenaika. Aleksanterin aluekartta on karkea.
@@ -39,10 +41,10 @@ Korjaukset lähteineen ovat tervetulleita.
 ## Rakenne
 
 - `src/app.js` – WebGL-pallo, aikajana, toisto ja käyttöliittymä
-- `src/antiikki.js`, `src/historia.js`, `src/toinen.js`, `src/irak.js`, `src/nyky.js` – omistukset, rintamat, tapahtumat ja konfliktit jaksoittain
+- `src/antiikki.js`, `src/historia.js`, `src/ms1.js`, `src/toinen.js`, `src/irak.js`, `src/nyky.js` – omistukset, rintamat, tapahtumat ja konfliktit jaksoittain
 - `src/maailma.js` – koko aikajanan konfliktit ja nimet
 - `data/` – alueet, reitit, laivat, iskut ja maailmankartat
-- `src/tarkista.js` – konsolissa ajettava vertailu 217 tunnettuun tilanteeseen (yksi poikkeama: Avdijivka, jonka alue on karkeampi kuin rintama)
+- `src/tarkista.js` – konsolissa ajettava vertailu 278 tunnettuun tilanteeseen (yksi poikkeama: Avdijivka, jonka alue on karkeampi kuin rintama)
 - `tyokalut/` – skriptit, joilla aluejaot ja maasto on tehty
 
 Kokoaminen (Node.js, ei riippuvuuksia):
