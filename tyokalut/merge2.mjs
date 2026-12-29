@@ -1,4 +1,4 @@
-import fs from 'fs';const TH=g=>process.argv[2]=='as'?4200:/^(FI|FX|RU-(KR|LEN|MUR|43|40|KRS|BEL)|UA)/.test(g.properties.id)?330:900;
+import fs from 'fs';const TH=g=>process.argv[2]=='as'?4200:/^(FI|FX|RU-(KR|LEN|MUR|43|40|KRS|BEL)|UA)/.test(g.properties.id)?330:/^(BE25|FRE1)/.test(g.properties.id)?26:/^(BE|NL|FRE)/.test(g.properties.id)?150:900;
 const t=JSON.parse(fs.readFileSync('c1.json'));const o=t.objects[Object.keys(t.objects)[0]].geometries;
 const T=t.transform;const len=t.arcs.map(a=>{let x=0,y=0,L=0;a.forEach(([dx,dy],i)=>{x+=dx;y+=dy;if(i)L+=Math.hypot(dx*T.scale[0]*.65,dy*T.scale[1])});return L});
 const use={};o.forEach((g,i)=>{const w=a=>typeof a=='number'?(use[a<0?~a:a]??=[]).push(i):a.forEach(w);w(g.arcs||[])});

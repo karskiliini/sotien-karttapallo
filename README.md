@@ -8,9 +8,12 @@ Animoitu karttapallo, jolla sotien rintamat, miehitykset, johtajat ja joukot lii
 
 | Jakso | Sisältö |
 |---|---|
+| 336–323 eaa. | Aleksanteri Suuren sodat: Aleksanterin ja Dareioksen reitit |
+| 58–30 eaa. | Gallian sota, Rooman sisällissodat ja triumvirit: kuusi henkilöä |
 | 1792–1815 | Vallankumous- ja Napoleonin sodat, Napoleonin sijainti päivittäin (1821 asti) |
-| 1937–1945 | Toinen maailmansota Euroopassa, Pohjois-Afrikassa ja Aasiassa: 13 johtajaa, 20 konferenssia, 297 joukko-osastoa ja laivastoa, 40 suurta sotalaivaa, tukialusten iskut |
-| 2014–2026 | Ukrainan sota sekä Lähi-idän, Venezuelan ja Kuuban tapahtumat lähdelinkkeineen |
+| 1937–1945 | Toinen maailmansota Euroopassa, Pohjois-Afrikassa ja Aasiassa: 13 johtajaa, 20 konferenssia, yli 300 joukko-osastoa ja laivastoa, 40 suurta sotalaivaa, tukialusten iskut. Kevään 1940 rintama ja Dunkerquen motti päivittäin. Holokausti omana kerroksenaan. Pidemmät kuvaukset 97 tapahtumasta |
+| 1980–2011 | Irakin ja Iranin sota, Kuwaitin miehitys, Persianlahden sota ja Irakin sota |
+| 2014–2026 | Ukrainan sota päivittäisine iskuineen, sota ISISiä vastaan sekä Lähi-idän, Venezuelan ja Kuuban tapahtumat lähdelinkkeineen |
 
 Muina aikoina (500 eaa. alkaen) rajat vaihtuvat karttavuosittain.
 
@@ -23,15 +26,21 @@ Tämä on havainnollistus, ei tutkimusaineisto.
 - **Ukraina:** hallinta-alueiden monikulmiot ovat karkeita arvioita. Ne eivät korvaa esimerkiksi ISW:n karttoja.
 - **Nykytapahtumat:** pääosin Wikipedian varassa, tilanne 28.12.2026.
 
+- **Antiikki:** monesta tapahtumasta tunnetaan vain kuukausi tai vuodenaika. Aleksanterin aluekartta on karkea.
+- **Irakin sodat:** linjat, joukkojen reitit ja osa kaupunkien päivistä ovat arvioita.
+- **Ukrainan iskut:** luvut ovat Ukrainan ilmavoimien ilmoittamia. Paikat on luokiteltu uutisista koneellisesti.
+- **Holokausti:** kuljetuksista mukana on vain osa. Uhriluvut ovat tutkijoiden vaihteluvälejä.
+- **Maisema:** uusien saarten, patojärvien ja muuttuneiden rannikoiden muodot ja osa päivistä ovat arvioita.
+
 Korjaukset lähteineen ovat tervetulleita.
 
 ## Rakenne
 
 - `src/app.js` – WebGL-pallo, aikajana, toisto ja käyttöliittymä
-- `src/historia.js`, `src/toinen.js`, `src/nyky.js` – omistukset, rintamat, tapahtumat ja konfliktit jaksoittain
+- `src/antiikki.js`, `src/historia.js`, `src/toinen.js`, `src/irak.js`, `src/nyky.js` – omistukset, rintamat, tapahtumat ja konfliktit jaksoittain
 - `src/maailma.js` – koko aikajanan konfliktit ja nimet
 - `data/` – alueet, reitit, laivat, iskut ja maailmankartat
-- `src/tarkista.js` – konsolissa ajettava vertailu 138 tunnettuun tilanteeseen (yksi poikkeama: Avdijivka, jonka alue on karkeampi kuin rintama)
+- `src/tarkista.js` – konsolissa ajettava vertailu 182 tunnettuun tilanteeseen (yksi poikkeama: Avdijivka, jonka alue on karkeampi kuin rintama)
 - `tyokalut/` – skriptit, joilla aluejaot ja maasto on tehty
 
 Kokoaminen (Node.js, ei riippuvuuksia):
@@ -42,11 +51,14 @@ node src/kokoa.mjs
 
 ## Lähteet ja lisenssi
 
-Koodi on lisensoitu GPL-3.0:lla ([LICENSE](LICENSE)).
+Koodi on lisensoitu GPL-3.0:lla ([LICENSE](LICENSE)). Aineistoilla on omat ehtonsa, ja koottu HTML-tiedosto sisältää ne kaikki. **Iskuaineiston takia koottua tiedostoa ei saa käyttää kaupallisesti.** Jos poistat tiedoston `data/ukr_iskut.json` ja kokoat uudelleen, tämä rajoitus poistuu.
 
 - Historialliset rajat: [aourednik/historical-basemaps](https://github.com/aourednik/historical-basemaps), GPL-3.0
 - NUTS-alueet: © EuroGeographics, Eurostat GISCO. Aineiston kaupallinen käyttö vaatii EuroGeographicsin luvan.
 - Muut alueet, vesistöt ja maasto: [Natural Earth](https://www.naturalearthdata.com), vapaa
 - Kolmiointi: [earcut](https://github.com/mapbox/earcut), ISC
 - Napoleonin reitti: A. Schuermans, *Itinéraire général de Napoléon Iᵉʳ*
+- Ukrainan iskujen päiväluvut (`data/ukr_iskut.json`): Petro Ivaniuk, [Massive Missile Attacks on Ukraine](https://www.kaggle.com/datasets/piterfm/massive-missile-attacks-on-ukraine), **CC BY-NC-SA 4.0, ei kaupalliseen käyttöön**
+- Ukrainan iskujen paikat (`data/ukr_iskukohteet.json`): [VIINA 2.0](https://github.com/zhukovyuri/VIINA), ODbL 1.0, ja Wikipedia, CC BY-SA 4.0
+- Holokaustin kuljetukset ja paikat: [statistik-des-holocaust.de](https://www.statistik-des-holocaust.de) ja Wikipedia, lähde jokaisella rivillä
 - Suuret laivat: [combinedfleet.com](http://www.combinedfleet.com) ja Wikipedia
