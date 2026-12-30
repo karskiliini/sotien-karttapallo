@@ -1,7 +1,7 @@
 // Itärintaman 1941–45 solut: alkuperäinen aluekoodi (u) × lähin paikkakunta (n). Vain alueet, joilla on paikkakuntia.
 // node tyokalut/itarintama.mjs <mapshaper> <työkansio>
 import fs from 'fs';import{execFileSync as ex}from'child_process';
-const[,,ms,W]=process.argv,OK=/^(RU|UA|BY|MD|LT|LV|EE|PL|RO|SK|HU|CZ|DE3|DE4|DE8)/,EI=/^RU-(KR|MUR|SAK)$/;
+const[,,ms,W]=process.argv,OK=/^(RU|UA|BY|MD|LT|LV|EE|PL|RO|SK|HU|CZ|DE3|DE4|DE8|DED|DEE|DEG|AT|BG|RS)/,EI=/^RU-(KR|MUR|SAK)$/;
 const T=fs.readdirSync('data').filter(f=>/^ita_paikat_.*\.json$/.test(f)).sort().flatMap(f=>JSON.parse(fs.readFileSync('data/'+f)));
 const k0=p=>Math.cos(p[1]*Math.PI/180);
 ex(ms,['data/alueet.json','-filter',`${OK}.test(u)&&!${EI}.test(u)`,'-dissolve','u','-o',W+'/ita_kaikki.json','format=geojson'],{stdio:'pipe'});

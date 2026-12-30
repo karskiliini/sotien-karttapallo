@@ -15,7 +15,7 @@ Animoitu karttapallo, jolla sotien rintamat, miehitykset, johtajat ja joukot lii
 | 1095–1291 | Ristiretket: kaikki numeroidut retket, Levantin linnat ja kaupungit omina alueinaan, Konstantinopoli 1204, Reconquista, albigenssit, mongolit sekä Baltian ja Suomen ristiretket. Kymmenen henkilöä, 68 joukkoa |
 | 1792–1815 | Vallankumous- ja Napoleonin sodat, Napoleonin sijainti päivittäin (1821 asti) |
 | 1914–1919 | Ensimmäinen maailmansota: länsi-, itä-, Italian, Balkanin ja Osmanien rintamat, siirtomaat, arabikapina, Venäjän vallankumous ja sisällissota sekä Suomen sisällissota. 16 henkilöä, 136 joukko-osastoa ja laivastoa, Saksan ilmahyökkäykset, pidemmät kuvaukset 60 tapahtumasta |
-| 1937–1945 | Toinen maailmansota Euroopassa, Pohjois-Afrikassa ja Aasiassa: 13 johtajaa, 20 konferenssia, yli 300 joukko-osastoa ja laivastoa, 40 suurta sotalaivaa, tukialusten iskut. Kevään 1940 rintama ja Dunkerquen motti päivittäin. Holokausti omana kerroksenaan. Pidemmät kuvaukset 97 tapahtumasta |
+| 1936–1945 | Espanjan sisällissota (116 yksikköä, 801 paikkakuntaa). Toinen maailmansota Euroopassa, Pohjois-Afrikassa ja Aasiassa: 13 johtajaa, 20 konferenssia, yli 900 joukko-osastoa ja laivastoa, 40 suurta sotalaivaa, tukialusten iskut. Kevään 1940 rintama ja Dunkerquen motti päivittäin. Holokausti omana kerroksenaan. Pidemmät kuvaukset 97 tapahtumasta |
 | 1980–2011 | Irakin ja Iranin sota, Kuwaitin miehitys, Persianlahden sota ja Irakin sota |
 | 2014–2026 | Ukrainan sota päivittäisine iskuineen, sota ISISiä vastaan sekä Lähi-idän, Venezuelan ja Kuuban tapahtumat lähdelinkkeineen |
 
@@ -25,8 +25,8 @@ Muina aikoina (500 eaa. alkaen) rajat vaihtuvat karttavuosittain.
 
 Tämä on havainnollistus, ei tutkimusaineisto.
 
-- **Rintamat:** tunnetut tilanteet on piirretty käsin. Niiden välissä kunkin alueen vaihtumispäivä on laskettu rintamalinjan etäisyydestä. Rajat noudattavat nykyisiä aluejakoja.
-- **Itärintama 1941–45:** rintamalinja on piirretty yleistiedon pohjalta, ja siinä on virheitä (esimerkiksi Kursk on 1.1.1942 väärällä puolella). Linja rakennetaan uusiksi kaupunkien valtaus- ja vapautuspäivistä.
+- **Rintamat:** ellei alla sanota muuta, tunnetut tilanteet on piirretty käsin. Niiden välissä kunkin alueen vaihtumispäivä on laskettu rintamalinjan etäisyydestä. Rajat noudattavat nykyisiä aluejakoja.
+- **Itärintama 1941–45:** kukin alue seuraa lähintä 2 642 paikkakunnasta, joilla on valtaus- ja vapautuspäivät. Niistä 1 550 (59 %) on merkitty lähteestä löytyneiksi, muut ovat arvioita. Heikoin kohta on etelä (Kuban, Kaukasus, Stalingradin ympäristö), jossa lähteestä on 18 %. Päivät voivat heittää muutaman päivän, ja kaupunkien välinen linja on laskennallinen. Sitä ei ole verrattu julkaistuihin tilannekarttoihin. Partisaanialueet näkyvät Saksan hallussa. Kroatia, Bosnia ja Slovenia perustuvat yhä käsin piirrettyyn linjaan.
 - **Saarrostukset ja pihtiliikkeet:** kaikilta aikakausilta mukana on 380 saarrostusta tai piiritystä ja 256 hyökkäysliikettä. Lähteestä löytyneiksi on merkitty niistä 192 ja 123, muut ovat arvioita. Ääriviivat, nuolten reitit ja välipäivät ovat aina arvioita paikannimien ja sotatoimikuvausten mukaan.
 - **Espanjan sisällissota:** kukin alue seuraa lähintä 801 paikkakunnasta. Niistä 144 on tarkistettu lähteestä, muiden päivät ovat arvioita. Joukkojen sijainneista 4 % on lähteestä.
 - **Stalingrad, Normandia, Arnhem, Ardennit ja Berliini yksiköittäin:** 612 yksikköä. Sijainneista on lähteestä Stalingradissa 7 %, Normandiassa 2 %, Arnhemissa ja Ardenneilla 35 % ja Berliinissä 6 %. Muut ovat arvioita.
@@ -55,7 +55,7 @@ Korjaukset lähteineen ovat tervetulleita.
 - `src/antiikki.js`, `src/rooma.js`, `src/ristiretket.js`, `src/historia.js`, `src/ms1.js`, `src/toinen.js`, `src/irak.js`, `src/nyky.js` – omistukset, rintamat, tapahtumat ja konfliktit jaksoittain
 - `src/maailma.js` – koko aikajanan konfliktit ja nimet
 - `data/` – alueet, reitit, laivat, iskut ja maailmankartat
-- `src/tarkista.js` – konsolissa ajettava vertailu 414 tunnettuun tilanteeseen (yksi poikkeama: Avdijivka, jonka alue on karkeampi kuin rintama)
+- `src/tarkista.js` – konsolissa ajettava vertailu 788 tunnettuun tilanteeseen (yksi poikkeama: Avdijivka, jonka alue on karkeampi kuin rintama)
 - `tyokalut/` – skriptit, joilla aluejaot ja maasto on tehty
 
 Kokoaminen (Node.js, ei riippuvuuksia):
