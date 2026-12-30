@@ -28,6 +28,8 @@ Tämä on havainnollistus, ei tutkimusaineisto.
 - **Rintamat:** tunnetut tilanteet on piirretty käsin. Niiden välissä kunkin alueen vaihtumispäivä on laskettu rintamalinjan etäisyydestä. Rajat noudattavat nykyisiä aluejakoja.
 - **Itärintama 1941–45:** rintamalinja on piirretty yleistiedon pohjalta, ja siinä on virheitä (esimerkiksi Kursk on 1.1.1942 väärällä puolella). Linja rakennetaan uusiksi kaupunkien valtaus- ja vapautuspäivistä.
 - **Saarrostukset ja pihtiliikkeet:** kaikilta aikakausilta mukana on 380 saarrostusta tai piiritystä ja 256 hyökkäysliikettä. Lähteestä löytyneiksi on merkitty niistä 192 ja 123, muut ovat arvioita. Ääriviivat, nuolten reitit ja välipäivät ovat aina arvioita paikannimien ja sotatoimikuvausten mukaan.
+- **Espanjan sisällissota:** kukin alue seuraa lähintä 801 paikkakunnasta. Niistä 144 on tarkistettu lähteestä, muiden päivät ovat arvioita. Joukkojen sijainneista 4 % on lähteestä.
+- **Stalingrad, Normandia, Arnhem, Ardennit ja Berliini yksiköittäin:** 612 yksikköä. Sijainneista on lähteestä Stalingradissa 7 %, Normandiassa 2 %, Arnhemissa ja Ardenneilla 35 % ja Berliinissä 6 %. Muut ovat arvioita.
 - **Merkintä `s` / `m`:** `s` tarkoittaa, että päivä ja paikka löytyivät avatusta lähteestä, `m` että tieto on kielimallin muistista eikä sitä ole tarkistettu. **Valtaosa toisen maailmansodan joukkojen reiteistä ja suuri osa johtajien sijainneista on `m`.** Sovelluksessa johtajan `m`-sijainnin kohdalla lukee ”arvio”.
 - **Ukraina:** hallinta-alueiden monikulmiot ovat karkeita arvioita. Ne eivät korvaa esimerkiksi ISW:n karttoja.
 - **Nykytapahtumat:** pääosin Wikipedian varassa, tilanne 28.12.2026.
