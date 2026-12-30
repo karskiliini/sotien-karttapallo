@@ -90,7 +90,7 @@ const ERAS=[
  {id:'ris',a:D('1095-11-27'),b:D('1292-01-01'),H:RIS,geo:['d-geo!SY|LB|IL|PS|JO|TR62|TR63|TRC|TRB1|EG-SIN|EG-JS','d-geo3','d-geo5'],dflt:'HEI',base:t=>t<day(1200)?'1100':t<day(1279)?'1200':'1279',before:[D('1096-08-15'),'Paavi kutsuu ristiretkelle'],after:[D('1291-08-14'),'Ristiretkivaltiot ovat kukistuneet'],laaja:1,vanha:1},
  {id:'nap',a:day(1792),b:day(1816),H:HIST,geo:['d-geo'],dflt:'HRE',base:t=>t<day(1800)?'1783':'1800',before:[D('1792-04-20'),'Ennen vallankumoussotia'],after:[D('1815-07-08'),'Wienin kongressin Eurooppa']},
  {id:'m1',a:D('1914-06-28'),b:D('1919-06-29'),H:MS1,geo:['d-geo','d-geo3','d-geo4'],dflt:'NEJ',base:()=>'1914',before:[D('1914-07-28'),'Sarajevosta sotaan'],after:[D('1918-11-11'),'Aselevon jälkeen'],laaja:1},
- {id:'w2',a:ESPD.valmis?D('1936-07-17'):day(1937,7),b:day(1946),H:W2,geo:[ESPD.valmis?'d-geo!ES|EH|MA-01|MA-15|MA-16':'d-geo','d-geo2','d-geo6'],dflt:'GBR',base:()=>'1938',before:[D('1937-07-07'),'Ennen sotaa'],after:[D('1945-09-02'),'Sodan jälkeen']},
+ {id:'w2',a:ESPD.valmis?D('1936-07-17'):day(1937,7),b:day(1946),H:W2,geo:['d-geo!'+['ES','EH','MA-01','MA-15','MA-16',...(ITD.koodit?ITD.koodit.split('|'):[])].join('|'),'d-geo2','d-geo6','d-geo7'],dflt:'GBR',base:()=>'1938',before:[D('1937-07-07'),'Ennen sotaa'],after:[D('1945-09-02'),'Sodan jälkeen']},
  {id:'irak',a:day(1980,9,1),b:day(2012),H:IRAK,geo:['d-geo','d-geo3'],dflt:'HEI',base:t=>t<day(2003)?'1994':'2010',before:[D('1980-09-22'),'Ennen Irakin ja Iranin sotaa'],after:[D('2011-12-18'),'Yhdysvallat on vetäytynyt Irakista'],laaja:1},
  {id:'ny',laaja:1,a:day(2014,2,20),b:day(2027),H:NYKY,geo:['d-geo','d-geo3'],dflt:'RUS',base:()=>'2010',before:[0,''],after:[1e9,'']}];
 const eraAt=t=>ERAS.find(e=>t>=e.a&&t<e.b)||null, inEra=t=>!!eraAt(t);

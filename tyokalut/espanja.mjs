@@ -13,5 +13,5 @@ const near=p=>{let b=0,d=1e9;T.forEach((t,i)=>{const e=Math.hypot((t.lon-p[0])*k
 for(const t of T){const p=[t.lon,t.lat];pts.push(p);(H[kk(...p)]??=[]).push(p)}
 fs.writeFileSync(W+'/esp_vor.json',JSON.stringify({type:'FeatureCollection',features:pts.map(p=>({type:'Feature',properties:{c:near(p)},geometry:{type:'Polygon',coordinates:[cell(p)]}}))}));
 fs.writeFileSync(W+'/esp_n.json',JSON.stringify(T.map(t=>t.n)));
-ex(ms,['-i',W+'/esp_vor.json','snap','-dissolve2','c','-clip',W+'/esp_maski.json','-filter-slivers','min-area=3km2','-clean','-each',`u="ESP",n=${JSON.stringify(T.map(t=>t.n))}[c]`,'-filter-fields','u,n','-rename-layers','c','-o','data/alueet-espanja.json','format=topojson','quantization=20000'],{stdio:'inherit'});
+ex(ms,['-i',W+'/esp_vor.json','snap','-dissolve2','c','-clip',W+'/esp_maski.json','-filter-slivers','min-area=3km2','-clean','gap-fill-area=30km2','-each',`u="ESP",n=${JSON.stringify(T.map(t=>t.n))}[c]`,'-filter-fields','u,n','-rename-layers','c','-o','data/alueet-espanja.json','format=topojson','quantization=20000'],{stdio:'inherit'});
 console.log(fs.statSync('data/alueet-espanja.json').size,JSON.parse(fs.readFileSync('data/alueet-espanja.json')).objects.c.geometries.length,'solua',T.length,'paikkaa');
