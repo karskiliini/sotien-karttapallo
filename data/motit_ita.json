@@ -1,0 +1,5970 @@
+[
+ {
+  "n": "Brestin linnoitus",
+  "x": "Puna-armeijan joukkoja jäi Brestin linnoitukseen saksalaisten saarrettua sen hyökkäyksen ensimmäisenä päivänä. Itäfortti antautui ilmapommitusten jälkeen 29.6.; yksittäisiä puolustajia taisteli vielä heinäkuussa.",
+  "o": "SOV",
+  "v": "GER",
+  "a": "1941-06-22",
+  "b": "1941-06-29",
+  "t": [
+   [
+    "1941-06-22",
+    [
+     [
+      23.674,
+      52.083
+     ],
+     [
+      23.6704,
+      52.0888
+     ],
+     [
+      23.6609,
+      52.0924
+     ],
+     [
+      23.6491,
+      52.0924
+     ],
+     [
+      23.6396,
+      52.0888
+     ],
+     [
+      23.636,
+      52.083
+     ],
+     [
+      23.6396,
+      52.0772
+     ],
+     [
+      23.6491,
+      52.0736
+     ],
+     [
+      23.6609,
+      52.0736
+     ],
+     [
+      23.6704,
+      52.0772
+     ]
+    ]
+   ]
+  ],
+  "loppu": "tuhottu",
+  "q": "s",
+  "u": "https://en.wikipedia.org/wiki/Defense_of_Brest_Fortress"
+ },
+ {
+  "n": "Raseiniain motti (2. panssaridivisioona)",
+  "x": "Neuvostoliiton 3. koneellistetun armeijakunnan 2. panssaridivisioona jäi polttoaineetta Raseiniain seudulle saksalaisten 4. panssariryhmän saartamaksi. Divisioona tuhoutui lähes kokonaan ja komentaja Soljankin kaatui. Päivät ja rajat arvio.",
+  "o": "SOV",
+  "v": "GER",
+  "a": "1941-06-24",
+  "b": "1941-06-26",
+  "t": [
+   [
+    "1941-06-24",
+    [
+     [
+      22.95,
+      55.4
+     ],
+     [
+      23.15,
+      55.33
+     ],
+     [
+      23.35,
+      55.35
+     ],
+     [
+      23.45,
+      55.45
+     ],
+     [
+      23.3,
+      55.55
+     ],
+     [
+      23.05,
+      55.52
+     ]
+    ]
+   ],
+   [
+    "1941-06-26",
+    [
+     [
+      23.087,
+      55.428
+     ],
+     [
+      23.177,
+      55.396
+     ],
+     [
+      23.268,
+      55.405
+     ],
+     [
+      23.312,
+      55.45
+     ],
+     [
+      23.245,
+      55.495
+     ],
+     [
+      23.133,
+      55.482
+     ]
+    ]
+   ]
+  ],
+  "loppu": "tuhottu",
+  "q": "m",
+  "u": "https://en.wikipedia.org/wiki/Battle_of_Raseiniai"
+ },
+ {
+  "n": "Białystokin–Volkovyskin motti (10. A)",
+  "x": "Saksan 4. ja 9. armeija yhtyivät Białystokin itäpuolella 28.6. ja erottivat pääosan Neuvostoliiton 10. armeijasta. Osa pääsi murtautumaan itään, muut tuhottiin tai vangittiin. Rajat arvio.",
+  "o": "SOV",
+  "v": "GER",
+  "a": "1941-06-28",
+  "b": "1941-07-01",
+  "t": [
+   [
+    "1941-06-28",
+    [
+     [
+      23.3,
+      53.15
+     ],
+     [
+      23.6,
+      52.95
+     ],
+     [
+      24.2,
+      52.95
+     ],
+     [
+      24.8,
+      53.0
+     ],
+     [
+      24.95,
+      53.15
+     ],
+     [
+      24.7,
+      53.35
+     ],
+     [
+      24.2,
+      53.45
+     ],
+     [
+      23.7,
+      53.45
+     ],
+     [
+      23.35,
+      53.35
+     ]
+    ]
+   ],
+   [
+    "1941-06-30",
+    [
+     [
+      24.2,
+      53.12
+     ],
+     [
+      24.4,
+      53.02
+     ],
+     [
+      24.6,
+      53.0
+     ],
+     [
+      24.85,
+      53.02
+     ],
+     [
+      24.95,
+      53.12
+     ],
+     [
+      24.85,
+      53.24
+     ],
+     [
+      24.6,
+      53.28
+     ],
+     [
+      24.4,
+      53.28
+     ],
+     [
+      24.25,
+      53.22
+     ]
+    ]
+   ]
+  ],
+  "loppu": "tuhottu",
+  "q": "m",
+  "u": "https://en.wikipedia.org/wiki/Battle_of_Białystok–Minsk"
+ },
+ {
+  "n": "Dubnon motti (Popelin ryhmä)",
+  "x": "8. koneellistetun armeijakunnan 34. ja osia 12. panssaridivisioonasta eteni Dubnon seudulle Saksan panssarien selustaan ja jäi eristyksiin. Popelin ryhmä menetti raskaan kalustonsa; jäännökset kulkivat viikkojen ajan selustassa ennen pääsyään omien puolelle. Päivät ja rajat arvio.",
+  "o": "SOV",
+  "v": "GER",
+  "a": "1941-06-28",
+  "b": "1941-07-01",
+  "t": [
+   [
+    "1941-06-28",
+    [
+     [
+      25.4,
+      50.3
+     ],
+     [
+      25.6,
+      50.27
+     ],
+     [
+      25.76,
+      50.35
+     ],
+     [
+      25.76,
+      50.43
+     ],
+     [
+      25.62,
+      50.44
+     ],
+     [
+      25.45,
+      50.39
+     ]
+    ]
+   ]
+  ],
+  "loppu": "murtautui",
+  "q": "m",
+  "u": "https://en.wikipedia.org/wiki/8th_Mechanized_Corps_(Soviet_Union)"
+ },
+ {
+  "n": "Novogrudokin–Minskin motti (3. ja 13. A)",
+  "x": "Panssariryhmät 2 ja 3 yhtyivät Minskin itäpuolella 29.6., ja länteen jäi suuri motti Novogrudokin ja Nalibokin metsien alueelle. Motit tuhottiin heinäkuun 9. päivään mennessä; arviolta 250 000 puna-armeijan sotilasta pääsi silti pois koko taistelualueelta. Rajat arvio.",
+  "o": "SOV",
+  "v": "GER",
+  "a": "1941-06-29",
+  "b": "1941-07-08",
+  "t": [
+   [
+    "1941-06-29",
+    [
+     [
+      24.8,
+      53.2
+     ],
+     [
+      25.4,
+      53.05
+     ],
+     [
+      26.2,
+      53.3
+     ],
+     [
+      27.2,
+      53.6
+     ],
+     [
+      27.55,
+      53.85
+     ],
+     [
+      27.2,
+      54.0
+     ],
+     [
+      26.4,
+      53.95
+     ],
+     [
+      25.6,
+      53.8
+     ],
+     [
+      25.0,
+      53.5
+     ]
+    ]
+   ],
+   [
+    "1941-07-03",
+    [
+     [
+      25.29,
+      53.34
+     ],
+     [
+      25.68,
+      53.242
+     ],
+     [
+      26.2,
+      53.405
+     ],
+     [
+      26.85,
+      53.6
+     ],
+     [
+      27.078,
+      53.763
+     ],
+     [
+      26.85,
+      53.86
+     ],
+     [
+      26.33,
+      53.828
+     ],
+     [
+      25.81,
+      53.73
+     ],
+     [
+      25.42,
+      53.535
+     ]
+    ]
+   ],
+   [
+    "1941-07-07",
+    [
+     [
+      25.71,
+      53.55
+     ],
+     [
+      25.89,
+      53.505
+     ],
+     [
+      26.13,
+      53.58
+     ],
+     [
+      26.43,
+      53.67
+     ],
+     [
+      26.535,
+      53.745
+     ],
+     [
+      26.43,
+      53.79
+     ],
+     [
+      26.19,
+      53.775
+     ],
+     [
+      25.95,
+      53.73
+     ],
+     [
+      25.77,
+      53.64
+     ]
+    ]
+   ]
+  ],
+  "loppu": "tuhottu",
+  "q": "s",
+  "u": "https://en.wikipedia.org/wiki/Battle_of_Białystok–Minsk"
+ },
+ {
+  "n": "Nevelin motti (51. jalkaväkiarmeijakunta)",
+  "x": "Saksalaiset saartoivat 22. armeijan 51. jalkaväkiarmeijakunnan Nevelin länsipuolelle 16.7. Neuvostojoukkojen vastaisku Velikije Lukin suunnalla auttoi osan ulos noin 21.7. Loppupäivä ja rajat arvio.",
+  "o": "SOV",
+  "v": "GER",
+  "a": "1941-07-16",
+  "b": "1941-07-21",
+  "t": [
+   [
+    "1941-07-16",
+    [
+     [
+      29.3,
+      56.0
+     ],
+     [
+      29.6,
+      55.95
+     ],
+     [
+      29.85,
+      56.0
+     ],
+     [
+      29.88,
+      56.12
+     ],
+     [
+      29.65,
+      56.22
+     ],
+     [
+      29.35,
+      56.15
+     ]
+    ]
+   ]
+  ],
+  "loppu": "murtautui",
+  "q": "m",
+  "u": "https://en.wikipedia.org/wiki/22nd_Army_(Soviet_Union)"
+ },
+ {
+  "n": "Mogiljovin motti (61. ak)",
+  "x": "Saksalaiset saartoivat Mogiljovin puolustajat (61. jalkaväkiarmeijakunta ja osia muista yhtymistä) Dneprin rannalle. Ammukset loppuivat heinäkuun lopulla; osa yritti murtautua ulos. Päivät ja rajat arvio.",
+  "o": "SOV",
+  "v": "GER",
+  "a": "1941-07-16",
+  "b": "1941-07-27",
+  "t": [
+   [
+    "1941-07-16",
+    [
+     [
+      30.15,
+      53.82
+     ],
+     [
+      30.35,
+      53.78
+     ],
+     [
+      30.55,
+      53.85
+     ],
+     [
+      30.55,
+      54.0
+     ],
+     [
+      30.35,
+      54.06
+     ],
+     [
+      30.15,
+      53.98
+     ]
+    ]
+   ],
+   [
+    "1941-07-24",
+    [
+     [
+      30.226,
+      53.856
+     ],
+     [
+      30.346,
+      53.832
+     ],
+     [
+      30.466,
+      53.874
+     ],
+     [
+      30.466,
+      53.964
+     ],
+     [
+      30.346,
+      54.0
+     ],
+     [
+      30.226,
+      53.952
+     ]
+    ]
+   ]
+  ],
+  "loppu": "tuhottu",
+  "q": "m",
+  "u": "https://en.wikipedia.org/wiki/Siege_of_Mogilev"
+ },
+ {
+  "n": "Smolenskin motti (16., 19. ja 20. A)",
+  "x": "Saksan panssariryhmät kiersivät Smolenskin etelästä ja pohjoisesta heinäkuun puolivälissä; rengas sulkeutui vasta 27.7. Jartsevon–Solovjovon suunnalla. Osa 16. ja 20. armeijasta, noin 50 000 miestä, pääsi ulos Dneprin yli. Saksalaiset ilmoittivat koko taistelusta 309 000 vankia. Rajat arvio.",
+  "o": "SOV",
+  "v": "GER",
+  "a": "1941-07-27",
+  "b": "1941-08-05",
+  "t": [
+   [
+    "1941-07-27",
+    [
+     [
+      31.65,
+      54.72
+     ],
+     [
+      32.04,
+      54.688
+     ],
+     [
+      32.43,
+      54.785
+     ],
+     [
+      32.723,
+      54.915
+     ],
+     [
+      32.56,
+      54.98
+     ],
+     [
+      32.235,
+      54.98
+     ],
+     [
+      31.845,
+      54.947
+     ],
+     [
+      31.617,
+      54.85
+     ]
+    ]
+   ],
+   [
+    "1941-08-03",
+    [
+     [
+      32.35,
+      54.82
+     ],
+     [
+      32.52,
+      54.81
+     ],
+     [
+      32.7,
+      54.85
+     ],
+     [
+      32.86,
+      54.93
+     ],
+     [
+      32.78,
+      54.98
+     ],
+     [
+      32.62,
+      54.98
+     ],
+     [
+      32.45,
+      54.95
+     ],
+     [
+      32.34,
+      54.89
+     ]
+    ]
+   ]
+  ],
+  "loppu": "tuhottu",
+  "q": "s",
+  "u": "https://en.wikipedia.org/wiki/Battle_of_Smolensk_(1941)"
+ },
+ {
+  "n": "Umanin motti (6. ja 12. A, Pidvysoke)",
+  "x": "Saksan 1. panssariryhmä ja 17. armeija sekä Unkarin nopea armeijakunta saartoivat 6. ja 12. armeijan Umanin kaakkoispuolelle. Viimeiset joukot Pidvysoken metsissä (Zelena Brama) alkoivat antautua 7.8.; molemmat armeijankomentajat jäivät vangiksi. Rajat arvio.",
+  "o": "SOV",
+  "v": "GER",
+  "a": "1941-08-02",
+  "b": "1941-08-08",
+  "t": [
+   [
+    "1941-08-02",
+    [
+     [
+      29.85,
+      48.72
+     ],
+     [
+      30.35,
+      48.5
+     ],
+     [
+      30.85,
+      48.45
+     ],
+     [
+      31.0,
+      48.63
+     ],
+     [
+      30.8,
+      48.85
+     ],
+     [
+      30.4,
+      48.93
+     ],
+     [
+      30.0,
+      48.9
+     ]
+    ]
+   ],
+   [
+    "1941-08-04",
+    [
+     [
+      30.027,
+      48.682
+     ],
+     [
+      30.413,
+      48.518
+     ],
+     [
+      30.797,
+      48.49
+     ],
+     [
+      30.88,
+      48.627
+     ],
+     [
+      30.742,
+      48.793
+     ],
+     [
+      30.468,
+      48.847
+     ],
+     [
+      30.192,
+      48.82
+     ]
+    ]
+   ],
+   [
+    "1941-08-06",
+    [
+     [
+      30.275,
+      48.615
+     ],
+     [
+      30.45,
+      48.54
+     ],
+     [
+      30.625,
+      48.528
+     ],
+     [
+      30.663,
+      48.59
+     ],
+     [
+      30.6,
+      48.665
+     ],
+     [
+      30.475,
+      48.69
+     ],
+     [
+      30.35,
+      48.678
+     ]
+    ]
+   ]
+  ],
+  "loppu": "tuhottu",
+  "q": "s",
+  "u": "https://en.wikipedia.org/wiki/Battle_of_Uman"
+ },
+ {
+  "n": "Roslavlin motti (Katšalovin ryhmä)",
+  "x": "Guderianin joukot valtasivat Roslavlin ja saartoivat sen pohjoispuolelle 28. armeijan komentajan Katšalovin johtaman ryhmän. Katšalov kaatui; saksalaiset ilmoittivat runsaat 38 000 vankia. Päivät ja rajat arvio.",
+  "o": "SOV",
+  "v": "GER",
+  "a": "1941-08-03",
+  "b": "1941-08-08",
+  "t": [
+   [
+    "1941-08-03",
+    [
+     [
+      32.6,
+      53.95
+     ],
+     [
+      32.85,
+      53.98
+     ],
+     [
+      33.05,
+      54.1
+     ],
+     [
+      33.0,
+      54.3
+     ],
+     [
+      32.7,
+      54.35
+     ],
+     [
+      32.45,
+      54.2
+     ],
+     [
+      32.45,
+      54.05
+     ]
+    ]
+   ]
+  ],
+  "loppu": "tuhottu",
+  "q": "m",
+  "u": "https://en.wikipedia.org/wiki/Battle_of_Smolensk_(1941)"
+ },
+ {
+  "n": "Tallinnan piiritys",
+  "x": "Saksalaiset katkaisivat maayhteyden Tallinnaan saavuttuaan Suomenlahden rannalle itäpuolella. Puolustajat ja siviilejä evakuoitiin 27.–31.8. meritse Kronstadtiin, ja saattueet kärsivät miinoista ja ilmahyökkäyksistä raskaita tappioita. Alkupäivä ja rajat arvio.",
+  "o": "SOV",
+  "v": "GER",
+  "a": "1941-08-07",
+  "b": "1941-08-28",
+  "t": [
+   [
+    "1941-08-07",
+    [
+     [
+      24.35,
+      59.45
+     ],
+     [
+      24.5,
+      59.32
+     ],
+     [
+      24.75,
+      59.28
+     ],
+     [
+      25.05,
+      59.35
+     ],
+     [
+      25.15,
+      59.5
+     ],
+     [
+      24.85,
+      59.55
+     ],
+     [
+      24.55,
+      59.55
+     ]
+    ]
+   ],
+   [
+    "1941-08-27",
+    [
+     [
+      24.62,
+      59.45
+     ],
+     [
+      24.66,
+      59.4
+     ],
+     [
+      24.75,
+      59.39
+     ],
+     [
+      24.85,
+      59.42
+     ],
+     [
+      24.9,
+      59.47
+     ],
+     [
+      24.78,
+      59.48
+     ],
+     [
+      24.68,
+      59.47
+     ]
+    ]
+   ]
+  ],
+  "loppu": "murtautui",
+  "q": "m",
+  "u": "https://en.wikipedia.org/wiki/Soviet_evacuation_of_Tallinn"
+ },
+ {
+  "n": "Odessan piiritys",
+  "x": "Romanian 4. armeija piiritti Odessan elokuussa 1941 ja hyökkäsi sitä vastaan raskain tappioin. Mustanmeren laivasto evakuoi varuskunnan Sevastopoliin, viimeiset 15.–16.10. Alkupäivä ja rajat arvio.",
+  "o": "SOV",
+  "v": "ROM",
+  "a": "1941-08-08",
+  "b": "1941-10-16",
+  "t": [
+   [
+    "1941-08-08",
+    [
+     [
+      30.45,
+      46.3
+     ],
+     [
+      30.7,
+      46.4
+     ],
+     [
+      30.85,
+      46.55
+     ],
+     [
+      31.1,
+      46.65
+     ],
+     [
+      31.15,
+      46.75
+     ],
+     [
+      30.75,
+      46.85
+     ],
+     [
+      30.45,
+      46.75
+     ],
+     [
+      30.35,
+      46.55
+     ],
+     [
+      30.2,
+      46.4
+     ]
+    ]
+   ],
+   [
+    "1941-09-25",
+    [
+     [
+      30.6,
+      46.36
+     ],
+     [
+      30.74,
+      46.42
+     ],
+     [
+      30.82,
+      46.52
+     ],
+     [
+      30.95,
+      46.6
+     ],
+     [
+      30.95,
+      46.66
+     ],
+     [
+      30.75,
+      46.7
+     ],
+     [
+      30.6,
+      46.65
+     ],
+     [
+      30.5,
+      46.55
+     ],
+     [
+      30.45,
+      46.42
+     ]
+    ]
+   ]
+  ],
+  "loppu": "murtautui",
+  "q": "m",
+  "u": "https://en.wikipedia.org/wiki/Siege_of_Odessa_(1941)"
+ },
+ {
+  "n": "Kritševin–Klimovitšin motti",
+  "x": "XXIV panssariarmeijakunta saartoi Neuvostoliiton 13. armeijan joukkoja Kritševin ja Klimovitšin väliin. Suurin osa vangittiin tai tuhottiin. Päivät ja rajat arvio.",
+  "o": "SOV",
+  "v": "GER",
+  "a": "1941-08-09",
+  "b": "1941-08-14",
+  "t": [
+   [
+    "1941-08-09",
+    [
+     [
+      31.6,
+      53.62
+     ],
+     [
+      31.9,
+      53.55
+     ],
+     [
+      32.2,
+      53.62
+     ],
+     [
+      32.15,
+      53.78
+     ],
+     [
+      31.9,
+      53.85
+     ],
+     [
+      31.65,
+      53.77
+     ]
+    ]
+   ]
+  ],
+  "loppu": "tuhottu",
+  "q": "m",
+  "u": "https://en.wikipedia.org/wiki/Battle_of_Smolensk_(1941)"
+ },
+ {
+  "n": "Gomelin–Žlobinin motti (21. A:n osat)",
+  "x": "Saksan 2. armeija ja panssarit saartoivat Žlobinin ja Gomelin välillä 21. armeijan joukkoja, muun muassa 63. jalkaväkiarmeijakunnan; sen komentaja Petrovski kaatui. Gomel menetettiin 19.8. Päivät ja rajat arvio.",
+  "o": "SOV",
+  "v": "GER",
+  "a": "1941-08-14",
+  "b": "1941-08-21",
+  "t": [
+   [
+    "1941-08-14",
+    [
+     [
+      29.9,
+      52.75
+     ],
+     [
+      30.4,
+      52.6
+     ],
+     [
+      30.8,
+      52.65
+     ],
+     [
+      30.7,
+      52.9
+     ],
+     [
+      30.35,
+      53.0
+     ],
+     [
+      30.0,
+      52.95
+     ]
+    ]
+   ],
+   [
+    "1941-08-18",
+    [
+     [
+      30.15,
+      52.68
+     ],
+     [
+      30.45,
+      52.58
+     ],
+     [
+      30.7,
+      52.6
+     ],
+     [
+      30.65,
+      52.76
+     ],
+     [
+      30.4,
+      52.82
+     ],
+     [
+      30.2,
+      52.8
+     ]
+    ]
+   ]
+  ],
+  "loppu": "tuhottu",
+  "q": "m",
+  "u": "https://en.wikipedia.org/wiki/Battle_of_Smolensk_(1941)"
+ },
+ {
+  "n": "Staraja Russan motti (34. A:n osat)",
+  "x": "Mansteinin LVI panssariarmeijakunnan vastaisku Staraja Russan suunnalla saartoi osia Neuvostoliiton 34. armeijasta. Armeija kärsi raskaita tappioita ja jäänteet vetäytyivät Lovatin taa. Arvio.",
+  "o": "SOV",
+  "v": "GER",
+  "a": "1941-08-22",
+  "b": "1941-08-25",
+  "t": [
+   [
+    "1941-08-22",
+    [
+     [
+      31.15,
+      57.75
+     ],
+     [
+      31.45,
+      57.65
+     ],
+     [
+      31.75,
+      57.72
+     ],
+     [
+      31.75,
+      57.9
+     ],
+     [
+      31.45,
+      57.95
+     ],
+     [
+      31.2,
+      57.9
+     ]
+    ]
+   ]
+  ],
+  "loppu": "tuhottu",
+  "q": "m",
+  "u": "https://en.wikipedia.org/wiki/Demyansk_Pocket"
+ },
+ {
+  "n": "Velikije Lukin motti 1941 (22. armeija)",
+  "x": "Saksan panssarijoukot kiersivät Velikije Lukin idästä elokuun lopussa ja saartoivat suuren osan 22. armeijasta. Saksalaiset ilmoittivat noin 34 000 vankia; osa joukoista pääsi itään Toropetsin suuntaan. Päivät ja rajat arvio.",
+  "o": "SOV",
+  "v": "GER",
+  "a": "1941-08-24",
+  "b": "1941-08-27",
+  "t": [
+   [
+    "1941-08-24",
+    [
+     [
+      30.45,
+      56.28
+     ],
+     [
+      30.75,
+      56.2
+     ],
+     [
+      31.05,
+      56.25
+     ],
+     [
+      31.1,
+      56.4
+     ],
+     [
+      30.8,
+      56.47
+     ],
+     [
+      30.5,
+      56.42
+     ]
+    ]
+   ]
+  ],
+  "loppu": "tuhottu",
+  "q": "m",
+  "u": "https://en.wikipedia.org/wiki/Battle_of_Smolensk_(1941)"
+ },
+ {
+  "n": "Lugan motti (41. jalkaväkiarmeijakunta)",
+  "x": "Lugan puolustuslinjan joukot jäivät saarroksiin, kun saksalaiset etenivät niiden ohi kohti Leningradia. Osa murtautui pienissä ryhmissä ulos, loput tuhottiin tai vangittiin syyskuussa. Päivät ja rajat arvio.",
+  "o": "SOV",
+  "v": "GER",
+  "a": "1941-08-26",
+  "b": "1941-09-15",
+  "t": [
+   [
+    "1941-08-26",
+    [
+     [
+      29.3,
+      58.65
+     ],
+     [
+      29.8,
+      58.55
+     ],
+     [
+      30.3,
+      58.75
+     ],
+     [
+      30.25,
+      59.05
+     ],
+     [
+      29.8,
+      59.15
+     ],
+     [
+      29.35,
+      58.95
+     ]
+    ]
+   ],
+   [
+    "1941-09-05",
+    [
+     [
+      29.35,
+      58.7
+     ],
+     [
+      29.65,
+      58.65
+     ],
+     [
+      29.95,
+      58.75
+     ],
+     [
+      29.95,
+      58.95
+     ],
+     [
+      29.65,
+      59.0
+     ],
+     [
+      29.4,
+      58.9
+     ]
+    ]
+   ]
+  ],
+  "loppu": "tuhottu",
+  "q": "m",
+  "u": "https://en.wikipedia.org/wiki/Siege_of_Leningrad"
+ },
+ {
+  "n": "Oranienbaumin sillanpää",
+  "x": "Neuvostojoukot pitivät Leningradista erilleen jäänyttä rannikkokaistaa Oranienbaumin ympärillä laivaston tykistön tukemina. Tammikuussa 1944 2. iskuarmeija hyökkäsi sillanpäästä ja yhtyi Leningradin suunnan joukkoihin. Alkupäivä ja rajat arvio.",
+  "o": "SOV",
+  "v": "GER",
+  "a": "1941-09-07",
+  "b": "1944-01-19",
+  "t": [
+   [
+    "1941-09-07",
+    [
+     [
+      28.92,
+      59.83
+     ],
+     [
+      29.15,
+      59.75
+     ],
+     [
+      29.4,
+      59.73
+     ],
+     [
+      29.72,
+      59.8
+     ],
+     [
+      29.88,
+      59.87
+     ],
+     [
+      29.75,
+      59.93
+     ],
+     [
+      29.35,
+      59.98
+     ],
+     [
+      29.0,
+      59.97
+     ]
+    ]
+   ]
+  ],
+  "loppu": "vapautettiin",
+  "q": "m",
+  "u": "https://en.wikipedia.org/wiki/Oranienbaum_Bridgehead"
+ },
+ {
+  "n": "Leningradin piiritys",
+  "x": "Saksalaiset katkaisivat viimeisen maayhteyden 8.9.1941; pohjoisessa rintama oli suomalaisten vastassa. Käytävä Laatokan etelärantaa pitkin avattiin tammikuussa 1943 ja piiritys purettiin 27.1.1944. Siviilejä kuoli satojatuhansia. Rajat arvio.",
+  "o": "SOV",
+  "v": "GER",
+  "a": "1941-09-08",
+  "b": "1944-01-27",
+  "t": [
+   [
+    "1941-09-08",
+    [
+     [
+      29.75,
+      60.0
+     ],
+     [
+      30.1,
+      59.82
+     ],
+     [
+      30.5,
+      59.75
+     ],
+     [
+      30.95,
+      59.82
+     ],
+     [
+      31.05,
+      59.95
+     ],
+     [
+      31.1,
+      60.15
+     ],
+     [
+      30.9,
+      60.3
+     ],
+     [
+      30.3,
+      60.28
+     ],
+     [
+      29.75,
+      60.18
+     ]
+    ]
+   ],
+   [
+    "1943-01-18",
+    [
+     [
+      29.75,
+      60.0
+     ],
+     [
+      30.1,
+      59.82
+     ],
+     [
+      30.5,
+      59.75
+     ],
+     [
+      31.0,
+      59.8
+     ],
+     [
+      31.6,
+      59.93
+     ],
+     [
+      31.55,
+      60.15
+     ],
+     [
+      30.9,
+      60.3
+     ],
+     [
+      30.3,
+      60.28
+     ],
+     [
+      29.75,
+      60.18
+     ]
+    ]
+   ]
+  ],
+  "loppu": "vapautettiin",
+  "q": "s",
+  "u": "https://en.wikipedia.org/wiki/Siege_of_Leningrad"
+ },
+ {
+  "n": "Kiovan motti (Lounaisrintama)",
+  "x": "Panssariryhmät 1 ja 2 yhtyivät Lohvytsjan eteläpuolella 16.9. ja saartoivat Kirponosin Lounaisrintaman (5., 21., 26. ja 37. armeija). Kirponos kaatui; 452 700 miehestä vain noin 15 000 pääsi ulos 2.10. mennessä. Rajat arvio.",
+  "o": "SOV",
+  "v": "GER",
+  "a": "1941-09-16",
+  "b": "1941-09-26",
+  "t": [
+   [
+    "1941-09-16",
+    [
+     [
+      30.35,
+      50.4
+     ],
+     [
+      31.2,
+      50.05
+     ],
+     [
+      32.0,
+      49.65
+     ],
+     [
+      32.9,
+      49.45
+     ],
+     [
+      33.3,
+      50.05
+     ],
+     [
+      33.2,
+      50.35
+     ],
+     [
+      32.6,
+      50.75
+     ],
+     [
+      31.9,
+      51.05
+     ],
+     [
+      31.2,
+      51.0
+     ],
+     [
+      30.7,
+      50.85
+     ]
+    ]
+   ],
+   [
+    "1941-09-19",
+    [
+     [
+      30.95,
+      50.38
+     ],
+     [
+      31.4,
+      50.1
+     ],
+     [
+      32.1,
+      49.75
+     ],
+     [
+      32.85,
+      49.6
+     ],
+     [
+      33.15,
+      50.05
+     ],
+     [
+      33.05,
+      50.3
+     ],
+     [
+      32.55,
+      50.55
+     ],
+     [
+      32.0,
+      50.7
+     ],
+     [
+      31.5,
+      50.65
+     ],
+     [
+      31.1,
+      50.55
+     ]
+    ]
+   ],
+   [
+    "1941-09-22",
+    [
+     [
+      31.2,
+      50.35
+     ],
+     [
+      31.55,
+      50.2
+     ],
+     [
+      32.2,
+      49.8
+     ],
+     [
+      32.8,
+      49.7
+     ],
+     [
+      32.95,
+      50.05
+     ],
+     [
+      32.8,
+      50.25
+     ],
+     [
+      32.5,
+      50.38
+     ],
+     [
+      32.0,
+      50.45
+     ],
+     [
+      31.6,
+      50.45
+     ],
+     [
+      31.3,
+      50.45
+     ]
+    ]
+   ],
+   [
+    "1941-09-25",
+    [
+     [
+      31.35,
+      50.33
+     ],
+     [
+      31.55,
+      50.25
+     ],
+     [
+      31.75,
+      50.18
+     ],
+     [
+      32.0,
+      50.1
+     ],
+     [
+      32.2,
+      50.15
+     ],
+     [
+      32.15,
+      50.28
+     ],
+     [
+      31.95,
+      50.34
+     ],
+     [
+      31.75,
+      50.38
+     ],
+     [
+      31.55,
+      50.4
+     ],
+     [
+      31.4,
+      50.4
+     ]
+    ]
+   ]
+  ],
+  "loppu": "tuhottu",
+  "q": "s",
+  "u": "https://en.wikipedia.org/wiki/Battle_of_Kiev_(1941)"
+ },
+ {
+  "n": "Kirponosin esikunnan motti (Šumeikove)",
+  "x": "Lounaisrintaman esikunta ja sen saattojoukot piiritettiin Šumeikoven metsikköön Lohvytsjan lounaispuolelle. Rintaman komentaja Kirponos kaatui samana päivänä. Sijainti arvio.",
+  "o": "SOV",
+  "v": "GER",
+  "a": "1941-09-20",
+  "b": "1941-09-20",
+  "t": [
+   [
+    "1941-09-20",
+    [
+     [
+      33.1411,
+      50.28
+     ],
+     [
+      33.1349,
+      50.2864
+     ],
+     [
+      33.12,
+      50.289
+     ],
+     [
+      33.1051,
+      50.2864
+     ],
+     [
+      33.0989,
+      50.28
+     ],
+     [
+      33.1051,
+      50.2736
+     ],
+     [
+      33.12,
+      50.271
+     ],
+     [
+      33.1349,
+      50.2736
+     ]
+    ]
+   ]
+  ],
+  "loppu": "tuhottu",
+  "q": "m",
+  "u": "https://en.wikipedia.org/wiki/Battle_of_Kiev_(1941)"
+ },
+ {
+  "n": "Oržytsjan motti (26. A)",
+  "x": "26. armeijan joukkoja puristui Oržytsja-joen soiselle varrelle Kiovan motin kaakkoisosaan. Osa murtautui ulos komentaja Kostenkon mukana, muut vangittiin. Arvio.",
+  "o": "SOV",
+  "v": "GER",
+  "a": "1941-09-20",
+  "b": "1941-09-25",
+  "t": [
+   [
+    "1941-09-20",
+    [
+     [
+      32.45,
+      49.68
+     ],
+     [
+      32.75,
+      49.65
+     ],
+     [
+      32.95,
+      49.75
+     ],
+     [
+      32.85,
+      49.9
+     ],
+     [
+      32.6,
+      49.95
+     ],
+     [
+      32.45,
+      49.85
+     ]
+    ]
+   ]
+  ],
+  "loppu": "tuhottu",
+  "q": "m",
+  "u": "https://en.wikipedia.org/wiki/Battle_of_Kiev_(1941)"
+ },
+ {
+  "n": "Borispolin–Baryšivkan motti (37. A)",
+  "x": "Kiovasta itään vetäytynyt 37. armeija jäi omaan mottiinsa Borispolin ja Jahotynin välille. Armeija hajosi; komentaja Vlasov pääsi pienen joukon kanssa läpi. Arvio.",
+  "o": "SOV",
+  "v": "GER",
+  "a": "1941-09-20",
+  "b": "1941-09-26",
+  "t": [
+   [
+    "1941-09-20",
+    [
+     [
+      30.95,
+      50.3
+     ],
+     [
+      31.3,
+      50.22
+     ],
+     [
+      31.75,
+      50.22
+     ],
+     [
+      31.8,
+      50.35
+     ],
+     [
+      31.4,
+      50.45
+     ],
+     [
+      31.05,
+      50.45
+     ]
+    ]
+   ],
+   [
+    "1941-09-24",
+    [
+     [
+      31.2,
+      50.3
+     ],
+     [
+      31.35,
+      50.26
+     ],
+     [
+      31.55,
+      50.27
+     ],
+     [
+      31.55,
+      50.34
+     ],
+     [
+      31.38,
+      50.39
+     ],
+     [
+      31.23,
+      50.37
+     ]
+    ]
+   ]
+  ],
+  "loppu": "tuhottu",
+  "q": "m",
+  "u": "https://en.wikipedia.org/wiki/Battle_of_Kiev_(1941)"
+ },
+ {
+  "n": "Tšernigovkan motti (9. ja 18. A, Asovanmeri)",
+  "x": "Melitopolin ja Berdjanskin kautta edenneet saksalaiset ja Romanian joukot saartoivat 7.10. osia 9. ja 18. armeijasta. Saksalaiset ilmoittivat yli 106 000 vankia; 18. armeijan komentaja Smirnov kaatui. Rajat arvio.",
+  "o": "SOV",
+  "v": "GER",
+  "a": "1941-10-07",
+  "b": "1941-10-11",
+  "t": [
+   [
+    "1941-10-07",
+    [
+     [
+      35.2,
+      46.95
+     ],
+     [
+      35.9,
+      46.8
+     ],
+     [
+      36.8,
+      46.85
+     ],
+     [
+      37.1,
+      47.15
+     ],
+     [
+      36.6,
+      47.45
+     ],
+     [
+      35.9,
+      47.5
+     ],
+     [
+      35.35,
+      47.3
+     ]
+    ]
+   ],
+   [
+    "1941-10-09",
+    [
+     [
+      35.695,
+      47.04
+     ],
+     [
+      36.08,
+      46.957
+     ],
+     [
+      36.575,
+      46.985
+     ],
+     [
+      36.74,
+      47.15
+     ],
+     [
+      36.465,
+      47.315
+     ],
+     [
+      36.08,
+      47.343
+     ],
+     [
+      35.777,
+      47.232
+     ]
+    ]
+   ]
+  ],
+  "loppu": "tuhottu",
+  "q": "s",
+  "u": "https://en.wikipedia.org/wiki/Battle_of_the_Sea_of_Azov"
+ },
+ {
+  "n": "Vjazman motti (19., 20., 24. ja 32. A)",
+  "x": "Saksan 3. ja 4. panssariryhmä sulkivat renkaan Vjazman luona 7.10. ja mottiin jäi suurin osa neljästä armeijasta sekä Boldinin ryhmä. Vain osa pääsi läpi; 14.10. mennessä 4. panssariryhmän alueella ilmoitettiin 140 000 vankia. Rajat arvio.",
+  "o": "SOV",
+  "v": "GER",
+  "a": "1941-10-07",
+  "b": "1941-10-13",
+  "t": [
+   [
+    "1941-10-07",
+    [
+     [
+      33.4,
+      54.9
+     ],
+     [
+      34.0,
+      54.85
+     ],
+     [
+      34.25,
+      55.03
+     ],
+     [
+      34.2,
+      55.27
+     ],
+     [
+      34.0,
+      55.5
+     ],
+     [
+      33.4,
+      55.4
+     ],
+     [
+      33.1,
+      55.15
+     ]
+    ]
+   ],
+   [
+    "1941-10-10",
+    [
+     [
+      33.64,
+      55.02
+     ],
+     [
+      34.0,
+      54.99
+     ],
+     [
+      34.2,
+      55.11
+     ],
+     [
+      34.17,
+      55.26
+     ],
+     [
+      34.0,
+      55.38
+     ],
+     [
+      33.64,
+      55.32
+     ],
+     [
+      33.46,
+      55.17
+     ]
+    ]
+   ],
+   [
+    "1941-10-13",
+    [
+     [
+      33.887,
+      55.14
+     ],
+     [
+      34.037,
+      55.127
+     ],
+     [
+      34.162,
+      55.177
+     ],
+     [
+      34.15,
+      55.24
+     ],
+     [
+      34.037,
+      55.29
+     ],
+     [
+      33.887,
+      55.265
+     ],
+     [
+      33.812,
+      55.203
+     ]
+    ]
+   ]
+  ],
+  "loppu": "tuhottu",
+  "q": "s",
+  "u": "https://en.wikipedia.org/wiki/Battle_of_Vyazma–Bryansk"
+ },
+ {
+  "n": "Trubtševskin motti (3. ja 13. A, Brjanskin eteläinen)",
+  "x": "Saksan 2. armeijan ja 2. panssariarmeijan kärjet yhtyivät Brjanskissa 9.10. ja sulkivat 3. ja 13. armeijan Trubtševskin suunnalle. Armeijat alkoivat murtautua ulos 12.–14.10. ja osa pääsi läpi suurin tappioin. Rajat ja loppupäivä arvio.",
+  "o": "SOV",
+  "v": "GER",
+  "a": "1941-10-09",
+  "b": "1941-10-23",
+  "t": [
+   [
+    "1941-10-09",
+    [
+     [
+      33.0,
+      52.3
+     ],
+     [
+      33.9,
+      52.25
+     ],
+     [
+      34.6,
+      52.6
+     ],
+     [
+      34.6,
+      53.0
+     ],
+     [
+      34.35,
+      53.25
+     ],
+     [
+      33.8,
+      53.1
+     ],
+     [
+      33.2,
+      52.8
+     ]
+    ]
+   ],
+   [
+    "1941-10-14",
+    [
+     [
+      33.455,
+      52.422
+     ],
+     [
+      34.04,
+      52.39
+     ],
+     [
+      34.495,
+      52.617
+     ],
+     [
+      34.495,
+      52.877
+     ],
+     [
+      34.333,
+      53.04
+     ],
+     [
+      33.975,
+      52.943
+     ],
+     [
+      33.585,
+      52.747
+     ]
+    ]
+   ],
+   [
+    "1941-10-19",
+    [
+     [
+      34.3,
+      52.462
+     ],
+     [
+      34.615,
+      52.445
+     ],
+     [
+      34.86,
+      52.567
+     ],
+     [
+      34.86,
+      52.707
+     ],
+     [
+      34.773,
+      52.795
+     ],
+     [
+      34.58,
+      52.742
+     ],
+     [
+      34.37,
+      52.637
+     ]
+    ]
+   ]
+  ],
+  "loppu": "murtautui",
+  "q": "s",
+  "u": "https://en.wikipedia.org/wiki/Battle_of_Vyazma–Bryansk"
+ },
+ {
+  "n": "Brjanskin pohjoinen motti (50. A)",
+  "x": "Saksan 2. armeijan jalkaväki saartoi 50. armeijan Brjanskin pohjoispuolelle; rengas sulkeutui 12.10. Armeijan komentaja Petrov kuoli haavoihinsa, ja vain osa joukoista pääsi itään. Rajat ja loppupäivä arvio.",
+  "o": "SOV",
+  "v": "GER",
+  "a": "1941-10-12",
+  "b": "1941-10-23",
+  "t": [
+   [
+    "1941-10-12",
+    [
+     [
+      34.0,
+      53.3
+     ],
+     [
+      34.6,
+      53.25
+     ],
+     [
+      35.0,
+      53.45
+     ],
+     [
+      34.95,
+      53.75
+     ],
+     [
+      34.55,
+      53.85
+     ],
+     [
+      34.1,
+      53.7
+     ]
+    ]
+   ],
+   [
+    "1941-10-18",
+    [
+     [
+      34.45,
+      53.425
+     ],
+     [
+      34.75,
+      53.4
+     ],
+     [
+      34.95,
+      53.5
+     ],
+     [
+      34.925,
+      53.65
+     ],
+     [
+      34.725,
+      53.7
+     ],
+     [
+      34.5,
+      53.625
+     ]
+    ]
+   ]
+  ],
+  "loppu": "murtautui",
+  "q": "s",
+  "u": "https://en.wikipedia.org/wiki/Battle_of_Vyazma–Bryansk"
+ },
+ {
+  "n": "Sevastopolin piiritys",
+  "x": "Saksan 11. armeija ja romanialaiset piirittivät Sevastopolin Krimin valtauksen jälkeen. Kaupunki vallattiin kesäkuun 1942 suurhyökkäyksessä ja viimeiset puolustajat antautuivat 4.7.; puna-armeijan peruuttamattomat tappiot olivat 30.12.1941–9.7.1942 noin 157 000. Rajat arvio.",
+  "o": "SOV",
+  "v": "GER",
+  "a": "1941-11-04",
+  "b": "1942-07-04",
+  "t": [
+   [
+    "1941-11-04",
+    [
+     [
+      33.38,
+      44.5
+     ],
+     [
+      33.6,
+      44.47
+     ],
+     [
+      33.73,
+      44.52
+     ],
+     [
+      33.72,
+      44.66
+     ],
+     [
+      33.66,
+      44.72
+     ],
+     [
+      33.55,
+      44.74
+     ],
+     [
+      33.45,
+      44.68
+     ],
+     [
+      33.37,
+      44.6
+     ]
+    ]
+   ],
+   [
+    "1942-06-20",
+    [
+     [
+      33.38,
+      44.5
+     ],
+     [
+      33.55,
+      44.47
+     ],
+     [
+      33.66,
+      44.51
+     ],
+     [
+      33.64,
+      44.58
+     ],
+     [
+      33.6,
+      44.61
+     ],
+     [
+      33.52,
+      44.62
+     ],
+     [
+      33.45,
+      44.62
+     ],
+     [
+      33.37,
+      44.6
+     ]
+    ]
+   ],
+   [
+    "1942-07-01",
+    [
+     [
+      33.36,
+      44.56
+     ],
+     [
+      33.4,
+      44.55
+     ],
+     [
+      33.45,
+      44.55
+     ],
+     [
+      33.47,
+      44.57
+     ],
+     [
+      33.46,
+      44.59
+     ],
+     [
+      33.43,
+      44.6
+     ],
+     [
+      33.4,
+      44.6
+     ],
+     [
+      33.37,
+      44.59
+     ]
+    ]
+   ]
+  ],
+  "loppu": "tuhottu",
+  "q": "m",
+  "u": "https://en.wikipedia.org/wiki/Siege_of_Sevastopol_(1941–1942)"
+ },
+ {
+  "n": "Suhinitšin motti (216. divisioona)",
+  "x": "Kenraali von Gilsan johtamat 216. divisioonan osat jäivät saarroksiin Suhinitšin rautatiesolmuun tammikuun alussa. Lännestä edennyt apuhyökkäys avasi yhteyden kuun lopulla; kaupunki oli puna-armeijan hallussa 29.1. Loppupäivä ja rajat arvio.",
+  "o": "GER",
+  "v": "SOV",
+  "a": "1942-01-06",
+  "b": "1942-01-24",
+  "t": [
+   [
+    "1942-01-06",
+    [
+     [
+      35.3936,
+      54.1
+     ],
+     [
+      35.3834,
+      54.1185
+     ],
+     [
+      35.3566,
+      54.1299
+     ],
+     [
+      35.3234,
+      54.1299
+     ],
+     [
+      35.2966,
+      54.1185
+     ],
+     [
+      35.2864,
+      54.1
+     ],
+     [
+      35.2966,
+      54.0815
+     ],
+     [
+      35.3234,
+      54.0701
+     ],
+     [
+      35.3566,
+      54.0701
+     ],
+     [
+      35.3834,
+      54.0815
+     ]
+    ]
+   ]
+  ],
+  "loppu": "vapautettiin",
+  "q": "m",
+  "u": "https://www.ibiblio.org/hyperwar/USA/USA-EF-Decision/USA-EF-Decision-9.html"
+ },
+ {
+  "n": "Kholmin motti (Scherer)",
+  "x": "Toropetsin–Kholmin hyökkäys saartoi noin 5 500 saksalaista Kholmin kaupunkiin kenraali Schererin johdolla. Huolto hoidettiin ilmasta, ja puolustajat kestivät 105 päivää, kunnes apujoukot pääsivät perille; jäljellä oli noin 1 200 miestä. Rajat arvio.",
+  "o": "GER",
+  "v": "SOV",
+  "a": "1942-01-23",
+  "b": "1942-05-05",
+  "t": [
+   [
+    "1942-01-23",
+    [
+     [
+      31.2015,
+      57.15
+     ],
+     [
+      31.1974,
+      57.1548
+     ],
+     [
+      31.1867,
+      57.1577
+     ],
+     [
+      31.1733,
+      57.1577
+     ],
+     [
+      31.1626,
+      57.1548
+     ],
+     [
+      31.1585,
+      57.15
+     ],
+     [
+      31.1626,
+      57.1452
+     ],
+     [
+      31.1733,
+      57.1423
+     ],
+     [
+      31.1867,
+      57.1423
+     ],
+     [
+      31.1974,
+      57.1452
+     ]
+    ]
+   ]
+  ],
+  "loppu": "vapautettiin",
+  "q": "s",
+  "u": "https://en.wikipedia.org/wiki/Kholm_Pocket"
+ },
+ {
+  "n": "Vjazman eteläpuolen saarros (Belovin ratsuväki ja 33. A)",
+  "x": "Belovin 1. kaartin ratsuväkiarmeijakunta, maahanlaskujoukot ja Jefremovin 33. armeijan kärki jäivät saksalaisten selustaan. Jefremovin ryhmä tuhoutui huhtikuussa; Belov murtautui omien puolelle kesäkuussa. Päivät ja rajat arvio.",
+  "o": "SOV",
+  "v": "GER",
+  "a": "1942-02-03",
+  "b": "1942-06-24",
+  "t": [
+   [
+    "1942-02-03",
+    [
+     [
+      33.3,
+      54.6
+     ],
+     [
+      33.9,
+      54.4
+     ],
+     [
+      34.5,
+      54.6
+     ],
+     [
+      34.7,
+      54.95
+     ],
+     [
+      34.3,
+      55.1
+     ],
+     [
+      33.7,
+      55.0
+     ],
+     [
+      33.3,
+      54.85
+     ]
+    ]
+   ],
+   [
+    "1942-05-01",
+    [
+     [
+      33.0,
+      54.55
+     ],
+     [
+      33.4,
+      54.4
+     ],
+     [
+      33.9,
+      54.45
+     ],
+     [
+      34.0,
+      54.65
+     ],
+     [
+      33.8,
+      54.8
+     ],
+     [
+      33.4,
+      54.8
+     ],
+     [
+      33.05,
+      54.72
+     ]
+    ]
+   ]
+  ],
+  "loppu": "murtautui",
+  "q": "m",
+  "u": "https://en.wikipedia.org/wiki/Battles_of_Rzhev"
+ },
+ {
+  "n": "Rževin länsipuolen motti (29. armeija, Montšalovo)",
+  "x": "Kuusi 29. armeijan divisioonaa, noin 20 000 miestä, jäi eristyksiin Rževin länsipuolelle tammikuun lopulla, ja rengas sulkeutui myös etelästä 5.2. Jäännökset murtautuivat etelään 39. armeijan luo; noin 5 200 miestä pääsi ulos 22.2. mennessä. Rajat arvio.",
+  "o": "SOV",
+  "v": "GER",
+  "a": "1942-02-05",
+  "b": "1942-02-22",
+  "t": [
+   [
+    "1942-02-05",
+    [
+     [
+      33.85,
+      56.12
+     ],
+     [
+      34.05,
+      56.07
+     ],
+     [
+      34.22,
+      56.12
+     ],
+     [
+      34.2,
+      56.22
+     ],
+     [
+      34.02,
+      56.25
+     ],
+     [
+      33.87,
+      56.21
+     ]
+    ]
+   ],
+   [
+    "1942-02-17",
+    [
+     [
+      33.93,
+      56.12
+     ],
+     [
+      34.04,
+      56.09
+     ],
+     [
+      34.13,
+      56.11
+     ],
+     [
+      34.12,
+      56.17
+     ],
+     [
+      34.03,
+      56.19
+     ],
+     [
+      33.94,
+      56.17
+     ]
+    ]
+   ]
+  ],
+  "loppu": "murtautui",
+  "q": "s",
+  "u": "https://ru.wikipedia.org/wiki/29-я_армия_(СССР)"
+ },
+ {
+  "n": "Demjanskin motti (II armeijakunta)",
+  "x": "Luoteisrintama saartoi noin 100 000 saksalaista Demjanskin alueelle. Luftwaffe huolsi mottia ilmasta, ja huhtikuussa avattiin kapea Ramuševon käytävä Staraja Russan suuntaan. Rajat arvio.",
+  "o": "GER",
+  "v": "SOV",
+  "a": "1942-02-08",
+  "b": "1942-04-21",
+  "t": [
+   [
+    "1942-02-08",
+    [
+     [
+      31.9,
+      57.7
+     ],
+     [
+      32.2,
+      57.4
+     ],
+     [
+      32.7,
+      57.3
+     ],
+     [
+      33.1,
+      57.55
+     ],
+     [
+      33.15,
+      57.85
+     ],
+     [
+      32.8,
+      58.05
+     ],
+     [
+      32.3,
+      58.05
+     ],
+     [
+      32.0,
+      57.9
+     ]
+    ]
+   ],
+   [
+    "1942-04-21",
+    [
+     [
+      31.55,
+      57.85
+     ],
+     [
+      32.2,
+      57.45
+     ],
+     [
+      32.7,
+      57.35
+     ],
+     [
+      33.05,
+      57.55
+     ],
+     [
+      33.1,
+      57.85
+     ],
+     [
+      32.8,
+      58.0
+     ],
+     [
+      32.3,
+      58.0
+     ],
+     [
+      31.6,
+      57.95
+     ]
+    ]
+   ]
+  ],
+  "loppu": "vapautettiin",
+  "q": "s",
+  "u": "https://en.wikipedia.org/wiki/Demyansk_Pocket"
+ },
+ {
+  "n": "Volhovin motti (2. iskuarmeija, Mjasnoi Bor)",
+  "x": "2. iskuarmeijan syvä kiila Volhovin yli katkaistiin Mjasnoi Borin kapeikossa maaliskuussa; yhteys avattiin välillä kapeana käytävänä ja katkesi lopullisesti kesäkuussa. Armeija tuhottiin ja komentaja Vlasov jäi vangiksi. Päivät ja rajat arvio.",
+  "o": "SOV",
+  "v": "GER",
+  "a": "1942-03-19",
+  "b": "1942-06-28",
+  "t": [
+   [
+    "1942-03-19",
+    [
+     [
+      30.6,
+      58.8
+     ],
+     [
+      31.0,
+      58.6
+     ],
+     [
+      31.4,
+      58.68
+     ],
+     [
+      31.5,
+      58.85
+     ],
+     [
+      31.2,
+      59.2
+     ],
+     [
+      30.95,
+      59.27
+     ],
+     [
+      30.65,
+      59.0
+     ]
+    ]
+   ],
+   [
+    "1942-06-01",
+    [
+     [
+      30.95,
+      58.82
+     ],
+     [
+      31.15,
+      58.72
+     ],
+     [
+      31.4,
+      58.73
+     ],
+     [
+      31.45,
+      58.83
+     ],
+     [
+      31.3,
+      58.92
+     ],
+     [
+      31.15,
+      58.95
+     ],
+     [
+      31.0,
+      58.92
+     ]
+    ]
+   ],
+   [
+    "1942-06-24",
+    [
+     [
+      31.25,
+      58.79
+     ],
+     [
+      31.32,
+      58.77
+     ],
+     [
+      31.4,
+      58.77
+     ],
+     [
+      31.42,
+      58.8
+     ],
+     [
+      31.38,
+      58.83
+     ],
+     [
+      31.32,
+      58.84
+     ],
+     [
+      31.27,
+      58.82
+     ]
+    ]
+   ]
+  ],
+  "loppu": "tuhottu",
+  "q": "m",
+  "u": "https://en.wikipedia.org/wiki/Lyuban_offensive_operation"
+ },
+ {
+  "n": "Barvenkovon motti (Harkovan taistelu)",
+  "x": "Saksalaisten pihtiliike sulki Neuvostoliiton hyökkäyskiilan Izjumin mutkassa, ja mottiin jäivät 6. ja 57. armeija sekä Bobkinin ryhmä. Ulosmurtautumisyrityksiä jatkettiin 30.5. asti, ja valtaosa joukoista menetettiin. Rajat arvio.",
+  "o": "SOV",
+  "v": "GER",
+  "a": "1942-05-23",
+  "b": "1942-05-30",
+  "t": [
+   [
+    "1942-05-23",
+    [
+     [
+      36.3,
+      49.05
+     ],
+     [
+      36.7,
+      48.95
+     ],
+     [
+      37.05,
+      49.05
+     ],
+     [
+      37.1,
+      49.25
+     ],
+     [
+      36.95,
+      49.45
+     ],
+     [
+      36.6,
+      49.5
+     ],
+     [
+      36.3,
+      49.3
+     ]
+    ]
+   ],
+   [
+    "1942-05-26",
+    [
+     [
+      36.8,
+      49.05
+     ],
+     [
+      36.95,
+      48.98
+     ],
+     [
+      37.1,
+      49.05
+     ],
+     [
+      37.12,
+      49.18
+     ],
+     [
+      37.05,
+      49.27
+     ],
+     [
+      36.9,
+      49.28
+     ],
+     [
+      36.8,
+      49.18
+     ]
+    ]
+   ]
+  ],
+  "loppu": "tuhottu",
+  "q": "s",
+  "u": "https://en.wikipedia.org/wiki/Second_Battle_of_Kharkov"
+ },
+ {
+  "n": "Belyin–Oleninon motti (39. armeija, operaatio Seydlitz)",
+  "x": "Saksalaiset yhtyivät Belyin ja Oleninon välisellä tiellä 6.7. ja saartoivat 39. armeijan sekä 11. ratsuväkiarmeijakunnan, minkä jälkeen motti jakautui kahtia. Saksalaiset katsoivat operaation päättyneen 12.7., mutta ryhmiä murtautui ulos vielä 22.7. Rajat arvio.",
+  "o": "SOV",
+  "v": "GER",
+  "a": "1942-07-06",
+  "b": "1942-07-22",
+  "t": [
+   [
+    "1942-07-06",
+    [
+     [
+      33.1,
+      55.76
+     ],
+     [
+      33.4,
+      55.62
+     ],
+     [
+      33.8,
+      55.7
+     ],
+     [
+      33.85,
+      55.95
+     ],
+     [
+      33.6,
+      56.08
+     ],
+     [
+      33.3,
+      56.0
+     ]
+    ]
+   ],
+   [
+    "1942-07-12",
+    [
+     [
+      33.15,
+      55.78
+     ],
+     [
+      33.32,
+      55.7
+     ],
+     [
+      33.55,
+      55.74
+     ],
+     [
+      33.58,
+      55.88
+     ],
+     [
+      33.45,
+      55.95
+     ],
+     [
+      33.25,
+      55.92
+     ]
+    ]
+   ]
+  ],
+  "loppu": "tuhottu",
+  "q": "s",
+  "u": "https://en.wikipedia.org/wiki/Operation_%22Seydlitz%22"
+ },
+ {
+  "n": "Kalatšin motti (62. armeija)",
+  "x": "Saksan XIV ja XXIV panssariarmeijakunta yhtyivät Kalatšin lounaispuolella 7.8. ja saartoivat 62. armeijan pääosan Donin länsirannalle. Motti tuhottiin 11.8. mennessä; vankeja otettiin lähes 50 000. Rajat arvio.",
+  "o": "SOV",
+  "v": "GER",
+  "a": "1942-08-07",
+  "b": "1942-08-11",
+  "t": [
+   [
+    "1942-08-07",
+    [
+     [
+      43.1,
+      48.68
+     ],
+     [
+      43.4,
+      48.65
+     ],
+     [
+      43.49,
+      48.75
+     ],
+     [
+      43.54,
+      48.93
+     ],
+     [
+      43.3,
+      48.98
+     ],
+     [
+      43.1,
+      48.87
+     ]
+    ]
+   ],
+   [
+    "1942-08-10",
+    [
+     [
+      43.22,
+      48.76
+     ],
+     [
+      43.34,
+      48.73
+     ],
+     [
+      43.42,
+      48.78
+     ],
+     [
+      43.42,
+      48.87
+     ],
+     [
+      43.32,
+      48.9
+     ],
+     [
+      43.22,
+      48.85
+     ]
+    ]
+   ]
+  ],
+  "loppu": "tuhottu",
+  "q": "m",
+  "u": "https://en.wikipedia.org/wiki/Battle_of_Kalach"
+ },
+ {
+  "n": "Sinjavinon motti (8. armeija ja 2. iskuarmeija)",
+  "x": "Mansteinin 11. armeijan pihtihyökkäys alkoi 21.9. ja sulkeutui Gaitolovon luona noin neljässä päivässä. Mottiin jäi 8. armeijan pääosa ja osia 2. iskuarmeijasta; vankeja ilmoitettiin noin 12 000. Päivät ja rajat arvio.",
+  "o": "SOV",
+  "v": "GER",
+  "a": "1942-09-25",
+  "b": "1942-10-15",
+  "t": [
+   [
+    "1942-09-25",
+    [
+     [
+      31.08,
+      59.82
+     ],
+     [
+      31.15,
+      59.79
+     ],
+     [
+      31.24,
+      59.81
+     ],
+     [
+      31.25,
+      59.87
+     ],
+     [
+      31.17,
+      59.89
+     ],
+     [
+      31.09,
+      59.87
+     ]
+    ]
+   ]
+  ],
+  "loppu": "tuhottu",
+  "q": "m",
+  "u": "https://en.wikipedia.org/wiki/Sinyavino_offensive_(1942)"
+ },
+ {
+  "n": "Stalingradin motti (6. A)",
+  "x": "Operaatio Uranuksen kärjet yhtyivät Kalatšin luona 23.11. ja saartoivat 6. armeijan, osia 4. panssariarmeijasta ja romanialaisia, noin 300 000 miestä. Avustusyritys epäonnistui joulukuussa, ja Koltso-hyökkäys 10.1. alkaen puristi motin kaupunkiin, jossa se katkesi kahtia 26.1. Rajat arvio.",
+  "o": "GER",
+  "v": "SOV",
+  "a": "1942-11-23",
+  "b": "1943-01-26",
+  "t": [
+   [
+    "1942-11-23",
+    [
+     [
+      43.55,
+      48.62
+     ],
+     [
+      43.85,
+      48.45
+     ],
+     [
+      44.3,
+      48.5
+     ],
+     [
+      44.45,
+      48.6
+     ],
+     [
+      44.55,
+      48.72
+     ],
+     [
+      44.65,
+      48.82
+     ],
+     [
+      44.55,
+      48.95
+     ],
+     [
+      44.15,
+      49.0
+     ],
+     [
+      43.8,
+      48.98
+     ],
+     [
+      43.5,
+      48.8
+     ]
+    ]
+   ],
+   [
+    "1942-11-30",
+    [
+     [
+      43.65,
+      48.62
+     ],
+     [
+      43.9,
+      48.5
+     ],
+     [
+      44.3,
+      48.52
+     ],
+     [
+      44.45,
+      48.6
+     ],
+     [
+      44.55,
+      48.72
+     ],
+     [
+      44.65,
+      48.82
+     ],
+     [
+      44.55,
+      48.95
+     ],
+     [
+      44.15,
+      49.0
+     ],
+     [
+      43.8,
+      48.95
+     ],
+     [
+      43.6,
+      48.8
+     ]
+    ]
+   ],
+   [
+    "1942-12-25",
+    [
+     [
+      43.7,
+      48.62
+     ],
+     [
+      43.95,
+      48.52
+     ],
+     [
+      44.3,
+      48.52
+     ],
+     [
+      44.45,
+      48.6
+     ],
+     [
+      44.55,
+      48.72
+     ],
+     [
+      44.65,
+      48.82
+     ],
+     [
+      44.52,
+      48.93
+     ],
+     [
+      44.15,
+      48.96
+     ],
+     [
+      43.85,
+      48.92
+     ],
+     [
+      43.68,
+      48.78
+     ]
+    ]
+   ],
+   [
+    "1943-01-14",
+    [
+     [
+      43.95,
+      48.66
+     ],
+     [
+      44.1,
+      48.57
+     ],
+     [
+      44.3,
+      48.53
+     ],
+     [
+      44.45,
+      48.6
+     ],
+     [
+      44.55,
+      48.72
+     ],
+     [
+      44.65,
+      48.82
+     ],
+     [
+      44.5,
+      48.9
+     ],
+     [
+      44.25,
+      48.88
+     ],
+     [
+      44.05,
+      48.82
+     ],
+     [
+      43.95,
+      48.74
+     ]
+    ]
+   ],
+   [
+    "1943-01-22",
+    [
+     [
+      44.28,
+      48.68
+     ],
+     [
+      44.33,
+      48.63
+     ],
+     [
+      44.4,
+      48.6
+     ],
+     [
+      44.45,
+      48.62
+     ],
+     [
+      44.55,
+      48.72
+     ],
+     [
+      44.65,
+      48.82
+     ],
+     [
+      44.55,
+      48.86
+     ],
+     [
+      44.45,
+      48.84
+     ],
+     [
+      44.35,
+      48.79
+     ],
+     [
+      44.29,
+      48.73
+     ]
+    ]
+   ]
+  ],
+  "loppu": "tuhottu",
+  "q": "s",
+  "u": "https://en.wikipedia.org/wiki/Battle_of_Stalingrad"
+ },
+ {
+  "n": "Velikije Lukin motti",
+  "x": "Kalininin rintaman 3. iskuarmeija saartoi Velikije Lukin saksalaisvaruskunnan marraskuun lopulla. Apuhyökkäykset eivät päässeet perille, ja viimeiset vastarintapesäkkeet kukistuivat tammikuun puolivälissä; vain pieni joukko pääsi omien linjoille. Päivät ja rajat arvio.",
+  "o": "GER",
+  "v": "SOV",
+  "a": "1942-11-28",
+  "b": "1943-01-17",
+  "t": [
+   [
+    "1942-11-28",
+    [
+     [
+      30.5848,
+      56.34
+     ],
+     [
+      30.5724,
+      56.3585
+     ],
+     [
+      30.54,
+      56.3699
+     ],
+     [
+      30.5,
+      56.3699
+     ],
+     [
+      30.4676,
+      56.3585
+     ],
+     [
+      30.4552,
+      56.34
+     ],
+     [
+      30.4676,
+      56.3215
+     ],
+     [
+      30.5,
+      56.3101
+     ],
+     [
+      30.54,
+      56.3101
+     ],
+     [
+      30.5724,
+      56.3215
+     ]
+    ]
+   ],
+   [
+    "1943-01-05",
+    [
+     [
+      30.5492,
+      56.34
+     ],
+     [
+      30.5436,
+      56.3479
+     ],
+     [
+      30.529,
+      56.3528
+     ],
+     [
+      30.511,
+      56.3528
+     ],
+     [
+      30.4964,
+      56.3479
+     ],
+     [
+      30.4908,
+      56.34
+     ],
+     [
+      30.4964,
+      56.3321
+     ],
+     [
+      30.511,
+      56.3272
+     ],
+     [
+      30.529,
+      56.3272
+     ],
+     [
+      30.5436,
+      56.3321
+     ]
+    ]
+   ]
+  ],
+  "loppu": "tuhottu",
+  "q": "m",
+  "u": "https://en.wikipedia.org/wiki/Siege_of_Velikiye_Luki"
+ },
+ {
+  "n": "Belyin motti (41. armeija, operaatio Mars)",
+  "x": "Saksan panssarijoukot katkaisivat 41. armeijan murtokiilan Belyin eteläpuolella joulukuun alussa. Sisään jäivät Solomatinin 1. koneellistettu armeijakunta ja 6. jalkaväkiarmeijakunnan osia, joiden jäännökset murtautuivat länteen noin 15.12. Päivät ja rajat arvio.",
+  "o": "SOV",
+  "v": "GER",
+  "a": "1942-12-08",
+  "b": "1942-12-15",
+  "t": [
+   [
+    "1942-12-08",
+    [
+     [
+      32.98,
+      55.67
+     ],
+     [
+      33.12,
+      55.63
+     ],
+     [
+      33.27,
+      55.67
+     ],
+     [
+      33.26,
+      55.76
+     ],
+     [
+      33.12,
+      55.79
+     ],
+     [
+      32.99,
+      55.76
+     ]
+    ]
+   ]
+  ],
+  "loppu": "murtautui",
+  "q": "m",
+  "u": "https://en.wikipedia.org/wiki/Operation_Mars"
+ },
+ {
+  "n": "Millerovon motti",
+  "x": "Little Saturn -hyökkäyksen jälkeen Millerovon saksalaisjoukot, muun muassa 3. vuoristodivisioonan osia ja 304. divisioona, jäivät vähitellen saarroksiin. Ne murtautuivat länteen tammikuussa. Päivät ja rajat arvio.",
+  "o": "GER",
+  "v": "SOV",
+  "a": "1942-12-24",
+  "b": "1943-01-17",
+  "t": [
+   [
+    "1942-12-24",
+    [
+     [
+      40.4857,
+      48.92
+     ],
+     [
+      40.4674,
+      48.9517
+     ],
+     [
+      40.4196,
+      48.9713
+     ],
+     [
+      40.3604,
+      48.9713
+     ],
+     [
+      40.3126,
+      48.9517
+     ],
+     [
+      40.2943,
+      48.92
+     ],
+     [
+      40.3126,
+      48.8883
+     ],
+     [
+      40.3604,
+      48.8687
+     ],
+     [
+      40.4196,
+      48.8687
+     ],
+     [
+      40.4674,
+      48.8883
+     ]
+    ]
+   ]
+  ],
+  "loppu": "murtautui",
+  "q": "m",
+  "u": "https://en.wikipedia.org/wiki/Operation_Little_Saturn"
+ },
+ {
+  "n": "Ostrogožskin–Rossošin motti (Unkarin 2. A ja italialaiset)",
+  "x": "Voronežin rintaman kiilat yhtyivät Aleksejevkassa 18.1. ja saartoivat unkarilaisia, italialaisia alppijoukkoja ja saksalaisia. Mottiryhmät lyötiin 27.1. mennessä; osa murtautui länteen. Unkarilaisten tappiot olivat yli 100 000. Rajat arvio.",
+  "o": "HUN",
+  "v": "SOV",
+  "a": "1943-01-18",
+  "b": "1943-01-27",
+  "t": [
+   [
+    "1943-01-18",
+    [
+     [
+      38.55,
+      50.55
+     ],
+     [
+      39.0,
+      50.2
+     ],
+     [
+      39.55,
+      50.05
+     ],
+     [
+      39.75,
+      50.3
+     ],
+     [
+      39.45,
+      50.65
+     ],
+     [
+      39.15,
+      50.9
+     ],
+     [
+      38.8,
+      50.85
+     ]
+    ]
+   ],
+   [
+    "1943-01-22",
+    [
+     [
+      38.672,
+      50.55
+     ],
+     [
+      38.965,
+      50.322
+     ],
+     [
+      39.322,
+      50.225
+     ],
+     [
+      39.453,
+      50.387
+     ],
+     [
+      39.258,
+      50.615
+     ],
+     [
+      39.062,
+      50.777
+     ],
+     [
+      38.835,
+      50.745
+     ]
+    ]
+   ]
+  ],
+  "loppu": "tuhottu",
+  "q": "s",
+  "u": "https://en.wikipedia.org/wiki/Ostrogozhsk–Rossosh_offensive"
+ },
+ {
+  "n": "Stalingradin eteläinen motti (Paulus)",
+  "x": "Puna-armeija katkaisi motin kahtia 26.1. Kaupungin keskustan eteläosa, jossa 6. armeijan esikunta oli, antautui 31.1.; juuri sotamarsalkaksi ylennyt Paulus jäi vangiksi. Rajat arvio.",
+  "o": "GER",
+  "v": "SOV",
+  "a": "1943-01-26",
+  "b": "1943-01-31",
+  "t": [
+   [
+    "1943-01-26",
+    [
+     [
+      44.44,
+      48.69
+     ],
+     [
+      44.48,
+      48.67
+     ],
+     [
+      44.52,
+      48.69
+     ],
+     [
+      44.54,
+      48.72
+     ],
+     [
+      44.52,
+      48.73
+     ],
+     [
+      44.47,
+      48.72
+     ]
+    ]
+   ]
+  ],
+  "loppu": "antautui",
+  "q": "s",
+  "u": "https://en.wikipedia.org/wiki/Battle_of_Stalingrad"
+ },
+ {
+  "n": "Stalingradin pohjoinen motti (Strecker)",
+  "x": "XI armeijakunnan jäänteet puolustautuivat tehdasalueella kenraali Streckerin johdolla. Viimeiset saksalaiset antautuivat 2.2.1943. Rajat arvio.",
+  "o": "GER",
+  "v": "SOV",
+  "a": "1943-01-26",
+  "b": "1943-02-02",
+  "t": [
+   [
+    "1943-01-26",
+    [
+     [
+      44.5,
+      48.79
+     ],
+     [
+      44.56,
+      48.775
+     ],
+     [
+      44.62,
+      48.8
+     ],
+     [
+      44.63,
+      48.83
+     ],
+     [
+      44.57,
+      48.845
+     ],
+     [
+      44.52,
+      48.83
+     ]
+    ]
+   ]
+  ],
+  "loppu": "antautui",
+  "q": "s",
+  "u": "https://en.wikipedia.org/wiki/Battle_of_Stalingrad"
+ },
+ {
+  "n": "Krimin saarto (17. armeija)",
+  "x": "Puna-armeija katkaisi Krimin maayhteydet marraskuun alussa 1943, ja saksalais-romanialainen 17. armeija jäi merihuollon varaan. Huhtikuun 1944 hyökkäys työnsi sen Sevastopoliin, ja viimeiset joukot kukistuivat Hersonesoksen niemellä 12.5.; osa evakuoitiin meritse. Alkupäivä ja rajat arvio.",
+  "o": "GER",
+  "v": "SOV",
+  "a": "1943-11-01",
+  "b": "1944-05-12",
+  "t": [
+   [
+    "1943-11-01",
+    [
+     [
+      33.4,
+      44.52
+     ],
+     [
+      34.2,
+      44.45
+     ],
+     [
+      35.4,
+      44.97
+     ],
+     [
+      36.4,
+      45.03
+     ],
+     [
+      36.42,
+      45.3
+     ],
+     [
+      35.5,
+      45.32
+     ],
+     [
+      34.4,
+      45.95
+     ],
+     [
+      33.7,
+      46.08
+     ],
+     [
+      32.5,
+      45.35
+     ],
+     [
+      33.3,
+      45.1
+     ]
+    ]
+   ],
+   [
+    "1944-04-08",
+    [
+     [
+      33.4,
+      44.52
+     ],
+     [
+      34.2,
+      44.45
+     ],
+     [
+      35.4,
+      44.97
+     ],
+     [
+      36.4,
+      45.03
+     ],
+     [
+      36.42,
+      45.3
+     ],
+     [
+      35.5,
+      45.32
+     ],
+     [
+      34.3,
+      45.9
+     ],
+     [
+      33.7,
+      46.0
+     ],
+     [
+      32.5,
+      45.35
+     ],
+     [
+      33.3,
+      45.1
+     ]
+    ]
+   ],
+   [
+    "1944-04-17",
+    [
+     [
+      33.37,
+      44.55
+     ],
+     [
+      33.55,
+      44.47
+     ],
+     [
+      33.63,
+      44.48
+     ],
+     [
+      33.68,
+      44.52
+     ],
+     [
+      33.7,
+      44.57
+     ],
+     [
+      33.7,
+      44.62
+     ],
+     [
+      33.7,
+      44.67
+     ],
+     [
+      33.66,
+      44.71
+     ],
+     [
+      33.57,
+      44.72
+     ],
+     [
+      33.5,
+      44.66
+     ]
+    ]
+   ],
+   [
+    "1944-05-10",
+    [
+     [
+      33.37,
+      44.57
+     ],
+     [
+      33.4,
+      44.555
+     ],
+     [
+      33.43,
+      44.55
+     ],
+     [
+      33.46,
+      44.555
+     ],
+     [
+      33.48,
+      44.57
+     ],
+     [
+      33.48,
+      44.58
+     ],
+     [
+      33.47,
+      44.59
+     ],
+     [
+      33.45,
+      44.6
+     ],
+     [
+      33.42,
+      44.6
+     ],
+     [
+      33.39,
+      44.59
+     ]
+    ]
+   ]
+  ],
+  "loppu": "tuhottu",
+  "q": "m",
+  "u": "https://en.wikipedia.org/wiki/Crimean_offensive"
+ },
+ {
+  "n": "Korsunin–Tšerkassyn motti",
+  "x": "1. ja 2. Ukrainan rintama saartoivat kaksi saksalaista armeijakuntaa (ryhmä Stemmermann), noin 60 000 miestä. Motti kutistui ja siirtyi lounaaseen Šenderivkaan, mistä joukot murtautuivat 16.–17.2. III panssariarmeijakuntaa kohti raskain tappioin. Rajat arvio.",
+  "o": "GER",
+  "v": "SOV",
+  "a": "1944-01-28",
+  "b": "1944-02-17",
+  "t": [
+   [
+    "1944-01-28",
+    [
+     [
+      30.75,
+      49.3
+     ],
+     [
+      31.0,
+      49.15
+     ],
+     [
+      31.6,
+      49.1
+     ],
+     [
+      31.9,
+      49.25
+     ],
+     [
+      31.8,
+      49.5
+     ],
+     [
+      31.4,
+      49.65
+     ],
+     [
+      30.85,
+      49.6
+     ]
+    ]
+   ],
+   [
+    "1944-02-06",
+    [
+     [
+      30.8,
+      49.3
+     ],
+     [
+      31.05,
+      49.15
+     ],
+     [
+      31.4,
+      49.15
+     ],
+     [
+      31.65,
+      49.3
+     ],
+     [
+      31.55,
+      49.45
+     ],
+     [
+      31.25,
+      49.55
+     ],
+     [
+      30.95,
+      49.48
+     ]
+    ]
+   ],
+   [
+    "1944-02-11",
+    [
+     [
+      30.92,
+      49.3
+     ],
+     [
+      31.05,
+      49.22
+     ],
+     [
+      31.25,
+      49.22
+     ],
+     [
+      31.38,
+      49.3
+     ],
+     [
+      31.35,
+      49.4
+     ],
+     [
+      31.2,
+      49.45
+     ],
+     [
+      31.02,
+      49.4
+     ]
+    ]
+   ],
+   [
+    "1944-02-16",
+    [
+     [
+      30.95,
+      49.24
+     ],
+     [
+      31.03,
+      49.2
+     ],
+     [
+      31.12,
+      49.21
+     ],
+     [
+      31.17,
+      49.25
+     ],
+     [
+      31.14,
+      49.3
+     ],
+     [
+      31.07,
+      49.31
+     ],
+     [
+      30.98,
+      49.29
+     ]
+    ]
+   ]
+  ],
+  "loppu": "murtautui",
+  "q": "s",
+  "u": "https://en.wikipedia.org/wiki/Battle_of_Korsun–Cherkassy"
+ },
+ {
+  "n": "Kovelin motti",
+  "x": "Puna-armeija saartoi Kovelin, jonka varuskuntaa johti SS-kenraali Gille. Saksalaisten apuhyökkäys avasi yhteyden 5.4. Alkupäivä ja rajat arvio.",
+  "o": "GER",
+  "v": "SOV",
+  "a": "1944-03-18",
+  "b": "1944-04-05",
+  "t": [
+   [
+    "1944-03-18",
+    [
+     [
+      24.7817,
+      51.215
+     ],
+     [
+      24.768,
+      51.2361
+     ],
+     [
+      24.7322,
+      51.2492
+     ],
+     [
+      24.6878,
+      51.2492
+     ],
+     [
+      24.652,
+      51.2361
+     ],
+     [
+      24.6383,
+      51.215
+     ],
+     [
+      24.652,
+      51.1939
+     ],
+     [
+      24.6878,
+      51.1808
+     ],
+     [
+      24.7322,
+      51.1808
+     ],
+     [
+      24.768,
+      51.1939
+     ]
+    ]
+   ]
+  ],
+  "loppu": "vapautettiin",
+  "q": "m",
+  "u": "https://en.wikipedia.org/wiki/Kovel"
+ },
+ {
+  "n": "Ternopilin motti",
+  "x": "Hitler julisti Ternopilin linnoitukseksi, ja sen noin 4 600 miehen varuskunta saarrettiin maaliskuussa. Apuyritys ei päässyt perille; vain 55 miestä pääsi omien puolelle 18.4. mennessä. Päivät ja rajat arvio.",
+  "o": "GER",
+  "v": "SOV",
+  "a": "1944-03-24",
+  "b": "1944-04-16",
+  "t": [
+   [
+    "1944-03-24",
+    [
+     [
+      25.6454,
+      49.55
+     ],
+     [
+      25.6348,
+      49.5685
+     ],
+     [
+      25.6071,
+      49.5799
+     ],
+     [
+      25.5729,
+      49.5799
+     ],
+     [
+      25.5452,
+      49.5685
+     ],
+     [
+      25.5346,
+      49.55
+     ],
+     [
+      25.5452,
+      49.5315
+     ],
+     [
+      25.5729,
+      49.5201
+     ],
+     [
+      25.6071,
+      49.5201
+     ],
+     [
+      25.6348,
+      49.5315
+     ]
+    ]
+   ],
+   [
+    "1944-04-12",
+    [
+     [
+      25.6099,
+      49.553
+     ],
+     [
+      25.6052,
+      49.5615
+     ],
+     [
+      25.5927,
+      49.5667
+     ],
+     [
+      25.5773,
+      49.5667
+     ],
+     [
+      25.5648,
+      49.5615
+     ],
+     [
+      25.5601,
+      49.553
+     ],
+     [
+      25.5648,
+      49.5445
+     ],
+     [
+      25.5773,
+      49.5393
+     ],
+     [
+      25.5927,
+      49.5393
+     ],
+     [
+      25.6052,
+      49.5445
+     ]
+    ]
+   ]
+  ],
+  "loppu": "tuhottu",
+  "q": "m",
+  "u": "https://en.wikipedia.org/wiki/Kamenets–Podolsky_pocket"
+ },
+ {
+  "n": "Kamjanets-Podilskyin motti (1. panssariarmeija, liikkuva)",
+  "x": "Huben 1. panssariarmeija, noin 200 000 miestä, jäi maaliskuun lopussa saarroksiin. Se siirtyi liikkuvana mottina länteen ja yhtyi 6.4. Butšatšin luona apuun tulleeseen II SS-panssariarmeijakuntaan. Rajat arvio.",
+  "o": "GER",
+  "v": "SOV",
+  "a": "1944-03-28",
+  "b": "1944-04-06",
+  "t": [
+   [
+    "1944-03-28",
+    [
+     [
+      26.0,
+      48.7
+     ],
+     [
+      26.5,
+      48.55
+     ],
+     [
+      27.0,
+      48.7
+     ],
+     [
+      27.15,
+      49.05
+     ],
+     [
+      26.8,
+      49.3
+     ],
+     [
+      26.3,
+      49.25
+     ],
+     [
+      25.95,
+      49.0
+     ]
+    ]
+   ],
+   [
+    "1944-03-31",
+    [
+     [
+      25.85,
+      48.75
+     ],
+     [
+      26.25,
+      48.65
+     ],
+     [
+      26.65,
+      48.75
+     ],
+     [
+      26.7,
+      49.0
+     ],
+     [
+      26.45,
+      49.15
+     ],
+     [
+      26.05,
+      49.15
+     ],
+     [
+      25.8,
+      48.95
+     ]
+    ]
+   ],
+   [
+    "1944-04-03",
+    [
+     [
+      25.6,
+      48.85
+     ],
+     [
+      25.9,
+      48.75
+     ],
+     [
+      26.2,
+      48.85
+     ],
+     [
+      26.25,
+      49.05
+     ],
+     [
+      26.0,
+      49.15
+     ],
+     [
+      25.75,
+      49.15
+     ],
+     [
+      25.55,
+      49.0
+     ]
+    ]
+   ],
+   [
+    "1944-04-05",
+    [
+     [
+      25.4,
+      48.95
+     ],
+     [
+      25.65,
+      48.87
+     ],
+     [
+      25.9,
+      48.93
+     ],
+     [
+      25.95,
+      49.08
+     ],
+     [
+      25.75,
+      49.18
+     ],
+     [
+      25.55,
+      49.17
+     ],
+     [
+      25.38,
+      49.07
+     ]
+    ]
+   ]
+  ],
+  "loppu": "murtautui",
+  "q": "m",
+  "u": "https://en.wikipedia.org/wiki/Kamenets–Podolsky_pocket"
+ },
+ {
+  "n": "Vitebskin motti (LIII armeijakunta)",
+  "x": "Operaatio Bagrationin alussa 39. ja 43. armeija saartoivat LIII armeijakunnan Vitebskiin. Ulosmurtautumisyritykset hajosivat, ja noin 30 000 miehestä lähes kaikki kaatuivat tai jäivät vangeiksi. Rajat arvio.",
+  "o": "GER",
+  "v": "SOV",
+  "a": "1944-06-24",
+  "b": "1944-06-27",
+  "t": [
+   [
+    "1944-06-24",
+    [
+     [
+      29.9,
+      55.15
+     ],
+     [
+      30.1,
+      55.08
+     ],
+     [
+      30.3,
+      55.14
+     ],
+     [
+      30.32,
+      55.23
+     ],
+     [
+      30.18,
+      55.27
+     ],
+     [
+      29.95,
+      55.23
+     ]
+    ]
+   ],
+   [
+    "1944-06-26",
+    [
+     [
+      29.75,
+      55.08
+     ],
+     [
+      29.88,
+      55.04
+     ],
+     [
+      30.0,
+      55.07
+     ],
+     [
+      30.02,
+      55.13
+     ],
+     [
+      29.9,
+      55.17
+     ],
+     [
+      29.77,
+      55.14
+     ]
+    ]
+   ]
+  ],
+  "loppu": "tuhottu",
+  "q": "m",
+  "u": "https://en.wikipedia.org/wiki/Vitebsk-Orsha_Offensive"
+ },
+ {
+  "n": "Bobruiskin motti",
+  "x": "1. Valko-Venäjän rintama saartoi XXXV armeijakunnan ja XLI panssariarmeijakunnan osia Bobruiskin itäpuolelle 27.6. Berezinan rannan motti hajotettiin ilma- ja tykistötulella; vain osa pääsi läpi. Rajat arvio.",
+  "o": "GER",
+  "v": "SOV",
+  "a": "1944-06-27",
+  "b": "1944-06-29",
+  "t": [
+   [
+    "1944-06-27",
+    [
+     [
+      29.2,
+      53.14
+     ],
+     [
+      29.4,
+      53.08
+     ],
+     [
+      29.65,
+      53.15
+     ],
+     [
+      29.6,
+      53.32
+     ],
+     [
+      29.4,
+      53.38
+     ],
+     [
+      29.25,
+      53.28
+     ]
+    ]
+   ]
+  ],
+  "loppu": "tuhottu",
+  "q": "s",
+  "u": "https://en.wikipedia.org/wiki/Bobruysk_offensive"
+ },
+ {
+  "n": "Minskin itäpuolen motti (4. A)",
+  "x": "Neuvostojoukot valtasivat Minskin 3.7. ja sulkivat Saksan 4. armeijan pääosan kaupungin itäpuolelle. Komentoa johtanut kenraali Müller antautui 8.7. epäonnistuneen murtoyrityksen jälkeen. Rajat arvio.",
+  "o": "GER",
+  "v": "SOV",
+  "a": "1944-07-03",
+  "b": "1944-07-11",
+  "t": [
+   [
+    "1944-07-03",
+    [
+     [
+      27.9,
+      53.75
+     ],
+     [
+      28.35,
+      53.55
+     ],
+     [
+      28.8,
+      53.65
+     ],
+     [
+      28.9,
+      53.95
+     ],
+     [
+      28.55,
+      54.1
+     ],
+     [
+      28.1,
+      54.0
+     ]
+    ]
+   ],
+   [
+    "1944-07-07",
+    [
+     [
+      28.0,
+      53.75
+     ],
+     [
+      28.225,
+      53.65
+     ],
+     [
+      28.45,
+      53.7
+     ],
+     [
+      28.5,
+      53.85
+     ],
+     [
+      28.325,
+      53.925
+     ],
+     [
+      28.1,
+      53.875
+     ]
+    ]
+   ]
+  ],
+  "loppu": "tuhottu",
+  "q": "s",
+  "u": "https://en.wikipedia.org/wiki/Minsk_offensive"
+ },
+ {
+  "n": "Vilnan motti",
+  "x": "5. armeija ja 5. kaartin panssariarmeija saartoivat Vilnan varuskunnan 8.7. Saksan 6. panssaridivisioonan apuhyökkäys avasi hetkeksi käytävän, jota pitkin noin 3 000 miestä pääsi ulos Stahelin johdolla; 12 000–13 000 menetettiin. Rajat arvio.",
+  "o": "GER",
+  "v": "SOV",
+  "a": "1944-07-08",
+  "b": "1944-07-13",
+  "t": [
+   [
+    "1944-07-08",
+    [
+     [
+      25.3477,
+      54.69
+     ],
+     [
+      25.3329,
+      54.7164
+     ],
+     [
+      25.294,
+      54.7327
+     ],
+     [
+      25.246,
+      54.7327
+     ],
+     [
+      25.2071,
+      54.7164
+     ],
+     [
+      25.1923,
+      54.69
+     ],
+     [
+      25.2071,
+      54.6636
+     ],
+     [
+      25.246,
+      54.6473
+     ],
+     [
+      25.294,
+      54.6473
+     ],
+     [
+      25.3329,
+      54.6636
+     ]
+    ]
+   ],
+   [
+    "1944-07-12",
+    [
+     [
+      25.2911,
+      54.688
+     ],
+     [
+      25.2852,
+      54.6986
+     ],
+     [
+      25.2696,
+      54.7051
+     ],
+     [
+      25.2504,
+      54.7051
+     ],
+     [
+      25.2348,
+      54.6986
+     ],
+     [
+      25.2289,
+      54.688
+     ],
+     [
+      25.2348,
+      54.6774
+     ],
+     [
+      25.2504,
+      54.6709
+     ],
+     [
+      25.2696,
+      54.6709
+     ],
+     [
+      25.2852,
+      54.6774
+     ]
+    ]
+   ]
+  ],
+  "loppu": "tuhottu",
+  "q": "s",
+  "u": "https://en.wikipedia.org/wiki/Vilnius_offensive"
+ },
+ {
+  "n": "Brodyn motti (XIII armeijakunta)",
+  "x": "1. Ukrainan rintama saartoi XIII armeijakunnan Brodyn lounaispuolelle; mukana oli muun muassa ukrainalainen SS-divisioona Galizien. Motti halkaistiin 22.7. ja vastarinta lakkasi lähes kokonaan. Rajat arvio.",
+  "o": "GER",
+  "v": "SOV",
+  "a": "1944-07-18",
+  "b": "1944-07-22",
+  "t": [
+   [
+    "1944-07-18",
+    [
+     [
+      24.75,
+      49.9
+     ],
+     [
+      25.0,
+      49.82
+     ],
+     [
+      25.25,
+      49.95
+     ],
+     [
+      25.3,
+      50.15
+     ],
+     [
+      25.05,
+      50.2
+     ],
+     [
+      24.8,
+      50.08
+     ]
+    ]
+   ],
+   [
+    "1944-07-21",
+    [
+     [
+      24.72,
+      49.86
+     ],
+     [
+      24.85,
+      49.82
+     ],
+     [
+      24.98,
+      49.87
+     ],
+     [
+      24.98,
+      49.97
+     ],
+     [
+      24.86,
+      50.01
+     ],
+     [
+      24.74,
+      49.96
+     ]
+    ]
+   ]
+  ],
+  "loppu": "tuhottu",
+  "q": "s",
+  "u": "https://en.wikipedia.org/wiki/Lvov–Sandomierz_offensive"
+ },
+ {
+  "n": "Iașin–Chișinăun motti (Saksan 6. A)",
+  "x": "2. ja 3. Ukrainan rintama saartoivat Saksan 6. armeijan Chișinăun lounaispuolelle samalla kun Romania vaihtoi puolta 23.8. Motit Prut-joen molemmin puolin tuhottiin elokuun lopussa. Rajat arvio.",
+  "o": "GER",
+  "v": "SOV",
+  "a": "1944-08-23",
+  "b": "1944-08-29",
+  "t": [
+   [
+    "1944-08-23",
+    [
+     [
+      27.95,
+      46.75
+     ],
+     [
+      28.3,
+      46.55
+     ],
+     [
+      28.75,
+      46.6
+     ],
+     [
+      29.0,
+      46.85
+     ],
+     [
+      28.75,
+      47.0
+     ],
+     [
+      28.3,
+      47.05
+     ]
+    ]
+   ],
+   [
+    "1944-08-27",
+    [
+     [
+      27.95,
+      46.55
+     ],
+     [
+      28.15,
+      46.45
+     ],
+     [
+      28.35,
+      46.55
+     ],
+     [
+      28.38,
+      46.75
+     ],
+     [
+      28.2,
+      46.85
+     ],
+     [
+      28.0,
+      46.75
+     ]
+    ]
+   ]
+  ],
+  "loppu": "tuhottu",
+  "q": "s",
+  "u": "https://en.wikipedia.org/wiki/Second_Jassy–Kishinev_offensive"
+ },
+ {
+  "n": "Kuurinmaan motti",
+  "x": "Puna-armeija saavutti Itämeren ja eristi armeijaryhmä Pohjoisen Latviaan. Riika menetettiin 13.10., minkä jälkeen rintama vakiintui Kuurinmaan niemimaan tyveen. Motti torjui kuusi suurhyökkäystä ja antautui sodan päättyessä; vangiksi jäi noin 135 000 miestä 12.5. mennessä. Rajat arvio.",
+  "o": "GER",
+  "v": "SOV",
+  "a": "1944-10-09",
+  "b": "1945-05-08",
+  "t": [
+   [
+    "1944-10-09",
+    [
+     [
+      21.05,
+      56.35
+     ],
+     [
+      22.0,
+      56.38
+     ],
+     [
+      23.3,
+      56.45
+     ],
+     [
+      24.5,
+      56.65
+     ],
+     [
+      24.9,
+      57.15
+     ],
+     [
+      24.35,
+      57.25
+     ],
+     [
+      22.6,
+      57.75
+     ],
+     [
+      21.6,
+      57.55
+     ],
+     [
+      21.05,
+      57.0
+     ],
+     [
+      20.95,
+      56.6
+     ]
+    ]
+   ],
+   [
+    "1944-10-16",
+    [
+     [
+      21.05,
+      56.35
+     ],
+     [
+      22.0,
+      56.38
+     ],
+     [
+      22.7,
+      56.4
+     ],
+     [
+      23.0,
+      56.65
+     ],
+     [
+      23.35,
+      57.0
+     ],
+     [
+      22.95,
+      57.35
+     ],
+     [
+      22.6,
+      57.75
+     ],
+     [
+      21.6,
+      57.55
+     ],
+     [
+      21.05,
+      57.0
+     ],
+     [
+      20.95,
+      56.6
+     ]
+    ]
+   ],
+   [
+    "1945-04-01",
+    [
+     [
+      21.05,
+      56.4
+     ],
+     [
+      21.8,
+      56.45
+     ],
+     [
+      22.4,
+      56.5
+     ],
+     [
+      22.75,
+      56.7
+     ],
+     [
+      23.2,
+      57.0
+     ],
+     [
+      22.95,
+      57.35
+     ],
+     [
+      22.6,
+      57.75
+     ],
+     [
+      21.6,
+      57.55
+     ],
+     [
+      21.05,
+      57.0
+     ],
+     [
+      20.95,
+      56.6
+     ]
+    ]
+   ]
+  ],
+  "loppu": "sota päättyi",
+  "q": "s",
+  "u": "https://en.wikipedia.org/wiki/Courland_Pocket"
+ },
+ {
+  "n": "Nyíregyházan saarros (Plijevin ryhmä)",
+  "x": "Saksalais-unkarilainen vastahyökkäys valtasi Nyíregyházan takaisin 26.10. ja katkaisi Plijevin ratsuväki-koneellistetun ryhmän yhteydet. Ryhmä tuhosi suuren osan raskaasta kalustostaan ja vetäytyi etelään omien linjoille. Loppupäivä ja rajat arvio.",
+  "o": "SOV",
+  "v": "GER",
+  "a": "1944-10-26",
+  "b": "1944-10-29",
+  "t": [
+   [
+    "1944-10-26",
+    [
+     [
+      21.65,
+      47.98
+     ],
+     [
+      21.9,
+      47.93
+     ],
+     [
+      22.1,
+      48.02
+     ],
+     [
+      22.12,
+      48.2
+     ],
+     [
+      21.9,
+      48.25
+     ],
+     [
+      21.68,
+      48.13
+     ]
+    ]
+   ]
+  ],
+  "loppu": "murtautui",
+  "q": "m",
+  "u": "https://en.wikipedia.org/wiki/Battle_of_Debrecen"
+ },
+ {
+  "n": "Budapestin motti",
+  "x": "Kaupunki saarrettiin 26.12.1944, ja mottiin jäivät saksalais- ja unkarilaisjoukot sekä satojatuhansia siviilejä. Pest menetettiin tammikuussa, ja Buda antautui 13.2. epätoivoisen ulosmurtautumisyrityksen jälkeen. Rajat arvio.",
+  "o": "GER",
+  "v": "SOV",
+  "a": "1944-12-26",
+  "b": "1945-02-13",
+  "t": [
+   [
+    "1944-12-26",
+    [
+     [
+      18.93,
+      47.48
+     ],
+     [
+      18.98,
+      47.43
+     ],
+     [
+      19.1,
+      47.43
+     ],
+     [
+      19.2,
+      47.47
+     ],
+     [
+      19.2,
+      47.53
+     ],
+     [
+      19.12,
+      47.57
+     ],
+     [
+      19.0,
+      47.56
+     ],
+     [
+      18.94,
+      47.53
+     ]
+    ]
+   ],
+   [
+    "1945-01-20",
+    [
+     [
+      18.97,
+      47.49
+     ],
+     [
+      19.0,
+      47.46
+     ],
+     [
+      19.035,
+      47.47
+     ],
+     [
+      19.05,
+      47.49
+     ],
+     [
+      19.045,
+      47.51
+     ],
+     [
+      19.035,
+      47.52
+     ],
+     [
+      19.0,
+      47.525
+     ],
+     [
+      18.975,
+      47.51
+     ]
+    ]
+   ]
+  ],
+  "loppu": "antautui",
+  "q": "s",
+  "u": "https://en.wikipedia.org/wiki/Siege_of_Budapest"
+ },
+ {
+  "n": "Poznańin piiritys",
+  "x": "Žukovin kärjet ohittivat Poznańin ja saartoivat linnoituskaupungin. 8. kaartin armeijan joukot valtasivat sen kortteli kerrallaan, ja viimeinen linnake, sitadelli, antautui helmikuun 22.–23. päivän vaihteessa. Alkupäivä ja rajat arvio.",
+  "o": "GER",
+  "v": "SOV",
+  "a": "1945-01-25",
+  "b": "1945-02-23",
+  "t": [
+   [
+    "1945-01-25",
+    [
+     [
+      17.0331,
+      52.41
+     ],
+     [
+      17.0134,
+      52.4417
+     ],
+     [
+      16.9619,
+      52.4613
+     ],
+     [
+      16.8981,
+      52.4613
+     ],
+     [
+      16.8466,
+      52.4417
+     ],
+     [
+      16.8269,
+      52.41
+     ],
+     [
+      16.8466,
+      52.3783
+     ],
+     [
+      16.8981,
+      52.3587
+     ],
+     [
+      16.9619,
+      52.3587
+     ],
+     [
+      17.0134,
+      52.3783
+     ]
+    ]
+   ],
+   [
+    "1945-02-18",
+    [
+     [
+      16.9477,
+      52.421
+     ],
+     [
+      16.9449,
+      52.4252
+     ],
+     [
+      16.9376,
+      52.4278
+     ],
+     [
+      16.9284,
+      52.4278
+     ],
+     [
+      16.9211,
+      52.4252
+     ],
+     [
+      16.9183,
+      52.421
+     ],
+     [
+      16.9211,
+      52.4168
+     ],
+     [
+      16.9284,
+      52.4142
+     ],
+     [
+      16.9376,
+      52.4142
+     ],
+     [
+      16.9449,
+      52.4168
+     ]
+    ]
+   ]
+  ],
+  "loppu": "antautui",
+  "q": "s",
+  "u": "https://en.wikipedia.org/wiki/Battle_of_Poznań_(1945)"
+ },
+ {
+  "n": "Königsbergin ensimmäinen saarto",
+  "x": "3. Valko-Venäjän rintama eristi Königsbergin maalta tammikuun lopussa. Saksalaiset avasivat 19.2. käytävän Pillaun suuntaan ja Sambiaan. Alkupäivä ja rajat arvio.",
+  "o": "GER",
+  "v": "SOV",
+  "a": "1945-01-30",
+  "b": "1945-02-19",
+  "t": [
+   [
+    "1945-01-30",
+    [
+     [
+      20.6966,
+      54.71
+     ],
+     [
+      20.661,
+      54.7576
+     ],
+     [
+      20.5677,
+      54.787
+     ],
+     [
+      20.4523,
+      54.787
+     ],
+     [
+      20.359,
+      54.7576
+     ],
+     [
+      20.3234,
+      54.71
+     ],
+     [
+      20.359,
+      54.6624
+     ],
+     [
+      20.4523,
+      54.633
+     ],
+     [
+      20.5677,
+      54.633
+     ],
+     [
+      20.661,
+      54.6624
+     ]
+    ]
+   ]
+  ],
+  "loppu": "vapautettiin",
+  "q": "m",
+  "u": "https://en.wikipedia.org/wiki/Battle_of_Königsberg"
+ },
+ {
+  "n": "Schneidemühlin piiritys",
+  "x": "Pommerin aseman linnoituskaupunki jäi eversti Remlingerin komentaman varuskunnan kanssa saarroksiin tammikuun lopussa. Varuskunta yritti murtautua pohjoiseen 14.2., mutta suurin osa tuhottiin tai vangittiin. Alkupäivä ja rajat arvio.",
+  "o": "GER",
+  "v": "SOV",
+  "a": "1945-01-31",
+  "b": "1945-02-14",
+  "t": [
+   [
+    "1945-01-31",
+    [
+     [
+      16.8149,
+      53.15
+     ],
+     [
+      16.8006,
+      53.1764
+     ],
+     [
+      16.7631,
+      53.1927
+     ],
+     [
+      16.7169,
+      53.1927
+     ],
+     [
+      16.6794,
+      53.1764
+     ],
+     [
+      16.6651,
+      53.15
+     ],
+     [
+      16.6794,
+      53.1236
+     ],
+     [
+      16.7169,
+      53.1073
+     ],
+     [
+      16.7631,
+      53.1073
+     ],
+     [
+      16.8006,
+      53.1236
+     ]
+    ]
+   ]
+  ],
+  "loppu": "tuhottu",
+  "q": "m",
+  "u": "https://warhistory.org/article/festungs-schneidemuhl-redux"
+ },
+ {
+  "n": "Heiligenbeilin motti (4. A)",
+  "x": "Saksan 4. armeija puristui Vislanhaffin rannalle Heiligenbeilin seudulle. Braunsbergin operaatio 13.–29.3. murskasi motin; osa joukoista ja siviileistä pääsi haffin yli. Renkaan alkupäivä ja rajat arvio.",
+  "o": "GER",
+  "v": "SOV",
+  "a": "1945-02-10",
+  "b": "1945-03-29",
+  "t": [
+   [
+    "1945-02-10",
+    [
+     [
+      19.4,
+      54.35
+     ],
+     [
+      19.9,
+      54.25
+     ],
+     [
+      20.45,
+      54.35
+     ],
+     [
+      20.5,
+      54.55
+     ],
+     [
+      20.25,
+      54.65
+     ],
+     [
+      19.85,
+      54.5
+     ]
+    ]
+   ],
+   [
+    "1945-03-13",
+    [
+     [
+      19.65,
+      54.38
+     ],
+     [
+      19.9,
+      54.33
+     ],
+     [
+      20.2,
+      54.4
+     ],
+     [
+      20.3,
+      54.55
+     ],
+     [
+      20.1,
+      54.57
+     ],
+     [
+      19.85,
+      54.5
+     ]
+    ]
+   ],
+   [
+    "1945-03-25",
+    [
+     [
+      19.83,
+      54.47
+     ],
+     [
+      19.92,
+      54.43
+     ],
+     [
+      20.02,
+      54.45
+     ],
+     [
+      20.04,
+      54.52
+     ],
+     [
+      19.96,
+      54.54
+     ],
+     [
+      19.87,
+      54.52
+     ]
+    ]
+   ]
+  ],
+  "loppu": "tuhottu",
+  "q": "m",
+  "u": "https://en.wikipedia.org/wiki/Heiligenbeil_Pocket"
+ },
+ {
+  "n": "Glogaun piiritys",
+  "x": "Glogaun linnoitus saarrettiin Oderin varrella 11.2. noin 4 100 sotilaan ja 7 800 siviilin jäädessä sisään. Murtautumislupa saatiin 30.3., ja vastarinta loppui kuun vaihteessa. Loppupäivä ja rajat arvio.",
+  "o": "GER",
+  "v": "SOV",
+  "a": "1945-02-11",
+  "b": "1945-04-01",
+  "t": [
+   [
+    "1945-02-11",
+    [
+     [
+      16.1479,
+      51.66
+     ],
+     [
+      16.1369,
+      51.6811
+     ],
+     [
+      16.1079,
+      51.6942
+     ],
+     [
+      16.0721,
+      51.6942
+     ],
+     [
+      16.0431,
+      51.6811
+     ],
+     [
+      16.0321,
+      51.66
+     ],
+     [
+      16.0431,
+      51.6389
+     ],
+     [
+      16.0721,
+      51.6258
+     ],
+     [
+      16.1079,
+      51.6258
+     ],
+     [
+      16.1369,
+      51.6389
+     ]
+    ]
+   ],
+   [
+    "1945-03-25",
+    [
+     [
+      16.1117,
+      51.665
+     ],
+     [
+      16.1076,
+      51.6729
+     ],
+     [
+      16.0967,
+      51.6778
+     ],
+     [
+      16.0833,
+      51.6778
+     ],
+     [
+      16.0724,
+      51.6729
+     ],
+     [
+      16.0683,
+      51.665
+     ],
+     [
+      16.0724,
+      51.6571
+     ],
+     [
+      16.0833,
+      51.6522
+     ],
+     [
+      16.0967,
+      51.6522
+     ],
+     [
+      16.1076,
+      51.6571
+     ]
+    ]
+   ]
+  ],
+  "loppu": "tuhottu",
+  "q": "m",
+  "u": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-21.html"
+ },
+ {
+  "n": "Breslaun piiritys",
+  "x": "Saksalaisvaruskunta jäi saarroksiin Breslauhun 13.2. ja kesti 82 päivää. Kenraali Niehoff antautui 6.5.; kaupunki oli pääosin raunioina. Rajat arvio.",
+  "o": "GER",
+  "v": "SOV",
+  "a": "1945-02-13",
+  "b": "1945-05-06",
+  "t": [
+   [
+    "1945-02-13",
+    [
+     [
+      17.1731,
+      51.11
+     ],
+     [
+      17.1458,
+      51.1523
+     ],
+     [
+      17.0742,
+      51.1784
+     ],
+     [
+      16.9858,
+      51.1784
+     ],
+     [
+      16.9142,
+      51.1523
+     ],
+     [
+      16.8869,
+      51.11
+     ],
+     [
+      16.9142,
+      51.0677
+     ],
+     [
+      16.9858,
+      51.0416
+     ],
+     [
+      17.0742,
+      51.0416
+     ],
+     [
+      17.1458,
+      51.0677
+     ]
+    ]
+   ],
+   [
+    "1945-04-10",
+    [
+     [
+      17.1402,
+      51.12
+     ],
+     [
+      17.121,
+      51.1517
+     ],
+     [
+      17.071,
+      51.1713
+     ],
+     [
+      17.009,
+      51.1713
+     ],
+     [
+      16.959,
+      51.1517
+     ],
+     [
+      16.9398,
+      51.12
+     ],
+     [
+      16.959,
+      51.0883
+     ],
+     [
+      17.009,
+      51.0687
+     ],
+     [
+      17.071,
+      51.0687
+     ],
+     [
+      17.121,
+      51.0883
+     ]
+    ]
+   ]
+  ],
+  "loppu": "antautui",
+  "q": "s",
+  "u": "https://en.wikipedia.org/wiki/Siege_of_Breslau"
+ },
+ {
+  "n": "Graudenzin piiritys",
+  "x": "2. Valko-Venäjän rintama saartoi Veikselin linnoituskaupungin helmikuun puolivälin jälkeen. Vastarinta päättyi maaliskuun 5.–6. päivänä. Alkupäivä ja rajat arvio.",
+  "o": "GER",
+  "v": "SOV",
+  "a": "1945-02-18",
+  "b": "1945-03-06",
+  "t": [
+   [
+    "1945-02-18",
+    [
+     [
+      18.828,
+      53.49
+     ],
+     [
+      18.815,
+      53.5138
+     ],
+     [
+      18.781,
+      53.5285
+     ],
+     [
+      18.739,
+      53.5285
+     ],
+     [
+      18.705,
+      53.5138
+     ],
+     [
+      18.692,
+      53.49
+     ],
+     [
+      18.705,
+      53.4662
+     ],
+     [
+      18.739,
+      53.4515
+     ],
+     [
+      18.781,
+      53.4515
+     ],
+     [
+      18.815,
+      53.4662
+     ]
+    ]
+   ],
+   [
+    "1945-03-03",
+    [
+     [
+      18.7727,
+      53.505
+     ],
+     [
+      18.7683,
+      53.5129
+     ],
+     [
+      18.757,
+      53.5178
+     ],
+     [
+      18.743,
+      53.5178
+     ],
+     [
+      18.7317,
+      53.5129
+     ],
+     [
+      18.7273,
+      53.505
+     ],
+     [
+      18.7317,
+      53.4971
+     ],
+     [
+      18.743,
+      53.4922
+     ],
+     [
+      18.757,
+      53.4922
+     ],
+     [
+      18.7683,
+      53.4971
+     ]
+    ]
+   ]
+  ],
+  "loppu": "antautui",
+  "q": "m",
+  "u": "https://en.wikipedia.org/wiki/East_Pomeranian_offensive"
+ },
+ {
+  "n": "Kolbergin motti",
+  "x": "Kolberg jäi saarroksiin maaliskuun alussa, ja sen valtasivat pääosin Puolan 1. armeijan joukot. Eversti Fullrieden varuskunta kattoi noin 70 000 siviilin ja 40 000 sotilaan evakuoinnin meritse. Rajat arvio.",
+  "o": "GER",
+  "v": "SOV",
+  "a": "1945-03-04",
+  "b": "1945-03-18",
+  "t": [
+   [
+    "1945-03-04",
+    [
+     [
+      15.5,
+      54.165
+     ],
+     [
+      15.56,
+      54.14
+     ],
+     [
+      15.63,
+      54.145
+     ],
+     [
+      15.67,
+      54.185
+     ],
+     [
+      15.6,
+      54.195
+     ],
+     [
+      15.54,
+      54.185
+     ]
+    ]
+   ],
+   [
+    "1945-03-15",
+    [
+     [
+      15.545,
+      54.182
+     ],
+     [
+      15.555,
+      54.176
+     ],
+     [
+      15.57,
+      54.176
+     ],
+     [
+      15.58,
+      54.183
+     ],
+     [
+      15.57,
+      54.189
+     ],
+     [
+      15.555,
+      54.187
+     ]
+    ]
+   ]
+  ],
+  "loppu": "murtautui",
+  "q": "s",
+  "u": "https://en.wikipedia.org/wiki/Battle_of_Kolberg_(1945)"
+ },
+ {
+  "n": "Küstrinin motti",
+  "x": "Puna-armeija yhdisti Oderin sillanpäänsä ja saartoi Küstrinin linnoituksen. Komentaja Reinefarth murtautui osan varuskunnan kanssa ulos 29.–30.3., ja vanhakaupunki menetettiin. Päivät ja rajat arvio.",
+  "o": "GER",
+  "v": "SOV",
+  "a": "1945-03-22",
+  "b": "1945-03-30",
+  "t": [
+   [
+    "1945-03-22",
+    [
+     [
+      14.6844,
+      52.585
+     ],
+     [
+      14.6759,
+      52.5982
+     ],
+     [
+      14.6537,
+      52.6064
+     ],
+     [
+      14.6263,
+      52.6064
+     ],
+     [
+      14.6041,
+      52.5982
+     ],
+     [
+      14.5956,
+      52.585
+     ],
+     [
+      14.6041,
+      52.5718
+     ],
+     [
+      14.6263,
+      52.5636
+     ],
+     [
+      14.6537,
+      52.5636
+     ],
+     [
+      14.6759,
+      52.5718
+     ]
+    ]
+   ]
+  ],
+  "loppu": "murtautui",
+  "q": "m",
+  "u": "https://en.wikipedia.org/wiki/Siege_of_Küstrin"
+ },
+ {
+  "n": "Königsbergin motti (huhtikuu 1945)",
+  "x": "11. kaartin armeija ylitti Pregelin 8.4. ja kohtasi pohjoisesta edenneet joukot, jolloin kaupunki jäi erilleen Sambiasta. Kenraali Lasch antautui 9.4.; Neuvostoliitto ilmoitti 92 000 vankia, joista osa oli siviilejä. Rajat arvio.",
+  "o": "GER",
+  "v": "SOV",
+  "a": "1945-04-08",
+  "b": "1945-04-09",
+  "t": [
+   [
+    "1945-04-08",
+    [
+     [
+      20.5567,
+      54.715
+     ],
+     [
+      20.5478,
+      54.7308
+     ],
+     [
+      20.5244,
+      54.7406
+     ],
+     [
+      20.4956,
+      54.7406
+     ],
+     [
+      20.4722,
+      54.7308
+     ],
+     [
+      20.4633,
+      54.715
+     ],
+     [
+      20.4722,
+      54.6992
+     ],
+     [
+      20.4956,
+      54.6894
+     ],
+     [
+      20.5244,
+      54.6894
+     ],
+     [
+      20.5478,
+      54.6992
+     ]
+    ]
+   ]
+  ],
+  "loppu": "antautui",
+  "q": "s",
+  "u": "https://en.wikipedia.org/wiki/Battle_of_Königsberg"
+ },
+ {
+  "n": "Halben motti (9. A)",
+  "x": "Saksan 9. armeija jäi Berliinin kaakkoispuolen metsiin Žukovin ja Konevin joukkojen väliin. Se murtautui Halben kautta länteen kohti 12. armeijaa; tappiot olivat hyvin suuret, ja mukana kuoli myös siviilejä. Rajat arvio.",
+  "o": "GER",
+  "v": "SOV",
+  "a": "1945-04-24",
+  "b": "1945-05-01",
+  "t": [
+   [
+    "1945-04-24",
+    [
+     [
+      13.4,
+      52.05
+     ],
+     [
+      13.75,
+      51.95
+     ],
+     [
+      14.2,
+      52.0
+     ],
+     [
+      14.3,
+      52.2
+     ],
+     [
+      14.0,
+      52.3
+     ],
+     [
+      13.6,
+      52.25
+     ]
+    ]
+   ],
+   [
+    "1945-04-27",
+    [
+     [
+      13.45,
+      52.07
+     ],
+     [
+      13.65,
+      52.0
+     ],
+     [
+      13.9,
+      52.03
+     ],
+     [
+      13.95,
+      52.13
+     ],
+     [
+      13.78,
+      52.18
+     ],
+     [
+      13.55,
+      52.15
+     ]
+    ]
+   ],
+   [
+    "1945-04-30",
+    [
+     [
+      13.1,
+      52.1
+     ],
+     [
+      13.25,
+      52.06
+     ],
+     [
+      13.4,
+      52.08
+     ],
+     [
+      13.42,
+      52.15
+     ],
+     [
+      13.3,
+      52.19
+     ],
+     [
+      13.15,
+      52.16
+     ]
+    ]
+   ]
+  ],
+  "loppu": "murtautui",
+  "q": "s",
+  "u": "https://en.wikipedia.org/wiki/Battle_of_Halbe"
+ },
+ {
+  "n": "Berliinin piiritys",
+  "x": "1. Valko-Venäjän ja 1. Ukrainan rintama sulkivat renkaan Berliinin länsipuolella 25.4. Puolustus puristui keskustaan; Hitler teki itsemurhan 30.4. ja komentaja Weidling antautui 2.5. Rajat arvio.",
+  "o": "GER",
+  "v": "SOV",
+  "a": "1945-04-25",
+  "b": "1945-05-02",
+  "t": [
+   [
+    "1945-04-25",
+    [
+     [
+      13.15,
+      52.52
+     ],
+     [
+      13.2,
+      52.43
+     ],
+     [
+      13.38,
+      52.39
+     ],
+     [
+      13.55,
+      52.43
+     ],
+     [
+      13.6,
+      52.52
+     ],
+     [
+      13.5,
+      52.6
+     ],
+     [
+      13.35,
+      52.62
+     ],
+     [
+      13.2,
+      52.6
+     ]
+    ]
+   ],
+   [
+    "1945-04-28",
+    [
+     [
+      13.18,
+      52.515
+     ],
+     [
+      13.28,
+      52.48
+     ],
+     [
+      13.38,
+      52.47
+     ],
+     [
+      13.46,
+      52.49
+     ],
+     [
+      13.47,
+      52.52
+     ],
+     [
+      13.43,
+      52.545
+     ],
+     [
+      13.35,
+      52.55
+     ],
+     [
+      13.25,
+      52.54
+     ]
+    ]
+   ],
+   [
+    "1945-05-01",
+    [
+     [
+      13.33,
+      52.515
+     ],
+     [
+      13.35,
+      52.5
+     ],
+     [
+      13.385,
+      52.498
+     ],
+     [
+      13.41,
+      52.505
+     ],
+     [
+      13.415,
+      52.52
+     ],
+     [
+      13.4,
+      52.53
+     ],
+     [
+      13.37,
+      52.53
+     ],
+     [
+      13.345,
+      52.525
+     ]
+    ]
+   ]
+  ],
+  "loppu": "antautui",
+  "q": "s",
+  "u": "https://en.wikipedia.org/wiki/Battle_of_Berlin"
+ },
+ {
+  "n": "Prahan itäpuolen motti (armeijaryhmä Keskusta)",
+  "x": "Puna-armeijan panssarit ehtivät Prahaan 9.5. ja katkaisivat armeijaryhmä Keskustan perääntymistien länteen. Joukot antautuivat seuraavien päivien aikana; koko Prahan operaatiossa vangittiin noin 860 000 miestä. Sulkeutumispäivä ja rajat arvio.",
+  "o": "GER",
+  "v": "SOV",
+  "a": "1945-05-09",
+  "b": "1945-05-11",
+  "t": [
+   [
+    "1945-05-09",
+    [
+     [
+      14.7,
+      49.95
+     ],
+     [
+      15.4,
+      49.65
+     ],
+     [
+      16.3,
+      49.7
+     ],
+     [
+      16.7,
+      50.1
+     ],
+     [
+      16.2,
+      50.5
+     ],
+     [
+      15.3,
+      50.6
+     ],
+     [
+      14.75,
+      50.35
+     ]
+    ]
+   ]
+  ],
+  "loppu": "antautui",
+  "q": "m",
+  "u": "https://en.wikipedia.org/wiki/Prague_offensive"
+ }
+]

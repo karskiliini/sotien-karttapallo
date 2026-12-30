@@ -26,6 +26,8 @@ Muina aikoina (500 eaa. alkaen) rajat vaihtuvat karttavuosittain.
 Tämä on havainnollistus, ei tutkimusaineisto.
 
 - **Rintamat:** tunnetut tilanteet on piirretty käsin. Niiden välissä kunkin alueen vaihtumispäivä on laskettu rintamalinjan etäisyydestä. Rajat noudattavat nykyisiä aluejakoja.
+- **Itärintama 1941–45:** rintamalinja on piirretty yleistiedon pohjalta, ja siinä on virheitä (esimerkiksi Kursk on 1.1.1942 väärällä puolella). Linja rakennetaan uusiksi kaupunkien valtaus- ja vapautuspäivistä.
+- **Motit ja saarrostukset:** talvi- ja jatkosodan sekä itärintaman 121 motista noin puolella (61) tiedot on merkitty lähteestä löytyneiksi. Kaikkien ääriviivat ovat arvioita paikannimien ja teiden mukaan.
 - **Merkintä `s` / `m`:** `s` tarkoittaa, että päivä ja paikka löytyivät avatusta lähteestä, `m` että tieto on kielimallin muistista eikä sitä ole tarkistettu. **Valtaosa toisen maailmansodan joukkojen reiteistä ja suuri osa johtajien sijainneista on `m`.** Sovelluksessa johtajan `m`-sijainnin kohdalla lukee ”arvio”.
 - **Ukraina:** hallinta-alueiden monikulmiot ovat karkeita arvioita. Ne eivät korvaa esimerkiksi ISW:n karttoja.
 - **Nykytapahtumat:** pääosin Wikipedian varassa, tilanne 28.12.2026.
@@ -35,11 +37,13 @@ Tämä on havainnollistus, ei tutkimusaineisto.
 - **Suomen sodat:** rintamalinjat on piirretty käsin noin 130 paikkakunnan ja sotatoimikuvausten mukaan. Talvisodan kaupunkien päivistä 24/41 ja jatkosodan 40/103 on lähteestä, joukkojen paikoista noin neljännes. Luovutettu Karjala on jaettu noin 10 kilometrin soluihin.
 - **Antiikki:** monesta tapahtumasta tunnetaan vain kuukausi tai vuodenaika. Aleksanterin aluekartta on karkea.
 - **Rooman valloitukset:** 308 kaupungin haltijoista noin viidenneksen (22 %) vuodet on tarkistettu lähteestä, samoin noin viidennes joukkojen ja johtajien sijainneista. Kuukausi ja päivä ovat yleensä arvioita, koska niitä ei tunneta. Kukin alue seuraa lähintä kaupunkia, joten sisämaa voi vaihtaa haltijaa liian aikaisin. Liittolaiset ja asiakasvaltiot on paikoin merkitty suoraan Roomalle.
-- **Ristiretket:** noin 300 paikkakunnan haltijat ovat lähteiden mukaisia pääpiirteissään, mutta vain kuuden paikan kaikki päivät on tarkistettu. Joukkojen paikoista 21 % ja johtajien 24 % on lähteestä. Levantissa kukin alue on lähimmän kaupungin tai linnan ympäristö, ei todellinen raja. Eerikin (n. 1155) ja Birgerin (1249) retket Suomeen ovat perimätietoa tai kiistanalaisesti ajoitettuja.
+- **Ristiretket:** noin 300 paikkakunnan haltijat ja päivät ovat pääosin arvioita: vain kuusi paikkaa on tarkistettu lähteestä. Joukkojen paikoista 21 % ja johtajien 24 % on lähteestä. Levantissa kukin alue on lähimmän kaupungin tai linnan ympäristö, ei todellinen raja. Eerikin (n. 1155) ja Birgerin (1249) retket Suomeen ovat perimätietoa tai kiistanalaisesti ajoitettuja.
 - **Irakin sodat:** linjat, joukkojen reitit ja osa kaupunkien päivistä ovat arvioita.
 - **Ukrainan iskut:** luvut ovat Ukrainan ilmavoimien ilmoittamia. Paikat on luokiteltu uutisista koneellisesti.
 - **Holokausti:** kuljetuksista mukana on vain osa. Uhriluvut ovat tutkijoiden vaihteluvälejä.
 - **Maisema:** uusien saarten, patojärvien ja muuttuneiden rannikoiden muodot ja osa päivistä ovat arvioita.
+
+Käyttöliittymä ja tekstit ovat suomeksi ja englanniksi (`data/en/`). Käännökset on tehty koneellisesti. Mottialueiden järvet ja tiet: © OpenStreetMapin tekijät (ODbL).
 
 Korjaukset lähteineen ovat tervetulleita.
 
